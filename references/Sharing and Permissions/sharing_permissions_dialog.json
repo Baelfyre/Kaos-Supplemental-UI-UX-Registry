@@ -1,0 +1,28 @@
+{
+  "schema_version": "1.0",
+  "reference_id": "uiux.sharing.permissions_dialog",
+  "category_id": "uiux.sharing.permissions",
+  "title": "Share dialog access and permissions",
+  "source": {
+    "name": "User-provided reference excerpt",
+    "excerpt_title": "One toggle made your doc public. Nobody noticed.",
+    "source_url": null
+  },
+  "purpose": "Make invited-person access and link access distinct and make the audience and role consequences clear before sharing.",
+  "reference_summary": {
+    "guidance": [
+      "Separate invited people from link-access settings.",
+      "Show a role for each person and make the owner's role visibly fixed.",
+      "Give pending invitations a distinct state.",
+      "When copying a link is the main task, make Copy link prominent.",
+      "Make public or broadly accessible links visually noticeable and state who can open them; the excerpt uses amber as one warning cue."
+    ]
+  },
+  "design_principles": ["Visibility of system status", "Least surprise", "Permission clarity", "Error prevention"],
+  "adaptation_guidance": [
+    "Treat amber as one visual example, not a universal color requirement; pair status color with explicit text.",
+    "State the audience and role in plain language before a user applies a broad access change.",
+    "Keep the primary action aligned with the user's actual task and preserve a clear way to cancel or revise access."
+  ],
+  "source_url": null
+}

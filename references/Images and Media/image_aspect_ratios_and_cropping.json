@@ -1,0 +1,27 @@
+{
+  "schema_version": "1.0",
+  "reference_id": "uiux.images.aspect_ratio_cropping",
+  "category_id": "uiux.images.media_layout",
+  "title": "Consistent image ratios and intentional crops",
+  "source": {
+    "name": "User-provided reference excerpt",
+    "excerpt_title": "Mismatched image ratios are a quick tell of a UI nobody lined up.",
+    "source_url": null
+  },
+  "purpose": "Keep image slots consistent, prevent layout shifts, and crop images without distorting their proportions.",
+  "reference_summary": {
+    "guidance": [
+      "Use a small set of aspect ratios for repeated image roles; the excerpt suggests 1:1, 4:3, and 16:9.",
+      "Reserve the image box with CSS aspect-ratio so the layout has space before the image loads.",
+      "Use object-fit: cover for a crop instead of stretching the image.",
+      "Design for the narrowest crop: centering a 16:9 image inside a 1:1 box retains 56.25% of its width, so 43.75% is cropped away."
+    ]
+  },
+  "design_principles": ["Consistent media roles", "Stable layout", "Proportional image display", "Focal-point preservation"],
+  "adaptation_guidance": [
+    "Choose ratios based on the image's role and the target layout; the three ratios are examples, not a required set.",
+    "Set or test object-position for faces, products, and other important focal points across the tightest crop.",
+    "Use contain rather than cover when preserving the complete image is more important than filling the slot."
+  ],
+  "source_url": null
+}

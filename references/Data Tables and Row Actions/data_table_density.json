@@ -1,0 +1,28 @@
+{
+  "schema_version": "1.0",
+  "reference_id": "uiux.data_tables.density",
+  "category_id": "uiux.data_tables.density",
+  "title": "Data-table density presets",
+  "source": {
+    "name": "User-provided reference excerpt",
+    "excerpt_title": "Your table is hiding half its rows.",
+    "source_url": null
+  },
+  "purpose": "Increase visible table rows without creating rows that feel cramped or controls that are difficult to use.",
+  "reference_summary": {
+    "guidance": [
+      "Change row height, cell padding, and font size together as a coordinated density preset.",
+      "Offer a small set of named presets, such as comfortable, standard, and compact, instead of a continuous slider.",
+      "Keep table density controls scoped to tables; do not apply dense spacing to forms by default.",
+      "Save a user's density choice at the appropriate account and view level.",
+      "The excerpt suggests using pointer type when choosing a default density."
+    ]
+  },
+  "design_principles": ["Information density", "Token consistency", "User control", "Context-specific defaults"],
+  "adaptation_guidance": [
+    "These are product heuristics, not universal requirements. Let users change a default chosen from device context.",
+    "Check readability, focus visibility, hit targets, and horizontal scrolling at every preset.",
+    "Avoid changing font size alone while leaving row padding and height unchanged."
+  ],
+  "source_url": null
+}

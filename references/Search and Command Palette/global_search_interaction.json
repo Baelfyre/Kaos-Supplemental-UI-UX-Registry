@@ -1,0 +1,39 @@
+{
+  "schema_version": "1.0",
+  "reference_id": "uiux.search.command_palette.global_search",
+  "category_id": "uiux.search.command_palette",
+  "title": "Discoverable global search and command palette",
+  "source": {
+    "name": "User-provided reference excerpt",
+    "product_mentioned": "Claude Code UX audit plugin",
+    "url": null,
+    "url_note": "No source URL was included with the reference."
+  },
+  "purpose": "Make search easy to find, specific about what it searches, and efficient to use with pointer or keyboard.",
+  "reference_summary": {
+    "problem": "Users may not notice or understand an unlabeled or visually weak search field.",
+    "pattern": [
+      "Place a magnifier icon at the left inside the search field.",
+      "Use a specific placeholder such as 'Search invoices, people, or files' instead of only 'Search'.",
+      "Show a keyboard shortcut such as Command+K or slash, and support it across the page.",
+      "Show matching results while the user types, after a short 150–200 ms debounce.",
+      "Highlight the characters that matched in each result.",
+      "Show a clear button when the query is non-empty.",
+      "Use Escape to clear the query first, then close the results on the next Escape."
+    ]
+  },
+  "design_principles": [
+    "Discoverability",
+    "Recognition rather than recall",
+    "Immediate feedback",
+    "Keyboard accessibility",
+    "Clear and predictable dismissal behavior"
+  ],
+  "adaptation_guidance": [
+    "Choose shortcuts that do not conflict with browser, operating-system, or product commands.",
+    "Show the actual platform shortcut and make the shortcut work from the intended page scope.",
+    "Keep results usable by keyboard and screen reader, including announced result updates.",
+    "Ensure Escape behavior is consistent and does not discard a query unexpectedly."
+  ],
+  "source_url": null
+}

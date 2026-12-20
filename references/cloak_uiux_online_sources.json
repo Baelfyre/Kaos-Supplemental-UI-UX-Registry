@@ -1,0 +1,560 @@
+{
+  "schema_version": "1.0",
+  "catalog_id": "cloak.uiux.online_sources",
+  "verified_on": "2026-12-20",
+  "purpose": "Curated documentation and public GitHub repositories for UI/UX, 3D modeling, video animation, visual effects, and interface motion.",
+  "use_policy": [
+    "Use standards and official documentation for behavior, accessibility, and workflow guidance.",
+    "Use component galleries and repositories as examples to study or adapt only when they fit the product and technology stack.",
+    "These are reference links, not a request to install libraries or change Kaos."
+  ],
+  "sources": [
+    {
+      "id": "uiux.w3c.aria_apg",
+      "category_ids": [
+        "uiux.data_tables.row_actions",
+        "uiux.search.command_palette",
+        "uiux.feedback.notifications",
+        "uiux.sharing.permissions"
+      ],
+      "title": "WAI-ARIA Authoring Practices Guide",
+      "type": "Official accessibility guidance and GitHub source",
+      "urls": [
+        {
+          "label": "Guide",
+          "url": "https://www.w3.org/WAI/ARIA/apg/"
+        },
+        {
+          "label": "GitHub repository",
+          "url": "https://github.com/w3c/aria-practices"
+        }
+      ],
+      "use_for": "Accessible widget patterns, keyboard behavior, roles, states, accessible names, and functional examples.",
+      "repo_status_at_check": {
+        "public": true,
+        "archived": false,
+        "last_pushed_utc": "2026-12-16T20:24:42Z"
+      }
+    },
+    {
+      "id": "uiux.material3.components",
+      "category_ids": [
+        "uiux.data_tables.row_actions",
+        "uiux.search.command_palette"
+      ],
+      "title": "Material Design 3 Components",
+      "type": "Official design-system guidance",
+      "urls": [
+        {
+          "label": "Components",
+          "url": "https://m3.material.io/components/"
+        },
+        {
+          "label": "Search app-bar guidelines",
+          "url": "https://m3.material.io/components/app-bars/guidelines"
+        }
+      ],
+      "use_for": "Visual and interaction conventions for icon buttons, menus, search fields, toolbars, and related components.",
+      "notes": "Use as a design reference; it does not require adopting Material styling."
+    },
+    {
+      "id": "uiux.material3.motion",
+      "category_ids": [
+        "motion.uiux_animation"
+      ],
+      "title": "Material Design 3 Motion",
+      "type": "Official design-system guidance",
+      "urls": [
+        {
+          "label": "Motion",
+          "url": "https://m3.material.io/styles/motion"
+        }
+      ],
+      "use_for": "Motion principles and transitions within interface components."
+    },
+    {
+      "id": "uiux.radix.primitives",
+      "category_ids": [
+        "uiux.data_tables.row_actions",
+        "uiux.search.command_palette"
+      ],
+      "title": "Radix Primitives",
+      "type": "Accessible component documentation and GitHub repository",
+      "urls": [
+        {
+          "label": "Documentation",
+          "url": "https://www.radix-ui.com/primitives/docs/overview/introduction"
+        },
+        {
+          "label": "GitHub repository",
+          "url": "https://github.com/radix-ui/primitives"
+        }
+      ],
+      "use_for": "Implementation examples for accessible menus, tooltips, dialogs, and other UI primitives.",
+      "notes": "React-oriented. Study the interaction behavior even when the target stack differs.",
+      "repo_status_at_check": {
+        "public": true,
+        "archived": false,
+        "last_pushed_utc": "2026-12-17T23:42:27Z",
+        "license": "MIT"
+      }
+    },
+    {
+      "id": "uiux.reui.data_grid",
+      "category_ids": [
+        "uiux.data_tables.row_actions",
+        "uiux.data_tables.density",
+        "uiux.data_tables.status"
+      ],
+      "title": "ReUI Data Grid",
+      "type": "Official component documentation",
+      "urls": [
+        {
+          "label": "Data grid overview",
+          "url": "https://reui.io/components/data-grid"
+        },
+        {
+          "label": "Base data grid docs",
+          "url": "https://reui.io/docs/components/base/data-grid"
+        }
+      ],
+      "use_for": "Data-grid layout, pinned columns, row actions, density, and dashboard table examples.",
+      "notes": "The general data-grid pages were verified. The exact Pro block ID data-grid-base-1 remains from the user-provided reference and was not independently confirmed on those pages."
+    },
+    {
+      "id": "uiux.cmdk.command_menu",
+      "category_ids": [
+        "uiux.search.command_palette"
+      ],
+      "title": "cmdk",
+      "type": "GitHub implementation example",
+      "urls": [
+        {
+          "label": "GitHub repository",
+          "url": "https://github.com/dip/cmdk"
+        }
+      ],
+      "use_for": "A fast, unstyled React command menu and searchable command-palette interaction.",
+      "notes": "React-specific. GitHub reports it as not archived, with its latest push on 2025-10-29; check current compatibility before considering code reuse.",
+      "repo_status_at_check": {
+        "public": true,
+        "archived": false,
+        "last_pushed_utc": "2025-10-29T04:13:58Z",
+        "license": "MIT"
+      }
+    },
+    {
+      "id": "visuals.blender.manual",
+      "category_ids": [
+        "visuals.3d_modeling",
+        "motion.video_animation",
+        "motion.visual_effects"
+      ],
+      "title": "Blender Reference Manual",
+      "type": "Official software documentation",
+      "urls": [
+        {
+          "label": "Manual home",
+          "url": "https://docs.blender.org/manual/en/latest/"
+        },
+        {
+          "label": "Modeling",
+          "url": "https://docs.blender.org/manual/en/latest/modeling/"
+        },
+        {
+          "label": "Animation and rigging",
+          "url": "https://docs.blender.org/manual/en/latest/animation/"
+        },
+        {
+          "label": "Compositing",
+          "url": "https://docs.blender.org/manual/en/latest/compositing/"
+        },
+        {
+          "label": "Video editing",
+          "url": "https://docs.blender.org/manual/en/latest/video_editing/"
+        }
+      ],
+      "use_for": "3D modeling, rigging, animation, compositing, motion tracking, and video-editing workflows."
+    },
+    {
+      "id": "visuals.khronos.gltf_assets",
+      "category_ids": [
+        "visuals.3d_modeling"
+      ],
+      "title": "Khronos glTF Sample Assets",
+      "type": "Curated asset repository and browser",
+      "urls": [
+        {
+          "label": "GitHub repository",
+          "url": "https://github.com/KhronosGroup/glTF-Sample-Assets"
+        },
+        {
+          "label": "Asset browser",
+          "url": "https://github.khronos.org/glTF-Assets/"
+        }
+      ],
+      "use_for": "Inspecting glTF model features, materials, and metadata with downloadable sample assets.",
+      "notes": "Licenses and credits vary by model; inspect the individual asset entry before reuse.",
+      "repo_status_at_check": {
+        "public": true,
+        "archived": false,
+        "last_pushed_utc": "2026-12-18T22:44:40Z",
+        "license": "Varies by asset"
+      }
+    },
+    {
+      "id": "visuals.khronos.gltf_blender_io",
+      "category_ids": [
+        "visuals.3d_modeling"
+      ],
+      "title": "Khronos glTF Blender I/O",
+      "type": "Official importer/exporter GitHub repository",
+      "urls": [
+        {
+          "label": "GitHub repository",
+          "url": "https://github.com/KhronosGroup/glTF-Blender-IO"
+        },
+        {
+          "label": "Blender glTF export documentation",
+          "url": "https://docs.blender.org/manual/en/latest/addons/import_export/scene_gltf2.html"
+        }
+      ],
+      "use_for": "Preparing Blender models for glTF delivery to web-based 3D viewers.",
+      "repo_status_at_check": {
+        "public": true,
+        "archived": false,
+        "last_pushed_utc": "2026-12-16T20:02:47Z",
+        "license": "Apache-2.0"
+      }
+    },
+    {
+      "id": "visuals.threejs.core",
+      "category_ids": [
+        "visuals.3d_modeling",
+        "motion.visual_effects"
+      ],
+      "title": "Three.js",
+      "type": "Official web 3D documentation, examples, and GitHub repository",
+      "urls": [
+        {
+          "label": "Manual",
+          "url": "https://threejs.org/manual/"
+        },
+        {
+          "label": "Examples",
+          "url": "https://threejs.org/examples/"
+        },
+        {
+          "label": "GitHub repository",
+          "url": "https://github.com/mrdoob/three.js"
+        }
+      ],
+      "use_for": "Browser-based 3D scenes, cameras, lighting, geometry, materials, and interactive examples.",
+      "repo_status_at_check": {
+        "public": true,
+        "archived": false,
+        "last_pushed_utc": "2026-12-19T10:19:35Z",
+        "license": "MIT"
+      }
+    },
+    {
+      "id": "visuals.react_three_fiber",
+      "category_ids": [
+        "visuals.3d_modeling",
+        "motion.visual_effects"
+      ],
+      "title": "React Three Fiber",
+      "type": "React renderer documentation and GitHub repository",
+      "urls": [
+        {
+          "label": "Documentation",
+          "url": "https://docs.pmnd.rs/react-three-fiber/getting-started/introduction"
+        },
+        {
+          "label": "GitHub repository",
+          "url": "https://github.com/pmndrs/react-three-fiber"
+        }
+      ],
+      "use_for": "Declarative and interactive Three.js scenes when the target application uses React.",
+      "notes": "Optional React-specific reference; use plain Three.js for non-React implementations.",
+      "repo_status_at_check": {
+        "public": true,
+        "archived": false,
+        "last_pushed_utc": "2026-12-08T15:33:10Z",
+        "license": "MIT"
+      }
+    },
+    {
+      "id": "motion.threejs.postprocessing_docs",
+      "category_ids": [
+        "motion.visual_effects"
+      ],
+      "title": "Three.js Post-Processing Guide",
+      "type": "Official documentation and examples",
+      "urls": [
+        {
+          "label": "How to use post-processing",
+          "url": "https://threejs.org/manual/pages/how-to-use-post-processing.html"
+        },
+        {
+          "label": "Post-processing examples",
+          "url": "https://threejs.org/examples/?q=postprocessing"
+        }
+      ],
+      "use_for": "EffectComposer workflows, render passes, shaders, and effects such as blur, bloom, and glitch."
+    },
+    {
+      "id": "motion.pmndrs.postprocessing",
+      "category_ids": [
+        "motion.visual_effects"
+      ],
+      "title": "pmndrs postprocessing",
+      "type": "Three.js effects GitHub repository",
+      "urls": [
+        {
+          "label": "GitHub repository",
+          "url": "https://github.com/pmndrs/postprocessing"
+        },
+        {
+          "label": "Documentation and demos",
+          "url": "https://pmndrs.github.io/postprocessing/"
+        }
+      ],
+      "use_for": "A maintained implementation example for Three.js image effects and composable passes.",
+      "repo_status_at_check": {
+        "public": true,
+        "archived": false,
+        "last_pushed_utc": "2026-12-18T16:30:23Z",
+        "license": "Zlib"
+      }
+    },
+    {
+      "id": "motion.motion_canvas",
+      "category_ids": [
+        "motion.video_animation"
+      ],
+      "title": "Motion Canvas",
+      "type": "Open-source animation tool documentation and GitHub repository",
+      "urls": [
+        {
+          "label": "Documentation",
+          "url": "https://motioncanvas.io/docs/"
+        },
+        {
+          "label": "GitHub repository",
+          "url": "https://github.com/motion-canvas/motion-canvas"
+        }
+      ],
+      "use_for": "Code-based informative vector animations with a real-time preview and voice-over synchronization.",
+      "notes": "The project describes itself as a specialized animation tool, not a replacement for traditional video-editing software.",
+      "repo_status_at_check": {
+        "public": true,
+        "archived": false,
+        "last_pushed_utc": "2026-07-02T20:01:32Z",
+        "license": "MIT"
+      }
+    },
+    {
+      "id": "motion.motion_for_react",
+      "category_ids": [
+        "motion.uiux_animation"
+      ],
+      "title": "Motion for React",
+      "type": "UI animation documentation and GitHub repository",
+      "urls": [
+        {
+          "label": "React documentation",
+          "url": "https://motion.dev/docs/react"
+        },
+        {
+          "label": "Reduced-motion guidance",
+          "url": "https://motion.dev/docs/react-accessibility"
+        },
+        {
+          "label": "GitHub repository",
+          "url": "https://github.com/motiondivision/motion"
+        }
+      ],
+      "use_for": "Interface transitions, layout changes, gestures, and reduced-motion-aware interactions.",
+      "notes": "React-oriented; use the behavioral guidance independently of the library when the target stack differs.",
+      "repo_status_at_check": {
+        "public": true,
+        "archived": false,
+        "last_pushed_utc": "2026-12-15T11:20:14Z",
+        "license": "MIT"
+      }
+    },
+    {
+      "id": "motion.wcag_reduced_motion",
+      "category_ids": [
+        "motion.uiux_animation",
+        "motion.video_animation",
+        "motion.visual_effects"
+      ],
+      "title": "Reduced-motion accessibility guidance",
+      "type": "W3C guidance and MDN documentation",
+      "urls": [
+        {
+          "label": "WCAG 2.3.3 Animation from Interactions",
+          "url": "https://www.w3.org/WAI/WCAG22/Understanding/animation-from-interactions"
+        },
+        {
+          "label": "WCAG prefers-reduced-motion technique",
+          "url": "https://www.w3.org/WAI/WCAG22/Techniques/css/C39"
+        },
+        {
+          "label": "MDN prefers-reduced-motion",
+          "url": "https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/At-rules/%40media/prefers-reduced-motion"
+        }
+      ],
+      "use_for": "Designing motion controls and respecting system reduced-motion preferences.",
+      "notes": "WCAG 2.3.3 is Level AAA. It concerns non-essential motion animation triggered by interaction."
+    },
+    {
+      "id": "motion.magic_ui_gallery",
+      "category_ids": [
+        "motion.uiux_animation",
+        "motion.visual_effects"
+      ],
+      "title": "Magic UI",
+      "type": "Animated component and effect gallery with GitHub source",
+      "urls": [
+        {
+          "label": "Documentation",
+          "url": "https://magicui.design/docs"
+        },
+        {
+          "label": "GitHub repository",
+          "url": "https://github.com/magicuidesign/magicui"
+        }
+      ],
+      "use_for": "Visual studies of animated interface components, text effects, backgrounds, and hero treatments.",
+      "notes": "React and Tailwind-oriented examples. Treat as visual references unless a later task approves implementation reuse.",
+      "repo_status_at_check": {
+        "public": true,
+        "archived": false,
+        "last_pushed_utc": "2026-12-19T16:29:35Z",
+        "license": "MIT"
+      }
+    },
+    {
+      "id": "motion.react_bits_gallery",
+      "category_ids": [
+        "motion.uiux_animation",
+        "motion.visual_effects",
+        "visuals.3d_modeling"
+      ],
+      "title": "React Bits",
+      "type": "Animated component and effect gallery with GitHub source",
+      "urls": [
+        {
+          "label": "Documentation and live examples",
+          "url": "https://reactbits.dev/"
+        },
+        {
+          "label": "GitHub repository",
+          "url": "https://github.com/DavidHDev/react-bits"
+        }
+      ],
+      "use_for": "Visual studies of micro-interactions, text animation, interactive components, backgrounds, and WebGL effects.",
+      "notes": "React-focused. The official site states MIT plus Commons Clause; review its current license and third-party notices before reusing code or effects.",
+      "repo_status_at_check": {
+        "public": true,
+        "archived": false,
+        "last_pushed_utc": "2026-12-19T00:03:30Z",
+        "license": "MIT + Commons Clause per official site"
+      }
+    },
+    {
+      "id": "uiux.csswg.color_interpolation",
+      "category_ids": [
+        "uiux.color.gradients"
+      ],
+      "title": "CSS Color interpolation and gradients",
+      "type": "W3C CSS specification and MDN reference",
+      "urls": [
+        {
+          "label": "CSS Color Module Level 4",
+          "url": "https://www.w3.org/TR/css-color-4/"
+        },
+        {
+          "label": "MDN color-interpolation-method",
+          "url": "https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Values/color-interpolation-method"
+        }
+      ],
+      "use_for": "CSS gradient color-space interpolation, OKLCH syntax, and current browser compatibility links.",
+      "notes": "The CSS Color specification states that interpolation defaults to Oklab when a host syntax does not define another space. Check current browser compatibility data before relying on specific browser-version claims."
+    },
+    {
+      "id": "uiux.w3c.wcag_visual_presentation",
+      "category_ids": [
+        "uiux.typography.readability"
+      ],
+      "title": "WCAG 2.2 visual presentation",
+      "type": "W3C accessibility standard guidance",
+      "urls": [
+        {
+          "label": "Understanding SC 1.4.8 Visual Presentation",
+          "url": "https://www.w3.org/WAI/WCAG22/Understanding/visual-presentation"
+        }
+      ],
+      "use_for": "Text presentation considerations, including a line-width condition of no more than 80 characters or glyphs (40 for CJK) under this criterion.",
+      "notes": "SC 1.4.8 is Level AAA. The criterion has several conditions; its line-width condition is not a universal ideal line length or a substitute for testing readability."
+    },
+    {
+      "id": "uiux.w3c.wcag_non_text_contrast",
+      "category_ids": [
+        "uiux.components.borders_dividers",
+        "uiux.visual.composition_hierarchy"
+      ],
+      "title": "WCAG 2.2 non-text contrast",
+      "type": "W3C accessibility standard guidance",
+      "urls": [
+        {
+          "label": "Understanding SC 1.4.11 Non-text Contrast",
+          "url": "https://www.w3.org/WAI/WCAG22/Understanding/non-text-contrast"
+        }
+      ],
+      "use_for": "Contrast of visual information needed to identify user-interface components and states, and meaningful graphical objects.",
+      "notes": "SC 1.4.11 is Level AA and generally requires 3:1 against adjacent colors for the covered visual information. It does not require a visible boundary when other visual cues identify the component."
+    },
+    {
+      "id": "uiux.csswg.responsive_grid",
+      "category_ids": [
+        "uiux.layout.foundations"
+      ],
+      "title": "CSS Grid and sizing specifications",
+      "type": "W3C CSS specifications",
+      "urls": [
+        {
+          "label": "CSS Grid Layout Module Level 2",
+          "url": "https://www.w3.org/TR/css-grid-2/"
+        },
+        {
+          "label": "CSS Box Sizing Module Level 4",
+          "url": "https://www.w3.org/TR/css-sizing-4/"
+        }
+      ],
+      "use_for": "Grid tracks, responsive sizing, and layout constraints that support responsive card and column layouts."
+    },
+    {
+      "id": "uiux.csswg.image_sizing",
+      "category_ids": [
+        "uiux.images.media_layout"
+      ],
+      "title": "CSS image sizing and aspect ratio specifications",
+      "type": "W3C CSS specifications",
+      "urls": [
+        {
+          "label": "CSS Box Sizing Module Level 4",
+          "url": "https://www.w3.org/TR/css-sizing-4/"
+        },
+        {
+          "label": "CSS Images Module Level 3",
+          "url": "https://www.w3.org/TR/css-images-3/"
+        }
+      ],
+      "use_for": "Preferred aspect ratios and object fitting/cropping behavior for images and other replaced content."
+    }
+  ]
+}

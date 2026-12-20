@@ -1,0 +1,112 @@
+{
+  "schema_version": "1.0",
+  "library": "Cloak UI/UX Reference Shelf",
+  "purpose": "Keep reusable design references outside Kaos and route Cloak to the references relevant to each design task.",
+  "online_source_catalog_file": "cloak_uiux_online_sources.json",
+  "routing_policy": [
+    "Match the task's interface, medium, and interaction to one or more category IDs, then retrieve only the listed reference files.",
+    "Treat references as adaptable guidance, not mandatory specifications.",
+    "Treat numeric prescriptions in user-provided excerpts as heuristics unless an authoritative standard or verified source supports them.",
+    "If a reference is marked partial or teaser-only, do not invent its missing details; retrieve its full source or skip those details.",
+    "Preserve product requirements, accessibility, and existing design decisions when adapting a reference.",
+    "Use online sources as research pointers; do not add their code or dependencies unless the task separately asks for implementation."
+  ],
+  "categories": [
+    {
+      "id": "uiux.data_tables.row_actions",
+      "folder": "Data Tables and Row Actions",
+      "use_when": ["data-table row actions", "action columns", "icon buttons", "overflow menus", "tooltips"],
+      "references": ["reui_pro_data_grid_row_actions.json"]
+    },
+    {
+      "id": "uiux.data_tables.density",
+      "folder": "Data Tables and Row Actions",
+      "use_when": ["table density", "compact rows", "row height", "table padding", "density presets"],
+      "references": ["data_table_density.json"]
+    },
+    {
+      "id": "uiux.data_tables.status",
+      "folder": "Data Tables and Row Actions",
+      "use_when": ["status columns", "table status labels", "status icons", "status colors", "scannable table states"],
+      "references": ["table_status_column.json"]
+    },
+    {
+      "id": "uiux.search.command_palette",
+      "folder": "Search and Command Palette",
+      "use_when": ["search fields", "global search", "command palettes", "keyboard shortcuts", "live search results"],
+      "references": ["global_search_interaction.json"]
+    },
+    {
+      "id": "uiux.layout.foundations",
+      "folder": "Layout Foundations",
+      "use_when": ["spacing", "white space", "proximity", "form spacing", "alignment", "responsive grids", "gutters", "containers", "card layouts"],
+      "references": ["layout_spacing_and_grouping.json", "layout_alignment_and_responsive_grid.json"]
+    },
+    {
+      "id": "uiux.visual.composition_hierarchy",
+      "folder": "Visual Composition and Hierarchy",
+      "use_when": ["rule of thirds", "focal placement", "visual balance", "visual weight", "contrast", "hierarchy", "type scale"],
+      "references": ["visual_composition_and_balance.json", "visual_contrast_and_hierarchy.json"]
+    },
+    {
+      "id": "uiux.typography.readability",
+      "folder": "Typography and Readability",
+      "use_when": ["line length", "reading columns", "article typography", "readability", "text measure"],
+      "references": ["article_line_length_and_readability.json"]
+    },
+    {
+      "id": "uiux.components.borders_dividers",
+      "folder": "Borders and Dividers",
+      "use_when": ["borders", "dividers", "settings panel separators", "input boundaries", "control contrast", "focus and selection boundaries"],
+      "references": ["borders_dividers_and_boundaries.json"]
+    },
+    {
+      "id": "uiux.feedback.notifications",
+      "folder": "Feedback and Notifications",
+      "use_when": ["toast messages", "notification duration", "undo actions", "hidden tab notifications", "loading states", "skeletons", "spinners"],
+      "references": ["toast_feedback_and_notifications.json", "loading_states_skeletons_and_spinners.json"]
+    },
+    {
+      "id": "uiux.sharing.permissions",
+      "folder": "Sharing and Permissions",
+      "use_when": ["share dialogs", "invites", "link access", "roles", "public links", "permission changes"],
+      "references": ["sharing_permissions_dialog.json"]
+    },
+    {
+      "id": "uiux.color.gradients",
+      "folder": "Color and Gradients",
+      "use_when": ["color palettes", "accent color proportion", "color balance", "gradients", "OKLCH", "color interpolation"],
+      "references": ["oklch_gradient_interpolation.json", "color_palette_balance_partial.json"]
+    },
+    {
+      "id": "uiux.images.media_layout",
+      "folder": "Images and Media",
+      "use_when": ["image aspect ratios", "image crops", "object-fit", "media placeholders", "image layout shifts"],
+      "references": ["image_aspect_ratios_and_cropping.json"]
+    },
+    {
+      "id": "visuals.3d_modeling",
+      "folder": "3D Modeling",
+      "use_when": ["3D objects", "models", "camera movement", "lighting", "materials", "model interaction"],
+      "references": []
+    },
+    {
+      "id": "motion.video_animation",
+      "folder": "Video Animation",
+      "use_when": ["video sequences", "storyboards", "scene transitions", "camera animation", "timing"],
+      "references": []
+    },
+    {
+      "id": "motion.visual_effects",
+      "folder": "Visual Effects",
+      "use_when": ["visual effects", "compositing", "particles", "lighting effects", "screen effects"],
+      "references": []
+    },
+    {
+      "id": "motion.uiux_animation",
+      "folder": "UI-UX Animation",
+      "use_when": ["micro-interactions", "interface transitions", "feedback animation", "loading states", "motion in controls", "easing", "reduced motion", "transition timing"],
+      "references": ["ui_motion_timing_and_accessibility.json"]
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "schema_version": "1.0",
+  "reference_id": "uiux.color.oklch_gradients",
+  "category_id": "uiux.color.gradients",
+  "title": "Choosing a color space for gradients",
+  "source": {
+    "name": "User-provided reference excerpt",
+    "excerpt_title": "Blue to yellow. Why is the middle gray?",
+    "source_url": null
+  },
+  "purpose": "Make gradient interpolation space an intentional color-design choice rather than relying on an assumed path between stops.",
+  "reference_summary": {
+    "suggested_css": "background: linear-gradient(in oklch, #2563EB, #FACC15);",
+    "excerpt_explanation": "The excerpt attributes a gray midpoint to straight sRGB interpolation and recommends OKLCH to preserve a more vivid path through intermediate hues.",
+    "technical_note": "The excerpt's claim that CSS color interpolation defaults to sRGB is stale for current CSS references: MDN currently describes Oklab as the default interpolation space. Explicitly specifying 'in oklch' still selects an intentional OKLCH path; inspect the result because the selected hue-interpolation path affects intermediate colors.",
+    "browser_versions_claimed_by_excerpt": ["Chrome 111", "Safari 16.2", "Firefox 127"],
+    "browser_support_note": "The versions above are preserved only as claims from the excerpt and were not carried forward as current support guidance. Check current compatibility data for the target browsers."
+  },
+  "design_principles": ["Color interpolation", "Perceptual color spaces", "Intentional hue path"],
+  "adaptation_guidance": [
+    "Compare sRGB, Oklab, and OKLCH outputs with the actual colors and background used in the product.",
+    "Check browser support and visual output on the target platforms before relying on a non-default interpolation method.",
+    "Do not assume OKLCH always produces a preferred gradient; validate contrast and brand color behavior."
+  ],
+  "source_url": null
+}

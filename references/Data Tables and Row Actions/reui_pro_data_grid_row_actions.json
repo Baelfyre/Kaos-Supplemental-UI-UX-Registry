@@ -1,0 +1,37 @@
+{
+  "schema_version": "1.0",
+  "reference_id": "uiux.data_tables.row_actions.reui_pro_data_grid_base_1",
+  "category_id": "uiux.data_tables.row_actions",
+  "title": "Compact table row actions",
+  "source": {
+    "name": "ReUI Pro",
+    "component": "Customers block",
+    "component_id": "data-grid-base-1",
+    "url": null,
+    "url_note": "No source URL was included with the reference."
+  },
+  "purpose": "Keep row actions usable without letting an action column crowd the table's data columns.",
+  "reference_summary": {
+    "problem": "Eight labelled buttons in every row can push other columns out of view.",
+    "pattern": [
+      "Show View, Edit, and Delete as compact icon buttons in each row.",
+      "Move less-used actions into a visible ellipsis overflow menu.",
+      "Give each icon a clear tooltip naming its action."
+    ],
+    "reported_component_actions": ["View", "Edit", "Delete", "More actions"]
+  },
+  "design_principles": [
+    "Progressive disclosure",
+    "Visual hierarchy",
+    "Reduced cognitive load",
+    "Recognition rather than recall",
+    "Efficient use of horizontal space"
+  ],
+  "adaptation_guidance": [
+    "Keep only genuinely frequent actions visible; put secondary actions in the overflow menu.",
+    "Use accessible names for icon buttons. Tooltips should also appear on keyboard focus, not only mouse hover.",
+    "Make the overflow menu keyboard-operable and ensure it does not clip at the viewport edge.",
+    "Confirm destructive actions such as Delete when the product's risk warrants it."
+  ],
+  "source_url": null
+}

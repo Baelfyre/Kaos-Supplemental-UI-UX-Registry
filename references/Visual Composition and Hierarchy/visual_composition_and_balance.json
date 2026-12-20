@@ -1,0 +1,35 @@
+{
+  "schema_version": "1.0",
+  "reference_id": "uiux.visual.composition_balance",
+  "category_id": "uiux.visual.composition_hierarchy",
+  "title": "Rule of thirds and visual balance",
+  "source": {
+    "name": "User-provided reference excerpts",
+    "excerpt_titles": ["Horizon dead center. Your image is cut in half.", "Everything heavy sits on the left. The screen tips over."],
+    "source_url": null,
+    "attribution_note": "The rule-of-thirds excerpt attributes the convention to John Thomas Smith in 1797; that historical attribution has not been independently checked here."
+  },
+  "purpose": "Arrange focal points, open space, and visual weight so a composition feels intentional and balanced.",
+  "reference_summary": {
+    "rule_of_thirds": [
+      "Use a 3-by-3 guide to explore focal placement near one of its four intersections.",
+      "Try unequal one-third/two-thirds divisions when one side should carry more importance than the other.",
+      "Place horizons, image boundaries, or dividers near a third when that improves the composition instead of defaulting to a half.",
+      "For a face or product facing sideways, place it near a vertical third and try leaving about two-thirds of the available space in the direction it faces.",
+      "Center a naturally symmetric subject when symmetry is the stronger choice."
+    ],
+    "visual_balance": [
+      "Judge visual weight by size, darkness, saturation, and distance from the center, not by counting elements.",
+      "A small bright accent may balance a larger muted area; the excerpt gives a 3–4-times size comparison as a heuristic.",
+      "Use the lever analogy as a thought experiment: an element twice as far from the center may need about half the visual weight to balance a nearer one.",
+      "Check whether one half carries substantially more dark mass than the other; the excerpt suggests roughly 60% as a warning threshold.",
+      "A little more weight in the lower half can make a composition feel grounded."
+    ]
+  },
+  "design_principles": ["Focal hierarchy", "Asymmetrical balance", "Visual weight", "Compositional convention"],
+  "adaptation_guidance": [
+    "Use thirds and balance checks as composition aids, not mandatory placement rules.",
+    "Review the composition at its actual display size and alongside nearby text and controls."
+  ],
+  "source_url": null
+}

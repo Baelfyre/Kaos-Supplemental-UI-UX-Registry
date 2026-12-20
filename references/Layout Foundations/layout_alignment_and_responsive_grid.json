@@ -1,0 +1,36 @@
+{
+  "schema_version": "1.0",
+  "reference_id": "uiux.layout.alignment_responsive_grid",
+  "category_id": "uiux.layout.foundations",
+  "title": "Alignment edges and responsive grid",
+  "source": {
+    "name": "User-provided reference excerpts",
+    "excerpt_titles": ["Five blocks, five left edges.", "Most layouts that feel off are not off by much: the gaps just disagree."],
+    "source_url": null
+  },
+  "purpose": "Create intentional alignment and predictable responsive structure across page sections, forms, and card lists.",
+  "reference_summary": {
+    "alignment": [
+      "Choose one primary screen edge and keep the total number of major alignment lines small, usually two or three.",
+      "Align related edges exactly, or offset them enough to look intentional; the excerpt flags 1–4 px as a likely accidental mismatch and 16 px or more as a clearer offset.",
+      "Use a spacing grid such as 8 px as a starting scale, while allowing smaller increments when the design system needs them.",
+      "Left-align text and right-align numeric table values when that improves scanning.",
+      "Give elements a clear relationship to a shared edge or group."
+    ],
+    "responsive_grid": [
+      "The excerpt proposes 12 columns on desktop and 4 on mobile, with 24 px desktop and 16 px mobile gutters.",
+      "Let outer margins flex while keeping content within a maximum container width; the excerpt uses 1200 px as an example cap.",
+      "Allow card lists to reflow independently with auto-fit and a minimum card width."
+    ],
+    "form_row_width": "The related spacing excerpt suggests keeping a wide-row label and value within about 600 px."
+  },
+  "css_example": {
+    "card_grid_template_columns": "repeat(auto-fit, minmax(min(100%, 16rem), 1fr))"
+  },
+  "design_principles": ["Alignment", "Consistency", "Responsive layout", "Proportion"],
+  "adaptation_guidance": [
+    "Treat column counts, gutters, widths, and pixel thresholds as example tokens; select values for the product's content and breakpoints.",
+    "Check the actual narrowest and widest viewports so the grid does not create overflow or overly long text rows."
+  ],
+  "source_url": null
+}

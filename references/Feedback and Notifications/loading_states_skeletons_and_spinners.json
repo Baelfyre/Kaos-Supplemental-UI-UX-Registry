@@ -1,0 +1,24 @@
+{
+  "schema_version": "1.0",
+  "reference_id": "uiux.feedback.loading_states",
+  "category_id": "uiux.feedback.notifications",
+  "title": "Loading states: skeletons and spinners",
+  "source": {
+    "name": "User-provided reference teaser",
+    "excerpt_title": "Spinners make users wait. Skeletons make them anticipate.",
+    "source_url": null
+  },
+  "purpose": "Capture a future reference about choosing and designing loading feedback.",
+  "reference_summary": {
+    "provided_claim": "The teaser contrasts spinners with skeletons and frames skeletons as helping users anticipate content.",
+    "missing_details": "No decision rules, timing thresholds, layout guidance, accessibility guidance, or source details were provided."
+  },
+  "completeness": "teaser_only",
+  "design_principles": ["System status visibility", "Perceived progress", "Content continuity"],
+  "adaptation_guidance": [
+    "Treat the slogan as a design hypothesis, not a rule that skeletons are always preferable.",
+    "Choose loading feedback based on whether the content structure is predictable and whether the wait is brief or extended.",
+    "Retrieve the full source before applying specific thresholds or implementation details."
+  ],
+  "source_url": null
+}

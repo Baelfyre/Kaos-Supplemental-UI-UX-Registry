@@ -1,0 +1,36 @@
+{
+  "schema_version": "1.0",
+  "reference_id": "uiux.layout.spacing_grouping",
+  "category_id": "uiux.layout.foundations",
+  "title": "Spacing, proximity, and visual grouping",
+  "source": {
+    "name": "User-provided reference excerpts",
+    "excerpt_titles": ["Which field does this label belong to?", "Every pixel is filled. The eye has nowhere to start."],
+    "source_url": null
+  },
+  "purpose": "Use spacing to show which labels, fields, captions, and controls belong together, while keeping layouts readable and calm.",
+  "reference_summary": {
+    "field_spacing": [
+      "Keep a field label about 8 px from its own control and a larger gap, around 24 px, from the preceding field group.",
+      "Make the label-to-field gap clearly smaller than the gap to the previous group; similar gaps can make a label appear to belong to both.",
+      "Give a section heading at least about twice as much space above as below so it reads as the start of the section beneath it.",
+      "Keep a form action about 16–24 px below the last field and aligned with the form content.",
+      "Keep a caption closer to its image than to the following paragraph; the excerpt suggests half the next gap or less."
+    ],
+    "grouping_and_whitespace": [
+      "Use proximity to group related content; the excerpt suggests outer group spacing at least twice the spacing inside the group.",
+      "Give the primary content the largest gap; the excerpt suggests at least twice any other gap.",
+      "Keep spacing levels clearly distinct: equal gaps or gaps around twice one another are easier to interpret than near-equal values such as 12 px and 14 px.",
+      "When space is tight, remove or simplify content before compressing every gap.",
+      "Use spacing or a subtle background change before adding decorative borders.",
+      "The excerpt's 30–50% empty-screen target is a composition prompt, not a quota."
+    ]
+  },
+  "design_principles": ["Proximity", "Gestalt grouping", "Visual hierarchy", "Consistent spacing scale"],
+  "adaptation_guidance": [
+    "Treat the pixel values and ratios as starting heuristics, not universal requirements; tune them to the typography, density, and viewport.",
+    "Associate every form label programmatically with its control. Visual proximity alone is not an accessible label.",
+    "Treat the excerpt's 8 px, 24 px, 2-times, 16–24 px, and 30–50% values as starting heuristics, not universal requirements."
+  ],
+  "source_url": null
+}

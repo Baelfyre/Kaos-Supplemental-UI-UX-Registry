@@ -1,0 +1,23 @@
+{
+  "schema_version": "1.0",
+  "reference_id": "uiux.color.palette_balance_partial",
+  "category_id": "uiux.color.gradients",
+  "title": "Color palette balance: incomplete teaser",
+  "source": {
+    "name": "User-provided reference teaser",
+    "excerpt_title": "Two colors that match. Then a third one shows up at the same size, and the whole screen looks cheap.",
+    "source_url": null
+  },
+  "purpose": "Keep a pointer to a future reference about the proportion and visual weight of accent colors.",
+  "reference_summary": {
+    "provided_claim": "The teaser says the missing method uses a ratio, a count, and a blur test.",
+    "missing_details": "No ratio, recommended color count, blur-test procedure, or examples were included."
+  },
+  "completeness": "teaser_only",
+  "design_principles": ["Color hierarchy", "Proportion", "Visual balance"],
+  "adaptation_guidance": [
+    "Do not infer a palette ratio or maximum color count from this teaser.",
+    "A blur test may help inspect broad visual weight, but its method and acceptance criteria must come from the full source."
+  ],
+  "source_url": null
+}

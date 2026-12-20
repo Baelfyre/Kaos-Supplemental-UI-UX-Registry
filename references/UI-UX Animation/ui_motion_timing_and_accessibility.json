@@ -1,0 +1,27 @@
+{
+  "schema_version": "1.0",
+  "reference_id": "motion.uiux.animation.timing_accessibility",
+  "category_id": "motion.uiux_animation",
+  "title": "Interface motion timing and reduced motion",
+  "source": {
+    "name": "User-provided reference excerpt",
+    "excerpt_title": "Linear motion is a quick tell of a UI nobody tuned.",
+    "source_url": null
+  },
+  "purpose": "Use brief, purposeful motion to make interface responses feel clear while respecting reduced-motion preferences.",
+  "reference_summary": {
+    "guidance": [
+      "The excerpt suggests ease-out timing for interface responses that begin promptly.",
+      "It suggests 100–300 ms for many transitions and cautions against longer durations unless the motion needs them.",
+      "Prefer transform for movement and opacity for fading when those properties express the intended effect.",
+      "Honor prefers-reduced-motion; the excerpt proposes keeping a fade while removing travel."
+    ]
+  },
+  "design_principles": ["Responsive feedback", "Purposeful motion", "Performance-aware animation", "Reduced motion"],
+  "adaptation_guidance": [
+    "Treat easing and duration values as starting points; tune them to the distance, purpose, and interruption cost of the motion.",
+    "Provide a reduced-motion alternative that preserves status and function; do not assume a fade is always appropriate.",
+    "WCAG 2.3.3 Animation from Interactions is a Level AAA criterion for non-essential motion animation triggered by interaction; follow the product's accessibility target and system preference support."
+  ],
+  "source_url": null
+}

@@ -1,0 +1,28 @@
+{
+  "schema_version": "1.0",
+  "reference_id": "uiux.components.borders_dividers",
+  "category_id": "uiux.components.borders_dividers",
+  "title": "Borders, dividers, and control boundaries",
+  "source": {
+    "name": "User-provided reference excerpt",
+    "excerpt_title": "Your settings page has a dozen borders. It needs one.",
+    "source_url": null
+  },
+  "purpose": "Use separators to clarify structure and state without boxing every group or turning a settings page into a spreadsheet.",
+  "reference_summary": {
+    "guidance": [
+      "Use spacing or a subtle surface change to separate groups before adding a line.",
+      "Use at most one divider treatment per hierarchy level and align each divider with the content it separates.",
+      "The excerpt suggests 6–8% opacity for low-priority leftover lines and generally avoiding vertical table lines.",
+      "Reserve stronger boundaries for controls or meaningful states such as focus and selection."
+    ],
+    "accessibility_correction": "The excerpt says input borders need 3:1 contrast. WCAG 2.2 SC 1.4.11 requires 3:1 for visual information needed to identify a control or its state against adjacent colors; it does not require every control to have a visible border when another cue identifies it."
+  },
+  "design_principles": ["Grouping", "Visual restraint", "Control recognition", "State visibility"],
+  "adaptation_guidance": [
+    "Treat opacity and divider counts as style heuristics; confirm that meaningful separators remain visible in the actual theme.",
+    "Check keyboard focus and selected states independently. A decorative divider does not replace a visible focus indicator.",
+    "Do not remove table lines when row/column relationships would become harder to follow."
+  ],
+  "source_url": null
+}

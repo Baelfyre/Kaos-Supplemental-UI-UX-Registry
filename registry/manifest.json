@@ -1,0 +1,169 @@
+{
+  "schema_version": "kaos.supplemental-uiux-registry.manifest.v1",
+  "registry_id": "kaos.supplemental-uiux-reference-registry",
+  "registry_version": "0.1.0",
+  "status": "DRAFT",
+  "authority": "REFERENCE_ONLY",
+  "created_on": "2026-12-20",
+  "purpose": "Index and integrity inventory for reusable UI, UX, motion, visual, and accessibility references used by Kaos specialists.",
+  "entry_count": 19,
+  "entries": [
+    {
+      "reference_id": "uiux.components.borders_dividers",
+      "entry_type": "REFERENCE_GUIDANCE",
+      "category_id": "uiux.components.borders_dividers",
+      "title": "Borders, dividers, and control boundaries",
+      "path": "references/Borders and Dividers/borders_dividers_and_boundaries.json",
+      "sha256": "08f5e39c212dc1f8cd50d3665d8b88b9baba8979497e975a00cedf973896dfdb"
+    },
+    {
+      "reference_id": "uiux.color.palette_balance_partial",
+      "entry_type": "REFERENCE_GUIDANCE",
+      "category_id": "uiux.color.gradients",
+      "title": "Color palette balance: incomplete teaser",
+      "path": "references/Color and Gradients/color_palette_balance_partial.json",
+      "sha256": "f466ef29e62884fd8b60e3163c6ef5779c922d9e4c71e363efdd511a44ed8d1b",
+      "completeness": "teaser_only"
+    },
+    {
+      "reference_id": "uiux.color.oklch_gradients",
+      "entry_type": "REFERENCE_GUIDANCE",
+      "category_id": "uiux.color.gradients",
+      "title": "Choosing a color space for gradients",
+      "path": "references/Color and Gradients/oklch_gradient_interpolation.json",
+      "sha256": "00013eae85bb79e3edddf4551728249043522e6ca0852eb3c9724dbdee8b18dc"
+    },
+    {
+      "reference_id": "uiux.data_tables.density",
+      "entry_type": "REFERENCE_GUIDANCE",
+      "category_id": "uiux.data_tables.density",
+      "title": "Data-table density presets",
+      "path": "references/Data Tables and Row Actions/data_table_density.json",
+      "sha256": "3e6b04fcb909a2cf10315c62d4769e981e19ad03a781772b4a67e4ead7da4715"
+    },
+    {
+      "reference_id": "uiux.data_tables.row_actions.reui_pro_data_grid_base_1",
+      "entry_type": "REFERENCE_GUIDANCE",
+      "category_id": "uiux.data_tables.row_actions",
+      "title": "Compact table row actions",
+      "path": "references/Data Tables and Row Actions/reui_pro_data_grid_row_actions.json",
+      "sha256": "b817cc9e2e96e028e2cfdea3dc4ecb7c1b1d5343f83246622208f86a330c04ef"
+    },
+    {
+      "reference_id": "uiux.data_tables.status_column",
+      "entry_type": "REFERENCE_GUIDANCE",
+      "category_id": "uiux.data_tables.status",
+      "title": "Compact and scannable table statuses",
+      "path": "references/Data Tables and Row Actions/table_status_column.json",
+      "sha256": "c5ab54d17f4d355e77f089efe3409ea07cacdb804052313dcb4f63d77eaa43b2",
+      "completeness": "partial"
+    },
+    {
+      "reference_id": "uiux.feedback.loading_states",
+      "entry_type": "REFERENCE_GUIDANCE",
+      "category_id": "uiux.feedback.notifications",
+      "title": "Loading states: skeletons and spinners",
+      "path": "references/Feedback and Notifications/loading_states_skeletons_and_spinners.json",
+      "sha256": "142bbe8db1cadaeef062ff2626b894ef0833ab9af3856551adab1da9df2f9e35",
+      "completeness": "teaser_only"
+    },
+    {
+      "reference_id": "uiux.feedback.toast_notifications",
+      "entry_type": "REFERENCE_GUIDANCE",
+      "category_id": "uiux.feedback.notifications",
+      "title": "Toast duration, placement, and recovery",
+      "path": "references/Feedback and Notifications/toast_feedback_and_notifications.json",
+      "sha256": "cab97b45300613f0c34bc5280ea57feb5e4be54a00bec46848186cad2d63a8d4",
+      "completeness": "teaser_only"
+    },
+    {
+      "reference_id": "uiux.images.aspect_ratio_cropping",
+      "entry_type": "REFERENCE_GUIDANCE",
+      "category_id": "uiux.images.media_layout",
+      "title": "Consistent image ratios and intentional crops",
+      "path": "references/Images and Media/image_aspect_ratios_and_cropping.json",
+      "sha256": "30f2b0919eb9a8555baf7db81fd7f201e04138e44a2e45ccee512c0337e17753"
+    },
+    {
+      "reference_id": "uiux.layout.alignment_responsive_grid",
+      "entry_type": "REFERENCE_GUIDANCE",
+      "category_id": "uiux.layout.foundations",
+      "title": "Alignment edges and responsive grid",
+      "path": "references/Layout Foundations/layout_alignment_and_responsive_grid.json",
+      "sha256": "452c1cc47cf9c95e1b5362a00b9115b208679279848a550eb218336c995fa528"
+    },
+    {
+      "reference_id": "uiux.layout.spacing_grouping",
+      "entry_type": "REFERENCE_GUIDANCE",
+      "category_id": "uiux.layout.foundations",
+      "title": "Spacing, proximity, and visual grouping",
+      "path": "references/Layout Foundations/layout_spacing_and_grouping.json",
+      "sha256": "ae51f9d41e3d5ddce61253aab708f73a5a23a5ba0b8fe8d0ff1cebcd73f99055"
+    },
+    {
+      "reference_id": "uiux.search.command_palette.global_search",
+      "entry_type": "REFERENCE_GUIDANCE",
+      "category_id": "uiux.search.command_palette",
+      "title": "Discoverable global search and command palette",
+      "path": "references/Search and Command Palette/global_search_interaction.json",
+      "sha256": "6cc0d4d05e676af0aa93eefcbd43e3de5823734b4c3bb506876004817c5f3a36"
+    },
+    {
+      "reference_id": "uiux.sharing.permissions_dialog",
+      "entry_type": "REFERENCE_GUIDANCE",
+      "category_id": "uiux.sharing.permissions",
+      "title": "Share dialog access and permissions",
+      "path": "references/Sharing and Permissions/sharing_permissions_dialog.json",
+      "sha256": "5d9baafcdad1d929c085bcebb5c7b73b7b2ccd2e31eb01e9f6c4c45007f28a8f"
+    },
+    {
+      "reference_id": "uiux.typography.article_line_length",
+      "entry_type": "REFERENCE_GUIDANCE",
+      "category_id": "uiux.typography.readability",
+      "title": "Text line length and reading comfort",
+      "path": "references/Typography and Readability/article_line_length_and_readability.json",
+      "sha256": "62ca5bbd8a95ee44e5b8a2ea2d4bf8803b9ffeb9905a9eef066f1a358ebae7ef",
+      "completeness": "partial"
+    },
+    {
+      "reference_id": "motion.uiux.animation.timing_accessibility",
+      "entry_type": "REFERENCE_GUIDANCE",
+      "category_id": "motion.uiux_animation",
+      "title": "Interface motion timing and reduced motion",
+      "path": "references/UI-UX Animation/ui_motion_timing_and_accessibility.json",
+      "sha256": "2d2232028ab7110a24bb15b1c96d0a67c40c62ff5da62d501213d51992524fdb"
+    },
+    {
+      "reference_id": "uiux.visual.composition_balance",
+      "entry_type": "REFERENCE_GUIDANCE",
+      "category_id": "uiux.visual.composition_hierarchy",
+      "title": "Rule of thirds and visual balance",
+      "path": "references/Visual Composition and Hierarchy/visual_composition_and_balance.json",
+      "sha256": "e0ebf05c5ca7a9c114f4ecfc15f2992dc2f278e9dd1cadfa9f530dcbe10f2e3b"
+    },
+    {
+      "reference_id": "uiux.visual.contrast_hierarchy",
+      "entry_type": "REFERENCE_GUIDANCE",
+      "category_id": "uiux.visual.composition_hierarchy",
+      "title": "Visual contrast and hierarchy",
+      "path": "references/Visual Composition and Hierarchy/visual_contrast_and_hierarchy.json",
+      "sha256": "0fd211ec426e6047d05e7e96050654b025e796e935ebc3e5183657cacd92ef9f"
+    },
+    {
+      "reference_id": "cloak.uiux.online_sources",
+      "entry_type": "ONLINE_SOURCE_CATALOG",
+      "category_id": "registry.online_sources",
+      "title": "Cloak UI/UX Online Sources",
+      "path": "references/cloak_uiux_online_sources.json",
+      "sha256": "9bcf16b6ffd3cb3786abda68b4b682274d6e71702b9ab6d8d0637660cd5f7873"
+    },
+    {
+      "reference_id": "cloak.uiux.reference_routing",
+      "entry_type": "REFERENCE_ROUTING_MAP",
+      "category_id": "registry.reference_routing",
+      "title": "Cloak UI/UX Reference Shelf",
+      "path": "references/cloak_uiux_reference_routing.json",
+      "sha256": "b35f3ff11135631c91ff64d43a5a4c3751c867a97408fa1931b4a0837fd53fd2"
+    }
+  ]
+}

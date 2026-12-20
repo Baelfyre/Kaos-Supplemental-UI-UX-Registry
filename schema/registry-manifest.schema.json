@@ -1,0 +1,102 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/Baelfyre/Kaos-Supplemental-UI-UX-Registry/blob/main/schema/registry-manifest.schema.json",
+  "title": "Kaos Supplemental UI/UX Registry Manifest",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema_version",
+    "registry_id",
+    "registry_version",
+    "status",
+    "authority",
+    "created_on",
+    "purpose",
+    "entry_count",
+    "entries"
+  ],
+  "properties": {
+    "schema_version": {
+      "const": "kaos.supplemental-uiux-registry.manifest.v1"
+    },
+    "registry_id": {
+      "const": "kaos.supplemental-uiux-reference-registry"
+    },
+    "registry_version": {
+      "type": "string",
+      "pattern": "^[0-9]+\\.[0-9]+\\.[0-9]+$"
+    },
+    "status": {
+      "enum": [
+        "DRAFT",
+        "ADOPTED"
+      ]
+    },
+    "authority": {
+      "const": "REFERENCE_ONLY"
+    },
+    "created_on": {
+      "type": "string",
+      "format": "date"
+    },
+    "purpose": {
+      "type": "string",
+      "minLength": 1
+    },
+    "entry_count": {
+      "type": "integer",
+      "minimum": 1
+    },
+    "entries": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "reference_id",
+          "entry_type",
+          "category_id",
+          "title",
+          "path",
+          "sha256"
+        ],
+        "properties": {
+          "reference_id": {
+            "type": "string",
+            "pattern": "^[a-z0-9][a-z0-9._-]*$"
+          },
+          "entry_type": {
+            "enum": [
+              "REFERENCE_GUIDANCE",
+              "ONLINE_SOURCE_CATALOG",
+              "REFERENCE_ROUTING_MAP"
+            ]
+          },
+          "category_id": {
+            "type": "string",
+            "pattern": "^[a-z0-9][a-z0-9._-]*$"
+          },
+          "title": {
+            "type": "string",
+            "minLength": 1
+          },
+          "path": {
+            "type": "string",
+            "pattern": "^references/.+\\.json$"
+          },
+          "sha256": {
+            "type": "string",
+            "pattern": "^[0-9a-f]{64}$"
+          },
+          "completeness": {
+            "enum": [
+              "partial",
+              "teaser_only"
+            ]
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "schema_version": "1.0",
+  "reference_id": "uiux.feedback.toast_notifications",
+  "category_id": "uiux.feedback.notifications",
+  "title": "Toast duration, placement, and recovery",
+  "source": {
+    "name": "User-provided reference teaser",
+    "excerpt_title": "Your toast disappeared before anyone read it.",
+    "source_url": null
+  },
+  "purpose": "Track a future reference about notification timing, stacking, undo, and behavior when a page is hidden.",
+  "reference_summary": {
+    "provided_scope": ["How long a toast remains visible", "Placement", "Maximum stack", "When an Undo action is appropriate", "Behavior while the tab is hidden"],
+    "missing_details": "The excerpt promises seven rules and real numbers but does not include any of them."
+  },
+  "completeness": "teaser_only",
+  "design_principles": ["Timely feedback", "Recoverability", "Notification visibility"],
+  "adaptation_guidance": [
+    "Do not infer durations, placement, stack limits, or hidden-tab behavior from this teaser.",
+    "Retrieve the full source before using it as implementation guidance."
+  ],
+  "source_url": null
+}

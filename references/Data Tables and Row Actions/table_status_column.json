@@ -1,0 +1,33 @@
+{
+  "schema_version": "1.0",
+  "reference_id": "uiux.data_tables.status_column",
+  "category_id": "uiux.data_tables.status",
+  "title": "Compact and scannable table statuses",
+  "source": {
+    "name": "User-provided reference excerpt",
+    "excerpt_title": "Your status column is the part of the table nobody actually reads.",
+    "source_url": null
+  },
+  "purpose": "Make status values quick to scan while keeping the row's record name visually primary.",
+  "reference_summary": {
+    "guidance": [
+      "Use a small, consistent set of status hues; the excerpt proposes four.",
+      "Use a restrained tint; the excerpt says 12% but does not define whether this means opacity, tint strength, or another token.",
+      "Use a consistent icon per status when it adds useful recognition.",
+      "Use a state label such as 'Active' rather than an action verb such as 'Activate'.",
+      "Keep status styling visually subordinate to the record name."
+    ],
+    "incomplete_source_details": [
+      "The excerpt does not name the four hues or statuses.",
+      "The meaning and implementation of the 12% tint are unspecified."
+    ]
+  },
+  "completeness": "partial",
+  "design_principles": ["Scannability", "Semantic labeling", "Consistent status encoding", "Visual hierarchy"],
+  "adaptation_guidance": [
+    "Do not rely on color alone; include a readable status label and ensure icon meaning is clear.",
+    "Choose colors that remain distinguishable in the active theme and meet applicable contrast needs.",
+    "Define status names and colors from the product's actual state model; do not assume the excerpt's missing mapping."
+  ],
+  "source_url": null
+}

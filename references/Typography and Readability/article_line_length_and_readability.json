@@ -1,0 +1,28 @@
+{
+  "schema_version": "1.0",
+  "reference_id": "uiux.typography.article_line_length",
+  "category_id": "uiux.typography.readability",
+  "title": "Text line length and reading comfort",
+  "source": {
+    "name": "User-provided reference excerpts",
+    "excerpt_titles": ["Every pixel is filled. The eye has nowhere to start.", "Readers don’t quit because your article is long. They quit because your lines are."],
+    "source_url": null
+  },
+  "purpose": "Keep reading columns short enough to follow comfortably without treating one character count as right for every context.",
+  "reference_summary": {
+    "guidance": [
+      "One excerpt recommends a line length of about 45–75 characters and warns that lines over about 75 may be harder to track.",
+      "For narrow reading columns, reduce the text measure rather than filling the full available width."
+    ],
+    "incomplete_source_details": [
+      "The article excerpt promises five rules and a CSS property but does not provide them; no missing rules or property have been inferred."
+    ]
+  },
+  "completeness": "partial",
+  "design_principles": ["Readable measure", "Comfortable line tracking", "Responsive typography"],
+  "adaptation_guidance": [
+    "Treat 45–75 characters as a starting range and check the actual font, language, viewport, and reading task.",
+    "WCAG 2.2 SC 1.4.8 includes a Level AAA visual-presentation condition for line width of no more than 80 characters or glyphs, with a different limit for CJK; consult the standard rather than treating the excerpt's 75-character point as a compliance threshold."
+  ],
+  "source_url": null
+}

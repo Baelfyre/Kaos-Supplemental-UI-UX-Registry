@@ -1,0 +1,28 @@
+{
+  "schema_version": "1.0",
+  "reference_id": "uiux.visual.contrast_hierarchy",
+  "category_id": "uiux.visual.composition_hierarchy",
+  "title": "Visual contrast and hierarchy",
+  "source": {
+    "name": "User-provided reference excerpt",
+    "excerpt_title": "Almost the same size looks like a mistake.",
+    "source_url": null,
+    "attribution_note": "The excerpt attributes the contrast rule to Robin Williams (1994); that attribution has not been independently checked here."
+  },
+  "purpose": "Make differences in type, tone, and emphasis look deliberate and help users identify what matters first.",
+  "reference_summary": {
+    "heuristics": [
+      "Avoid near-matching sizes or values when the difference is intended to communicate hierarchy; the excerpt uses about 10% as a caution point.",
+      "The excerpt suggests a heading around 1.5 times body size, such as 24 px over 16 px.",
+      "For gray tones intended to be the same, match them; for intentionally distinct tones, the excerpt suggests at least 15 lightness points of separation.",
+      "Use a small number of clear levels per visual property, often three or four."
+    ]
+  },
+  "design_principles": ["Contrast", "Hierarchy", "Intentional difference", "Limited visual levels"],
+  "adaptation_guidance": [
+    "Treat the percentages, ratios, and lightness-point values as visual heuristics, not accessibility criteria.",
+    "Calculate WCAG contrast ratios for text, meaningful graphics, and required control states; perceived separation alone is not a substitute.",
+    "Do not apply the excerpt's gap-size comparison here; spacing ratios are stored in the layout spacing reference."
+  ],
+  "source_url": null
+}
