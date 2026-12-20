@@ -6,7 +6,7 @@
   "authority": "REFERENCE_ONLY",
   "created_on": "2026-12-20",
   "purpose": "Index and integrity inventory for reusable UI, UX, motion, visual composition, accessibility, and 3D modeling references used by Kaos specialists.",
-  "entry_count": 21,
+  "entry_count": 22,
   "entries": [
     {
       "reference_id": "uiux.components.borders_dividers",
@@ -171,7 +171,7 @@
       "category_id": "registry.online_sources",
       "title": "Cloak UI/UX Online Sources",
       "path": "references/cloak_uiux_online_sources.json",
-      "sha256": "5a9fe5e29696b48b696f891dffa5207cc7d443ce4acb10438e857f18106413d1"
+      "sha256": "4bc3ac2cf81c6c67ff842c7df882f801079e589a4257b73e79fd9336dcf1ae76"
     },
     {
       "reference_id": "cloak.uiux.reference_routing",
@@ -179,7 +179,15 @@
       "category_id": "registry.reference_routing",
       "title": "Cloak UI/UX Reference Shelf",
       "path": "references/cloak_uiux_reference_routing.json",
-      "sha256": "7907a77c72546ac05c738c19727fbc3acf1d509e2b13bc6be6f247f9ce37f047"
+      "sha256": "10e3c3358759ea53671d00cae32054be4d5a50b84e7dd20753119c25dfc0eecc"
+    },
+    {
+      "reference_id": "visuals.3d_modeling.asset_delivery_standards",
+      "entry_type": "REFERENCE_GUIDANCE",
+      "category_id": "visuals.3d_modeling",
+      "title": "3D asset pipeline and delivery standards",
+      "path": "references/3D Modeling/3d_asset_pipeline_and_delivery_standards.json",
+      "sha256": "ed2581d8a1b6afd7f6875c2bfb4e18018d16bb9c5e7ddffe91221a8892465c0e"
     }
   ]
 }

@@ -12,7 +12,7 @@ Use the registry to inform a design already grounded in project requirements, es
 
 - `registry/manifest.json` indexes each reference and records a SHA-256 for the exact JSON file.
 - `schema/registry-manifest.schema.json` defines the manifest shape.
-- `references/` contains the 19 topic reference records, plus the Cloak online-source catalog and routing map.
+- `references/` contains the 20 topic reference records, including 3D modeling and asset-delivery guidance, plus the Cloak online-source catalog and routing map.
 
 The routing map is `references/cloak_uiux_reference_routing.json`. The online-source catalog is `references/cloak_uiux_online_sources.json`.
 

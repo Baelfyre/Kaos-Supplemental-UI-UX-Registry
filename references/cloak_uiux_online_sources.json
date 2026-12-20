@@ -647,6 +647,137 @@
       ],
       "use_for": "Understanding what ControlNet spatial conditioning does in a text-to-image diffusion pipeline.",
       "notes": "This paper concerns 2D image generation and does not establish a generic exact-geometry guarantee for a 3D model generator."
+    },
+    {
+      "id": "visuals.khronos.gltf_spec",
+      "category_ids": [
+        "visuals.3d_modeling"
+      ],
+      "title": "Khronos glTF 2.0 Specification",
+      "type": "Official 3D format specification",
+      "urls": [
+        {
+          "label": "Specification",
+          "url": "https://registry.khronos.org/glTF/specs/2.0/glTF-2.0.html"
+        }
+      ],
+      "use_for": "Normative glTF coordinate, unit, material, texture, scene, animation, and extension behavior.",
+      "notes": "Apply only when glTF is the selected delivery format."
+    },
+    {
+      "id": "visuals.openusd.official_docs",
+      "category_ids": [
+        "visuals.3d_modeling"
+      ],
+      "title": "OpenUSD official documentation",
+      "type": "Official project documentation",
+      "urls": [
+        {
+          "label": "Introduction",
+          "url": "https://openusd.org/release/intro.html"
+        },
+        {
+          "label": "UsdGeom overview and stage metadata",
+          "url": "https://openusd.org/release/user_guides/schemas/usdGeom/overview.html"
+        }
+      ],
+      "use_for": "USD scene description, composition, stage units, up-axis, and interchange behavior.",
+      "notes": "Confirm that participating tools support the schemas and composition features required by the target pipeline."
+    },
+    {
+      "id": "visuals.materialx.specification",
+      "category_ids": [
+        "visuals.3d_modeling"
+      ],
+      "title": "MaterialX Specification",
+      "type": "Official open-standard specification",
+      "urls": [
+        {
+          "label": "Specification",
+          "url": "https://materialx.org/Specification.html"
+        }
+      ],
+      "use_for": "Cross-application material and look-development descriptions.",
+      "notes": "Interchange does not guarantee identical rendering in every renderer."
+    },
+    {
+      "id": "visuals.openpbr.surface_spec",
+      "category_ids": [
+        "visuals.3d_modeling"
+      ],
+      "title": "OpenPBR Surface Specification",
+      "type": "Official computer-graphics shading-model specification",
+      "urls": [
+        {
+          "label": "Specification",
+          "url": "https://academysoftwarefoundation.github.io/OpenPBR/"
+        }
+      ],
+      "use_for": "A shared surface-shading model where the participating tools and renderers support it."
+    },
+    {
+      "id": "visuals.khronos.ktx2_spec",
+      "category_ids": [
+        "visuals.3d_modeling"
+      ],
+      "title": "Khronos KTX 2.0 Specification",
+      "type": "Official texture-container specification",
+      "urls": [
+        {
+          "label": "Specification",
+          "url": "https://registry.khronos.org/KTX/specs/2.0/ktxspec.v2.html"
+        }
+      ],
+      "use_for": "GPU-oriented texture packaging and optional universal texture/supercompression paths.",
+      "notes": "Verify required loader, extension, decoder, and platform support before using KTX2."
+    },
+    {
+      "id": "visuals.iso.step_10303_21",
+      "category_ids": [
+        "visuals.3d_modeling"
+      ],
+      "title": "ISO 10303-21:2016",
+      "type": "Official international-standard record",
+      "urls": [
+        {
+          "label": "ISO record",
+          "url": "https://www.iso.org/standard/63141.html"
+        }
+      ],
+      "use_for": "The clear-text exchange structure used by the ISO 10303 product-data series.",
+      "notes": "The receiving workflow must select the applicable STEP application protocol and version."
+    },
+    {
+      "id": "visuals.w3c.wcag_22_3d_interaction",
+      "category_ids": [
+        "visuals.3d_modeling"
+      ],
+      "title": "WCAG 2.2 for interactive 3D interfaces",
+      "type": "W3C Recommendation",
+      "urls": [
+        {
+          "label": "WCAG 2.2",
+          "url": "https://www.w3.org/TR/WCAG22/"
+        }
+      ],
+      "use_for": "Keyboard, pointer, dragging, non-text information, and motion requirements relevant to the surrounding interactive interface.",
+      "notes": "Apply by the project's conformance target. WCAG does not certify a 3D model file."
+    },
+    {
+      "id": "visuals.threejs.gltf_loader",
+      "category_ids": [
+        "visuals.3d_modeling"
+      ],
+      "title": "Three.js GLTFLoader",
+      "type": "Official renderer documentation",
+      "urls": [
+        {
+          "label": "API documentation",
+          "url": "https://threejs.org/docs/pages/GLTFLoader.html"
+        }
+      ],
+      "use_for": "Three.js glTF loading and extension/decoder support.",
+      "notes": "Verify the installed Three.js version and registered plugins used by the application."
     }
   ]
 }
