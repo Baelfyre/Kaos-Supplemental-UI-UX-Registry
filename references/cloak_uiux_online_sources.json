@@ -172,9 +172,37 @@
         {
           "label": "Video editing",
           "url": "https://docs.blender.org/manual/en/latest/video_editing/"
+        },
+        {
+          "label": "Remeshing and retopology",
+          "url": "https://docs.blender.org/manual/en/latest/modeling/meshes/retopology.html"
+        },
+        {
+          "label": "UV unwrapping",
+          "url": "https://docs.blender.org/manual/en/latest/modeling/meshes/uv/unwrapping/introduction.html"
+        },
+        {
+          "label": "Cycles render baking",
+          "url": "https://docs.blender.org/manual/en/latest/render/cycles/baking.html"
+        },
+        {
+          "label": "Principled BSDF",
+          "url": "https://docs.blender.org/manual/en/latest/render/shader_nodes/shader/principled.html"
+        },
+        {
+          "label": "Cameras",
+          "url": "https://docs.blender.org/manual/en/latest/render/cameras.html"
+        },
+        {
+          "label": "Light objects",
+          "url": "https://docs.blender.org/manual/en/latest/render/lights/light_object.html"
+        },
+        {
+          "label": "Bevel modifier",
+          "url": "https://docs.blender.org/manual/en/latest/modeling/modifiers/generate/bevel.html"
         }
       ],
-      "use_for": "3D modeling, rigging, animation, compositing, motion tracking, and video-editing workflows."
+      "use_for": "3D modeling, retopology, UV mapping, texture baking, materials, lighting, cameras, rendering, rigging, animation, compositing, and video-editing workflows."
     },
     {
       "id": "visuals.khronos.gltf_assets",
@@ -555,6 +583,70 @@
         }
       ],
       "use_for": "Preferred aspect ratios and object fitting/cropping behavior for images and other replaced content."
+    },
+    {
+      "id": "visuals.meshy.image_to_3d",
+      "category_ids": [
+        "visuals.3d_modeling"
+      ],
+      "title": "Meshy Image to 3D",
+      "type": "Official AI 3D-generation documentation",
+      "urls": [
+        {
+          "label": "Image to 3D documentation",
+          "url": "https://docs.meshy.ai/en/webapp/image-to-3d"
+        }
+      ],
+      "use_for": "Current Meshy image-to-3D inputs, multi-view workflow, supported pose choices, and model-specific settings.",
+      "notes": "Feature and plan availability can change; verify the currently selected model before relying on an option."
+    },
+    {
+      "id": "visuals.meshy.ai_texturing",
+      "category_ids": [
+        "visuals.3d_modeling"
+      ],
+      "title": "Meshy AI Texturing",
+      "type": "Official AI texturing documentation",
+      "urls": [
+        {
+          "label": "AI texturing documentation",
+          "url": "https://docs.meshy.ai/en/webapp/guides/3d-model/ai-texturing"
+        }
+      ],
+      "use_for": "Service-specific PBR texture maps, UV cleanup guidance, and documented lighting-removal options.",
+      "notes": "Options are model/version-specific and are not general behavior for all AI texturing tools."
+    },
+    {
+      "id": "visuals.tripo.multi_view_3d",
+      "category_ids": [
+        "visuals.3d_modeling"
+      ],
+      "title": "Tripo Multi-View to 3D",
+      "type": "Official AI 3D-generation documentation",
+      "urls": [
+        {
+          "label": "Multi-View to 3D documentation",
+          "url": "https://www.tripo3d.ai/product-doc/studio/model-generation/multi-view-to-3d"
+        }
+      ],
+      "use_for": "Current Tripo multi-view input guidance, view consistency, and documented generation choices.",
+      "notes": "Verify the live product documentation because feature support and limits may change."
+    },
+    {
+      "id": "visuals.controlnet.paper",
+      "category_ids": [
+        "visuals.3d_modeling"
+      ],
+      "title": "ControlNet: spatial conditioning for text-to-image diffusion",
+      "type": "Primary research paper",
+      "urls": [
+        {
+          "label": "arXiv paper",
+          "url": "https://arxiv.org/abs/2302.05543"
+        }
+      ],
+      "use_for": "Understanding what ControlNet spatial conditioning does in a text-to-image diffusion pipeline.",
+      "notes": "This paper concerns 2D image generation and does not establish a generic exact-geometry guarantee for a 3D model generator."
     }
   ]
 }

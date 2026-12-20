@@ -1,0 +1,112 @@
+{
+  "schema_version": "1.0",
+  "reference_id": "visuals.3d_modeling.ai_asset_pipeline_skill_path",
+  "category_id": "visuals.3d_modeling",
+  "title": "Building and rendering production-ready 3D assets with AI assistance",
+  "source": {
+    "name": "Blender Manual and official generator documentation",
+    "source_url": "https://docs.blender.org/manual/en/latest/modeling/meshes/retopology.html",
+    "verified_on": "2026-12-20"
+  },
+  "purpose": "Give artists a practical Blender skill path for checking, cleaning, texturing, lighting, and delivering AI-assisted 3D models.",
+  "reference_summary": {
+    "guidance": [
+      "Decide what “ready” means for the asset before cleanup. A static showcase render, a real-time web or game model, and a deforming character have different topology, texture, and performance needs.",
+      "Review the generated mesh in solid shading before polishing materials: inspect silhouette, scale, missing or fused parts, holes, intersections, surface normals, and details on the back and underside.",
+      "Use remeshing for tasks it suits, such as rebuilding uniform geometry for sculpting or cleaning a messy surface. Blender documents that automatic remesh results generally do not provide deformation-friendly topology; characters intended to bend or animate typically need deliberate manual retopology.",
+      "Learn UV unwrapping after the main shape is stable. Use a checker texture to spot stretching and overlaps. Blender render baking requires a UV map plus a suitable image texture or color-attribute target; selected-to-active baking can transfer surface shading from a high-resolution source to a low-resolution target.",
+      "Inspect generated color and material maps instead of assuming they are neutral or complete. Base color, metallic, roughness, and normal maps carry different information. Some generator versions offer PBR map generation or lighting removal, but those options vary by service and model.",
+      "Use a physically based material setup and evaluate the same asset under more than one lighting condition. A camera, light placement, material values, and render engine all affect the final image; a polished render can hide geometry or texture defects that become visible in another scene.",
+      "For hard-surface assets, learn clean bevels and edge control after establishing the primary shape. A bevel can improve edge highlights, but it does not correct a wrong silhouette, warped proportions, or disconnected geometry.",
+      "Validate the export in its actual destination, such as the project’s browser viewer or game engine. Check scale, materials, texture seams, normals, silhouette, polygon and texture budgets, and camera framing there."
+    ]
+  },
+  "design_principles": [
+    "Deliverable-specific quality",
+    "Shape before surface polish",
+    "Topology matched to deformation needs",
+    "Texture maps with distinct roles",
+    "Lighting-independent material checks",
+    "Validation in the destination renderer"
+  ],
+  "skill_building_sequence": [
+    {
+      "skill": "Blockout, proportions, and camera views",
+      "practice": "Build a simple prop from primitives in Blender, then compare front, side, back, and three-quarter views with the AI reference.",
+      "check": "The silhouette and major proportions remain consistent across views before small details are added."
+    },
+    {
+      "skill": "Mesh inspection and topology choices",
+      "practice": "Compare a voxel remesh, a quad remesh, and a small manually retopologized section on the same sample model. For a hard-surface sample, add a controlled bevel after the main shape is sound.",
+      "check": "The chosen mesh supports the target: sculpting or static rendering, real-time use, or deformation. Do not equate an automatic remesh with rig-ready topology."
+    },
+    {
+      "skill": "UVs and texture baking",
+      "practice": "Unwrap a stable low-resolution mesh, inspect it with a checker texture, then bake a normal or other needed detail from a high-resolution source where the workflow calls for it.",
+      "check": "No unacceptable UV stretching or visible seams remain, and the baked map is interpreted in the correct color space and material input."
+    },
+    {
+      "skill": "Materials and lighting",
+      "practice": "Create a base-color, roughness, metallic, and normal-map material where appropriate. Render the same asset under neutral, warm, and cool light to reveal baked shading or material errors.",
+      "check": "The asset keeps the intended material response when the lighting changes; generated textures have been checked for embedded shadows or highlights."
+    },
+    {
+      "skill": "Final render and delivery",
+      "practice": "Set a camera for a clear asset view, render a neutral inspection image and a presentation image, then export and inspect the asset in the target viewer or engine.",
+      "check": "The delivered file preserves the required shape, scale, materials, textures, and performance budget in its destination."
+    }
+  ],
+  "adaptation_guidance": [
+    "For a static hero render, prioritize shape, surface quality, texture resolution, camera, and lighting; do not spend time on animation topology unless deformation is a requirement.",
+    "For an animated character, prioritize deformation loops and test the asset with a basic rig and pose changes before finalizing textures.",
+    "For a real-time asset, set a target polygon and texture budget from the destination platform and measure the export; “game-ready” labels from a generator do not replace project-specific checks.",
+    "If a color texture contains baked lighting, use a supported de-lighting workflow or rebuild the material maps, then test it under different lights. Do not assume every generated texture is an albedo map.",
+    "Choose optional tools based on an observed bottleneck. Automatic remeshers can speed up parts of cleanup but do not remove the need to inspect the result."
+  ],
+  "sources": [
+    {
+      "publisher": "Blender Foundation",
+      "title": "Remeshing and Retopology",
+      "url": "https://docs.blender.org/manual/en/latest/modeling/meshes/retopology.html",
+      "evidence_scope": "Explains remeshing uses and limitations, including why deforming character topology usually needs manual retopology."
+    },
+    {
+      "publisher": "Blender Foundation",
+      "title": "UV Unwrapping Introduction",
+      "url": "https://docs.blender.org/manual/en/latest/modeling/meshes/uv/unwrapping/introduction.html",
+      "evidence_scope": "Defines UV mapping and gives a practical unwrap workflow, including seams and distortion checks."
+    },
+    {
+      "publisher": "Blender Foundation",
+      "title": "Cycles Render Baking",
+      "url": "https://docs.blender.org/manual/en/latest/render/cycles/baking.html",
+      "evidence_scope": "Documents bake targets, UV requirements, normal and displacement baking, and selected-to-active high-to-low baking."
+    },
+    {
+      "publisher": "Blender Foundation",
+      "title": "Principled BSDF",
+      "url": "https://docs.blender.org/manual/en/latest/render/shader_nodes/shader/principled.html",
+      "evidence_scope": "Documents the Principled shader and its relationship to OpenPBR and common PBR shader workflows."
+    },
+    {
+      "publisher": "Blender Foundation",
+      "title": "Cameras and Light Objects",
+      "url": "https://docs.blender.org/manual/en/latest/render/cameras.html",
+      "supporting_url": "https://docs.blender.org/manual/en/latest/render/lights/light_object.html",
+      "evidence_scope": "Documents camera framing and lens behavior, plus light types and their effects on shadows and highlights."
+    },
+    {
+      "publisher": "Meshy",
+      "title": "AI Texturing",
+      "url": "https://docs.meshy.ai/en/webapp/guides/3d-model/ai-texturing",
+      "evidence_scope": "Documents service-specific PBR map generation, UV cleanup advice, and lighting-removal behavior for selected models."
+    },
+    {
+      "publisher": "Khronos Group",
+      "title": "glTF Blender I/O and glTF Sample Assets",
+      "url": "https://github.com/KhronosGroup/glTF-Blender-IO",
+      "supporting_url": "https://github.khronos.org/glTF-Assets/",
+      "evidence_scope": "Provides official Blender glTF import/export tooling and sample assets for checking destination-format behavior."
+    }
+  ]
+}

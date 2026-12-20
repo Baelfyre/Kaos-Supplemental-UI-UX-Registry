@@ -1,6 +1,6 @@
 # Kaos Supplemental UI/UX Registry
 
-A small, versioned shelf of reusable UI, UX, motion, visual composition, and accessibility references for Kaos specialists. The repository keeps supplemental reference material outside the Kaos runtime and routes a task to only the references that fit its interface and interaction.
+A small, versioned shelf of reusable UI, UX, motion, visual composition, accessibility, and 3D modeling references for Kaos specialists. The repository keeps supplemental reference material outside the Kaos runtime and routes a task to only the references that fit its interface and interaction.
 
 ## Status and authority
 
@@ -12,7 +12,7 @@ Use the registry to inform a design already grounded in project requirements, es
 
 - `registry/manifest.json` indexes each reference and records a SHA-256 for the exact JSON file.
 - `schema/registry-manifest.schema.json` defines the manifest shape.
-- `references/` contains the 17 topic reference records, plus the Cloak online-source catalog and routing map.
+- `references/` contains the 19 topic reference records, plus the Cloak online-source catalog and routing map.
 
 The routing map is `references/cloak_uiux_reference_routing.json`. The online-source catalog is `references/cloak_uiux_online_sources.json`.
 

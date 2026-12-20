@@ -1,0 +1,55 @@
+{
+  "schema_version": "1.0",
+  "reference_id": "visuals.3d_modeling.ai_reference_inputs",
+  "category_id": "visuals.3d_modeling",
+  "title": "Preparing references for AI-assisted 3D generation",
+  "source": {
+    "name": "Curated official product documentation and technical research",
+    "source_url": "https://docs.meshy.ai/en/webapp/image-to-3d",
+    "verified_on": "2026-12-20"
+  },
+  "purpose": "Reduce ambiguity in AI-assisted image-to-3D work while keeping the limits of image-conditioned geometry explicit.",
+  "reference_summary": {
+    "guidance": [
+      "Choose the intended deliverable first: a 2D render, a static 3D prop, a web or game asset, or a deformable character. A generated render is not an editable mesh, and a visually convincing mesh is not automatically ready for animation or production.",
+      "When the selected service supports multi-view input, provide views of the same object from useful angles such as front, side, back, and three-quarter. Keep object scale, framing, and lighting as consistent as practical. Current Meshy documentation describes up to four images for supported models; current Tripo documentation describes two to four. Feature availability and limits can change by model and plan.",
+      "A clear subject on a simple background helps image-to-3D systems interpret the input. A consistent orthographic turnaround is useful for comparing proportions, but it does not guarantee that a generator will recover exact hidden geometry.",
+      "For an articulated character, use a clear A-pose or T-pose when supported and appropriate to the tool. Visible separation between limbs and torso may reduce ambiguity, but it does not guarantee clean joints, deformation loops, or rig-ready topology.",
+      "A simple Blender blockout can communicate the intended silhouette and large proportions before detail is generated. Treat a screenshot as a visual cue unless the tool explicitly accepts geometry or structured controls; an image prompt does not lock the mesh to the blockout.",
+      "Depth and normal maps can condition image-generation workflows that implement spatial controls such as ControlNet. They guide a 2D diffusion process and do not, by themselves, guarantee exact geometry in a later or separate 3D-generation step."
+    ]
+  },
+  "design_principles": [
+    "Clear visual evidence",
+    "Consistent multi-view references",
+    "Deliverable-first generation",
+    "Explicit uncertainty about unseen surfaces",
+    "Repeatable source tracking"
+  ],
+  "adaptation_guidance": [
+    "Keep source images, prompts, generator name, model/version, and generation settings together so results can be reviewed and reproduced.",
+    "Inspect the generated asset from all sides and against the required silhouette, proportions, underside, and openings. Request or create a correction when an unseen area matters.",
+    "Treat vendor-specific image counts, pose switches, quality modes, and plan limits as current examples, not stable standards. Check the selected service documentation before each production run.",
+    "Use orthographic turnarounds and blockouts as human-authored workflow aids. Do not describe them as an exact-geometry guarantee unless a tool documents and demonstrates that specific constraint."
+  ],
+  "sources": [
+    {
+      "publisher": "Meshy",
+      "title": "Image to 3D",
+      "url": "https://docs.meshy.ai/en/webapp/image-to-3d",
+      "evidence_scope": "Documents clear-subject input, multi-view angles and consistency, supported image counts for current model versions, and A-pose/T-pose options."
+    },
+    {
+      "publisher": "Tripo",
+      "title": "Multi-View to 3D",
+      "url": "https://www.tripo3d.ai/product-doc/studio/model-generation/multi-view-to-3d",
+      "evidence_scope": "Documents a current multi-view workflow with front and side views, consistent lighting and scale, and a two-to-four-image range."
+    },
+    {
+      "publisher": "Zhang, Rao, and Agrawala",
+      "title": "Adding Conditional Control to Text-to-Image Diffusion Models",
+      "url": "https://arxiv.org/abs/2302.05543",
+      "evidence_scope": "Primary research describing ControlNet as spatial conditioning for pretrained text-to-image diffusion models; it does not specify a generic exact-geometry guarantee for 3D generation."
+    }
+  ]
+}
