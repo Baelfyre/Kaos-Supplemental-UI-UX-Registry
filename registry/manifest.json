@@ -5,8 +5,8 @@
   "status": "DRAFT",
   "authority": "REFERENCE_ONLY",
   "created_on": "2026-12-20",
-  "purpose": "Index and integrity inventory for reusable UI, UX, motion, visual, and accessibility references used by Kaos specialists.",
-  "entry_count": 19,
+  "purpose": "Index and integrity inventory for reusable UI, UX, motion, visual composition, accessibility, and 3D modeling references used by Kaos specialists.",
+  "entry_count": 22,
   "entries": [
     {
       "reference_id": "uiux.components.borders_dividers",
@@ -150,12 +150,28 @@
       "sha256": "0fd211ec426e6047d05e7e96050654b025e796e935ebc3e5183657cacd92ef9f"
     },
     {
+      "reference_id": "visuals.3d_modeling.ai_reference_inputs",
+      "entry_type": "REFERENCE_GUIDANCE",
+      "category_id": "visuals.3d_modeling",
+      "title": "Preparing references for AI-assisted 3D generation",
+      "path": "references/3D Modeling/ai_3d_reference_inputs.json",
+      "sha256": "9ce2e08a2bcaf9545027416438ed000eeaedc71d7d9730851b2d17b55b7af8de"
+    },
+    {
+      "reference_id": "visuals.3d_modeling.ai_asset_pipeline_skill_path",
+      "entry_type": "REFERENCE_GUIDANCE",
+      "category_id": "visuals.3d_modeling",
+      "title": "Building and rendering production-ready 3D assets with AI assistance",
+      "path": "references/3D Modeling/ai_3d_asset_pipeline_skill_path.json",
+      "sha256": "516eb11c24b848d66aef2182e22f3ce818e59eef6fa5db58567277d2aabf486b"
+    },
+    {
       "reference_id": "cloak.uiux.online_sources",
       "entry_type": "ONLINE_SOURCE_CATALOG",
       "category_id": "registry.online_sources",
       "title": "Cloak UI/UX Online Sources",
       "path": "references/cloak_uiux_online_sources.json",
-      "sha256": "9bcf16b6ffd3cb3786abda68b4b682274d6e71702b9ab6d8d0637660cd5f7873"
+      "sha256": "4bc3ac2cf81c6c67ff842c7df882f801079e589a4257b73e79fd9336dcf1ae76"
     },
     {
       "reference_id": "cloak.uiux.reference_routing",
@@ -163,7 +179,15 @@
       "category_id": "registry.reference_routing",
       "title": "Cloak UI/UX Reference Shelf",
       "path": "references/cloak_uiux_reference_routing.json",
-      "sha256": "b35f3ff11135631c91ff64d43a5a4c3751c867a97408fa1931b4a0837fd53fd2"
+      "sha256": "10e3c3358759ea53671d00cae32054be4d5a50b84e7dd20753119c25dfc0eecc"
+    },
+    {
+      "reference_id": "visuals.3d_modeling.asset_delivery_standards",
+      "entry_type": "REFERENCE_GUIDANCE",
+      "category_id": "visuals.3d_modeling",
+      "title": "3D asset pipeline and delivery standards",
+      "path": "references/3D Modeling/3d_asset_pipeline_and_delivery_standards.json",
+      "sha256": "ed2581d8a1b6afd7f6875c2bfb4e18018d16bb9c5e7ddffe91221a8892465c0e"
     }
   ]
 }

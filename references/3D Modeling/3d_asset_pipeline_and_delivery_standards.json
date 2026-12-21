@@ -1,0 +1,141 @@
+{
+  "schema_version": "1.0",
+  "reference_id": "visuals.3d_modeling.asset_delivery_standards",
+  "category_id": "visuals.3d_modeling",
+  "title": "3D asset pipeline and delivery standards",
+  "source": {
+    "name": "Official 3D format, tool, and accessibility specifications",
+    "source_url": "https://registry.khronos.org/glTF/specs/2.0/glTF-2.0.html",
+    "verified_on": "2026-12-20"
+  },
+  "purpose": "Separate format requirements from project-specific acceptance criteria and adaptable 3D modeling practices.",
+  "authority": "REFERENCE_ONLY",
+  "classification": {
+    "format_requirement": "Normative behavior in a named specification, applicable only when that format or target is selected.",
+    "project_contract": "A measurable acceptance rule agreed for a named product, receiving system, or supported device range.",
+    "engineering_practice": "A repeatable check that should be adapted to the artifact and destination.",
+    "heuristic": "An optional starting point that becomes a pass/fail rule only when the project adopts it."
+  },
+  "reference_summary": {
+    "guidance": [
+      "Separate the editable authoring source, interchange package, and runtime delivery when the project needs different capabilities from each.",
+      "Select geometry and topology for the target: static rendering, real-time display, deformation, simulation, CAD, or manufacturing. Do not impose a universal topology or polygon count.",
+      "For glTF 2.0 delivery, use the specification's right-handed coordinate system, +Y up, +Z forward, and meter units. Validate the export in the receiver.",
+      "For USD, declare stage up-axis and meters-per-unit deliberately. Confirm the receiving tools support the required composition features and schemas.",
+      "For glTF metallic-roughness materials, base-color and emissive RGB are sRGB encoded; metallic-roughness and tangent-space normal texture data are linear. Metallic uses the blue channel and roughness the green channel.",
+      "Use MaterialX, OpenPBR, and KTX2 only when the selected tools and renderer support the required interchange or decode path.",
+      "Set performance budgets from the actual target and measure representative assets on supported devices. Polygon, file-size, texture, draw-call, and frame-time limits are project-specific.",
+      "Validate visual output and interaction in the destination renderer. A render or successful export alone does not prove editable source quality, CAD accuracy, animation readiness, accessibility, or target performance."
+    ]
+  },
+  "stack_patterns": [
+    {
+      "need": "Still image",
+      "candidate": "Existing DCC authoring workflow and approved image output",
+      "verify": "Frame, silhouette, color, resolution, and any required source-editability"
+    },
+    {
+      "need": "Interactive browser asset",
+      "candidate": "Existing DCC to glTF or GLB to the project's existing web renderer; Three.js, with React Three Fiber only for an existing React application",
+      "verify": "Browser/device support, loader extensions, units, materials, texture decode, accessibility alternatives, and measured performance"
+    },
+    {
+      "need": "Composed multi-tool scene",
+      "candidate": "Existing DCC tools with USD; add MaterialX or OpenPBR only if shared look development requires them",
+      "verify": "Schema support, stage metadata, material mapping, path resolution, composition, and final renderer behavior"
+    },
+    {
+      "need": "Precision product data",
+      "candidate": "CAD-native source and a receiver-requested ISO 10303 / STEP application protocol",
+      "verify": "Units, dimensions, tolerances, product structure, profile/version, and import behavior; do not use a render mesh as a substitute"
+    },
+    {
+      "need": "Repeated or AI-assisted assets",
+      "candidate": "Existing procedural or selected generator workflow followed by DCC inspection and destination-specific export",
+      "verify": "Inputs/settings, source traceability, hidden surfaces, topology, material maps, and actual destination import"
+    }
+  ],
+  "acceptance_checks": [
+    "Record the deliverable, destination application/runtime, supported device range, and observable acceptance criteria.",
+    "Record authoring and export tool versions, source and output paths, format extensions, units, axis, scale, origin, material assumptions, and animation behavior as relevant.",
+    "Inspect silhouette and required dimensions from useful views; inspect normals, intersections, gaps, disconnected pieces, and UV/texture issues that matter to the selected target.",
+    "Check required materials, textures, rigging, animation, metadata, extensions, and composition in the target importer rather than assuming feature parity.",
+    "Measure project-selected transfer, decode, memory, frame-time, or quality budgets on the declared target environment.",
+    "Record checks not applicable to the artifact and the reason. Keep unknown values unresolved."
+  ],
+  "accessible_interaction_checks": [
+    "Expose meaningful scene actions through keyboard-operable controls and simple single-pointer alternatives; do not require pinch or path-based gestures as the only operation.",
+    "Give controls accessible names and visible focus. Keep instructions, labels, loading/error state, and essential scene facts available outside a canvas-only view.",
+    "Provide equivalent text or structured information for facts communicated only by the model.",
+    "Respect the project's motion preferences and provide a way to avoid non-essential interaction-triggered motion.",
+    "Apply WCAG 2.2 to the relevant web UI according to the project's conformance scope. SC 2.5.1 Pointer Gestures is Level A, SC 2.5.7 Dragging Movements is Level AA, SC 2.1.1 Keyboard is Level A, and SC 2.3.3 Animation from Interactions is Level AAA."
+  ],
+  "sources": [
+    {
+      "publisher": "Khronos Group",
+      "title": "glTF 2.0 Specification",
+      "url": "https://registry.khronos.org/glTF/specs/2.0/glTF-2.0.html",
+      "evidence_scope": "Normative coordinate, units, scene, material, texture, animation, and extension behavior for glTF 2.0."
+    },
+    {
+      "publisher": "OpenUSD Project",
+      "title": "Introduction to USD",
+      "url": "https://openusd.org/release/intro.html",
+      "evidence_scope": "USD scene description, composition, and multi-tool interchange purpose."
+    },
+    {
+      "publisher": "OpenUSD Project",
+      "title": "UsdGeom overview and stage metadata",
+      "url": "https://openusd.org/release/user_guides/schemas/usdGeom/overview.html",
+      "evidence_scope": "Stage-level up-axis and meters-per-unit metadata."
+    },
+    {
+      "publisher": "Academy Software Foundation",
+      "title": "MaterialX Specification",
+      "url": "https://materialx.org/Specification.html",
+      "evidence_scope": "Open material and look-development interchange model."
+    },
+    {
+      "publisher": "Academy Software Foundation",
+      "title": "OpenPBR Surface Specification",
+      "url": "https://academysoftwarefoundation.github.io/OpenPBR/",
+      "evidence_scope": "Computer-graphics surface shading model; tool and renderer support remains target-specific."
+    },
+    {
+      "publisher": "Khronos Group",
+      "title": "KTX 2.0 Specification",
+      "url": "https://registry.khronos.org/KTX/specs/2.0/ktxspec.v2.html",
+      "evidence_scope": "GPU texture container, supercompression, and universal texture capabilities."
+    },
+    {
+      "publisher": "Blender Foundation",
+      "title": "Retopology",
+      "url": "https://docs.blender.org/manual/en/latest/modeling/meshes/retopology.html",
+      "supporting_url": "https://docs.blender.org/manual/en/latest/modeling/meshes/uv/unwrapping/introduction.html",
+      "evidence_scope": "Retopology and UV workflow guidance; topology choices depend on the downstream use."
+    },
+    {
+      "publisher": "ISO",
+      "title": "ISO 10303-21:2016",
+      "url": "https://www.iso.org/standard/63141.html",
+      "evidence_scope": "Clear-text exchange structure for product data described by the ISO 10303 series; this alone does not select a STEP application protocol."
+    },
+    {
+      "publisher": "World Wide Web Consortium",
+      "title": "Web Content Accessibility Guidelines 2.2",
+      "url": "https://www.w3.org/TR/WCAG22/",
+      "evidence_scope": "Accessibility criteria for relevant web content and controls; the applicable conformance scope is project-specific."
+    },
+    {
+      "publisher": "Three.js",
+      "title": "GLTFLoader",
+      "url": "https://threejs.org/docs/pages/GLTFLoader.html",
+      "evidence_scope": "Current Three.js loader API and extension support; confirm actual version and registered decoder plugins."
+    }
+  ],
+  "adaptation_guidance": [
+    "Treat these sources as technical references, not a universal compliance obligation or a request to install a library.",
+    "Keep actual project acceptance values in the project contract; do not copy example polygon, texture, or frame-rate values as universal limits.",
+    "Recheck version-sensitive documentation and test all required features in the selected receiving application."
+  ]
+}
