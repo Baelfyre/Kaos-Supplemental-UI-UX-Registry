@@ -1,0 +1,54 @@
+{
+  "schema_version": "1.0",
+  "reference_id": "uiux.visual.elevation_shadows",
+  "category_id": "uiux.visual.depth_elevation",
+  "title": "Consistent elevation and shadow tokens",
+  "source": {
+    "name": "User-provided reference excerpt",
+    "excerpt_title": "One light direction and one shadow scale per elevation",
+    "source_url": null,
+    "attribution_note": "No original publisher or source URL was supplied. The numeric values below are recorded as an illustrative design heuristic."
+  },
+  "purpose": "Use a consistent apparent light direction and a small reusable shadow scale to communicate the relative elevation of cards, menus, and dialogs.",
+  "reference_summary": {
+    "lighting": [
+      "Use a consistent apparent light direction for elevation shadows within an interface.",
+      "A zero horizontal offset with a positive vertical offset is a simple downward-lighting convention."
+    ],
+    "elevation_tokens": [
+      {
+        "surface": "card",
+        "offset_x_px": 0,
+        "offset_y_px": 4,
+        "blur_px": 8
+      },
+      {
+        "surface": "menu",
+        "offset_x_px": 0,
+        "offset_y_px": 12,
+        "blur_px": 24
+      },
+      {
+        "surface": "dialog",
+        "offset_x_px": 0,
+        "offset_y_px": 24,
+        "blur_px": 48
+      }
+    ],
+    "opacity": "The excerpt suggests slightly lowering shadow opacity at higher elevations. It does not supply fixed opacity values."
+  },
+  "design_principles": [
+    "Consistent apparent lighting",
+    "Elevation hierarchy",
+    "Reusable design tokens",
+    "Progressive shadow softness"
+  ],
+  "adaptation_guidance": [
+    "Treat the three example tokens and the two-to-one blur-to-offset relationship as a starting heuristic. Tune them for the product's scale, density, surfaces, and rendering conditions.",
+    "Centralize elevation shadows in design tokens so cards, menus, and dialogs share the same direction and use intentional levels.",
+    "Reduce opacity gradually at higher levels only when the resulting shadow remains visible on the actual surface and theme.",
+    "Check shadow visibility in light and dark themes. Preserve adequate separation with surface color or borders when shadows are subtle.",
+    "Do not use a shadow as the only indicator of keyboard focus, selection, or an important control boundary."
+  ],
+  "source_url": null
+}

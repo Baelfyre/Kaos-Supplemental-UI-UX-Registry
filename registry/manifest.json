@@ -1,12 +1,12 @@
 {
   "schema_version": "kaos.supplemental-uiux-registry.manifest.v1",
   "registry_id": "kaos.supplemental-uiux-reference-registry",
-  "registry_version": "0.1.0",
+  "registry_version": "0.2.0",
   "status": "DRAFT",
   "authority": "REFERENCE_ONLY",
   "created_on": "2026-12-20",
   "purpose": "Index and integrity inventory for reusable UI, UX, motion, visual composition, accessibility, and 3D modeling references used by Kaos specialists.",
-  "entry_count": 22,
+  "entry_count": 23,
   "entries": [
     {
       "reference_id": "uiux.components.borders_dividers",
@@ -148,6 +148,14 @@
       "title": "Visual contrast and hierarchy",
       "path": "references/Visual Composition and Hierarchy/visual_contrast_and_hierarchy.json",
       "sha256": "0fd211ec426e6047d05e7e96050654b025e796e935ebc3e5183657cacd92ef9f"
+    },
+    {
+      "reference_id": "uiux.visual.elevation_shadows",
+      "entry_type": "REFERENCE_GUIDANCE",
+      "category_id": "uiux.visual.depth_elevation",
+      "title": "Consistent elevation and shadow tokens",
+      "path": "references/Depth and Elevation/elevation_shadow_tokens.json",
+      "sha256": "af1b490698a227500e1a5215399df1f0b9f3ba4544a571a5cacd596977285b24"
     },
     {
       "reference_id": "visuals.3d_modeling.ai_reference_inputs",
