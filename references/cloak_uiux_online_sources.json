@@ -778,6 +778,113 @@
       ],
       "use_for": "Three.js glTF loading and extension/decoder support.",
       "notes": "Verify the installed Three.js version and registered plugins used by the application."
+    },
+    {
+      "id": "uiux.affectui.agent_interface_patterns",
+      "category_ids": [
+        "uiux.feedback.notifications",
+        "uiux.sharing.permissions",
+        "motion.uiux_animation"
+      ],
+      "title": "affectUI",
+      "type": "AI interface component and screen gallery with GitHub source",
+      "urls": [
+        {
+          "label": "GitHub repository",
+          "url": "https://github.com/flohoeller/affectui"
+        },
+        {
+          "label": "Agent UI skill guide",
+          "url": "https://github.com/flohoeller/affectui/blob/main/skills/affectui/SKILL.md"
+        },
+        {
+          "label": "Tool-call card reference",
+          "url": "https://github.com/flohoeller/affectui/blob/main/skills/affectui/references/items/tool-call-card.md"
+        },
+        {
+          "label": "Accessibility and implementation checklist",
+          "url": "https://github.com/flohoeller/affectui/blob/main/skills/affectui/checklist.md"
+        }
+      ],
+      "use_for": "Patterns for AI chat and agent interfaces, including activity and tool-call status, human approvals, error recovery, loading feedback, and progressive disclosure of technical details.",
+      "notes": "React 19 component examples. Use the interaction and state patterns as references when the target stack differs. Preserve truthful app-state wiring, keyboard access, accessible names, and reduced-motion behavior. Check free and Pro item boundaries before reusing components.",
+      "repo_status_at_check": {
+        "public": true,
+        "archived": false,
+        "last_pushed_utc": "2026-12-23T17:04:23Z",
+        "license": "MIT"
+      }
+    },
+    {
+      "id": "motion.libraries_dev.effects_gallery",
+      "category_ids": [
+        "uiux.feedback.notifications",
+        "motion.uiux_animation",
+        "motion.visual_effects"
+      ],
+      "title": "Libraries.dev UI effects",
+      "type": "UI effect library and GitHub repository",
+      "urls": [
+        {
+          "label": "GitHub repository",
+          "url": "https://github.com/Jakubantalik/Libraries.dev"
+        },
+        {
+          "label": "Libraries.dev skill guide",
+          "url": "https://github.com/Jakubantalik/Libraries.dev/blob/main/skills/libraries-dev/SKILL.md"
+        },
+        {
+          "label": "Thinking orbs reference",
+          "url": "https://github.com/Jakubantalik/Libraries.dev/blob/main/skills/libraries-dev/references/02-thinking-orbs.md"
+        },
+        {
+          "label": "Border beam reference",
+          "url": "https://github.com/Jakubantalik/Libraries.dev/blob/main/skills/libraries-dev/references/01-border-beam.md"
+        }
+      ],
+      "use_for": "Optional visual examples for loading and agent activity indicators, animated borders, voice feedback, image reveals, and other interface effects.",
+      "notes": "Use as an effects gallery rather than general interaction guidance. Keep meaningful status available in text and limit continuously active effects. The thinking-orbs reference documents reduced-motion and accessible-label behavior. Some border-beam types require explicit reduced-motion handling. UI libraries are MIT; model files and kits use the separate LICENSE-MODEL.md.",
+      "repo_status_at_check": {
+        "public": true,
+        "archived": false,
+        "last_pushed_utc": "2026-12-24T12:16:57Z",
+        "license": "MIT for UI libraries; separate Libraries.dev Model License for models and kits"
+      }
+    },
+    {
+      "id": "motion.transitions_dev.interaction_patterns",
+      "category_ids": [
+        "motion.uiux_animation",
+        "uiux.feedback.notifications"
+      ],
+      "title": "Transitions.dev interaction patterns",
+      "type": "CSS transition gallery and motion guidance with GitHub source",
+      "urls": [
+        {
+          "label": "GitHub repository",
+          "url": "https://github.com/Jakubantalik/transitions.dev"
+        },
+        {
+          "label": "Transitions skill guide",
+          "url": "https://github.com/Jakubantalik/transitions.dev/blob/main/skills/transitions-dev/SKILL.md"
+        },
+        {
+          "label": "Design-system motion rules",
+          "url": "https://github.com/Jakubantalik/transitions.dev/blob/main/skills/transitions-ds/_motion-rules.md"
+        },
+        {
+          "label": "Motion tokens",
+          "url": "https://github.com/Jakubantalik/transitions.dev/blob/main/skills/transitions-ds/_tokens.css"
+        }
+      ],
+      "use_for": "Interaction-state examples for overlays, controls, loading feedback, status changes, lists, and page transitions, including reusable motion tokens and reduced-motion handling.",
+      "notes": "Use the motion rules and state matrix as a pattern inventory. Treat numeric token values as author examples and tune them to product context. The repository has a custom license that permits using transitions in products and restricts redistribution of the transition collection. Link to examples and summarize guidance without mirroring its snippets or collection.",
+      "repo_status_at_check": {
+        "public": true,
+        "archived": false,
+        "last_pushed_utc": "2026-12-24T12:16:55Z",
+        "license": "Custom Transitions.dev License; GitHub reports NOASSERTION"
+      }
     }
   ]
 }
