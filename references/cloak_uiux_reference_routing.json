@@ -105,6 +105,21 @@
       ]
     },
     {
+      "id": "uiux.visual.depth_elevation",
+      "folder": "Depth and Elevation",
+      "use_when": [
+        "component elevation tokens",
+        "box shadows",
+        "shadow direction",
+        "surface depth",
+        "card, menu, and dialog layering",
+        "overlay elevation"
+      ],
+      "references": [
+        "elevation_shadow_tokens.json"
+      ]
+    },
+    {
       "id": "uiux.typography.readability",
       "folder": "Typography and Readability",
       "use_when": [
