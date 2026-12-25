@@ -9,7 +9,8 @@
     "Treat numeric prescriptions in user-provided excerpts as heuristics unless an authoritative standard or verified source supports them.",
     "If a reference is marked partial or teaser-only, do not invent its missing details; retrieve its full source or skip those details.",
     "Preserve product requirements, accessibility, and existing design decisions when adapting a reference.",
-    "Use online sources as research pointers; do not add their code or dependencies unless the task separately asks for implementation."
+    "Use online sources as research pointers; do not add their code or dependencies unless the task separately asks for implementation.",
+    "For icon and logo tasks, select the purpose-specific category or categories. Match category_ids in the online source catalog as well as the local reference files. Prefer a static fallback and select resources for the target platform."
   ],
   "categories": [
     {
@@ -158,11 +159,14 @@
         "hidden tab notifications",
         "loading states",
         "skeletons",
-        "spinners"
+        "spinners",
+        "transient success and error feedback",
+        "toast entry and dismissal"
       ],
       "references": [
         "toast_feedback_and_notifications.json",
-        "loading_states_skeletons_and_spinners.json"
+        "loading_states_skeletons_and_spinners.json",
+        "toast_motion_and_accessibility.json"
       ]
     },
     {
@@ -250,9 +254,14 @@
         "compositing",
         "particles",
         "lighting effects",
-        "screen effects"
+        "screen effects",
+        "ambient decoration",
+        "functional feedback effects",
+        "real-time shader and post-processing effects"
       ],
-      "references": []
+      "references": [
+        "interface_fx_guidance.json"
+      ]
     },
     {
       "id": "motion.uiux_animation",
@@ -269,6 +278,71 @@
       ],
       "references": [
         "ui_motion_timing_and_accessibility.json"
+      ]
+    },
+    {
+      "id": "motion.icons.navigation",
+      "folder": "Animated Icons",
+      "use_when": [
+        "chevrons and disclosure",
+        "menu open and close",
+        "back and forward arrows",
+        "navigation icon transitions"
+      ],
+      "references": [
+        "icon_navigation_motion.json"
+      ]
+    },
+    {
+      "id": "motion.icons.interaction",
+      "folder": "Animated Icons",
+      "use_when": [
+        "favorite and like",
+        "copy confirmation",
+        "bookmark and save toggles",
+        "hover and press icon feedback"
+      ],
+      "references": [
+        "icon_interaction_motion.json"
+      ]
+    },
+    {
+      "id": "motion.icons.status",
+      "folder": "Animated Icons",
+      "use_when": [
+        "loading indicators",
+        "upload and download status",
+        "success warning and error icons",
+        "progress and connection status"
+      ],
+      "references": [
+        "icon_status_motion.json"
+      ]
+    },
+    {
+      "id": "motion.logos.reveal",
+      "folder": "Animated Logos",
+      "use_when": [
+        "brand intro and outro",
+        "logo reveal",
+        "animated wordmarks",
+        "logo loading treatment"
+      ],
+      "references": [
+        "logo_reveal_motion.json"
+      ]
+    },
+    {
+      "id": "uiux.logos.brand_assets",
+      "folder": "Animated Logos",
+      "use_when": [
+        "brand and partner logos",
+        "brand icon SVG",
+        "logo asset variants",
+        "static fallback for animated marks"
+      ],
+      "references": [
+        "brand_logo_assets.json"
       ]
     }
   ]

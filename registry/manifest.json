@@ -1,12 +1,12 @@
 {
   "schema_version": "kaos.supplemental-uiux-registry.manifest.v1",
   "registry_id": "kaos.supplemental-uiux-reference-registry",
-  "registry_version": "0.3.0",
+  "registry_version": "0.4.0",
   "status": "DRAFT",
   "authority": "REFERENCE_ONLY",
   "created_on": "2026-12-20",
   "purpose": "Index and integrity inventory for reusable UI, UX, motion, visual composition, accessibility, and 3D modeling references used by Kaos specialists.",
-  "entry_count": 24,
+  "entry_count": 31,
   "entries": [
     {
       "reference_id": "uiux.components.borders_dividers",
@@ -182,12 +182,68 @@
       "sha256": "516eb11c24b848d66aef2182e22f3ce818e59eef6fa5db58567277d2aabf486b"
     },
     {
+      "reference_id": "motion.icons.navigation",
+      "entry_type": "REFERENCE_GUIDANCE",
+      "category_id": "motion.icons.navigation",
+      "title": "Navigation and disclosure icons",
+      "path": "references/Animated Icons/icon_navigation_motion.json",
+      "sha256": "540c3e3dc63b2e0602e134a5e17d6c0d57fa32e0a6f8594c5dfa9e383179f147"
+    },
+    {
+      "reference_id": "motion.icons.interaction",
+      "entry_type": "REFERENCE_GUIDANCE",
+      "category_id": "motion.icons.interaction",
+      "title": "Action and toggle icon motion",
+      "path": "references/Animated Icons/icon_interaction_motion.json",
+      "sha256": "edeba3a43305a5847aa36767c0a880697ff32e5b4f0f9fa08ac4e495dccdcfa4"
+    },
+    {
+      "reference_id": "motion.icons.status",
+      "entry_type": "REFERENCE_GUIDANCE",
+      "category_id": "motion.icons.status",
+      "title": "Loading and status icon motion",
+      "path": "references/Animated Icons/icon_status_motion.json",
+      "sha256": "13cb6930b9f72b2b08892b9ca34aafd53deaf2477e17bd15ffd0e176bbd0b924"
+    },
+    {
+      "reference_id": "motion.logos.reveal",
+      "entry_type": "REFERENCE_GUIDANCE",
+      "category_id": "motion.logos.reveal",
+      "title": "Logo reveals and expressive motion",
+      "path": "references/Animated Logos/logo_reveal_motion.json",
+      "sha256": "4da5edc11e9d3c21add82afce05c352891f0c0a78748243c54ab7e16c2093a17"
+    },
+    {
+      "reference_id": "uiux.logos.brand_assets",
+      "entry_type": "REFERENCE_GUIDANCE",
+      "category_id": "uiux.logos.brand_assets",
+      "title": "Brand mark selection and preparation",
+      "path": "references/Animated Logos/brand_logo_assets.json",
+      "sha256": "9fbcf06918af01fd8374c1aa056e2421eb65bf1330d8ff422ce2f12250befb0e"
+    },
+    {
+      "reference_id": "motion.visual_effects.interface_fx",
+      "entry_type": "REFERENCE_GUIDANCE",
+      "category_id": "motion.visual_effects",
+      "title": "Interface visual effects",
+      "path": "references/Visual Effects/interface_fx_guidance.json",
+      "sha256": "3d994517890171ff662f1270ac68254f5f355fccdae2c3c23569dee30dc17440"
+    },
+    {
+      "reference_id": "uiux.feedback.toast_motion",
+      "entry_type": "REFERENCE_GUIDANCE",
+      "category_id": "uiux.feedback.notifications",
+      "title": "Toast motion and accessible feedback",
+      "path": "references/Feedback and Notifications/toast_motion_and_accessibility.json",
+      "sha256": "096c8ea27623a99b77f42e8c819030da0460510b5ad340ff2bbbcbff13339dc2"
+    },
+    {
       "reference_id": "cloak.uiux.online_sources",
       "entry_type": "ONLINE_SOURCE_CATALOG",
       "category_id": "registry.online_sources",
       "title": "Cloak UI/UX Online Sources",
       "path": "references/cloak_uiux_online_sources.json",
-      "sha256": "28a2c0fc062dc53b923898df5fa0c262da7a846e5ef27edc7de450fc59244a59"
+      "sha256": "2e941accebddb5c9db890a862780c1ff19a95436a5a8ff57fdda29b8d2f98c86"
     },
     {
       "reference_id": "cloak.uiux.reference_routing",
@@ -195,7 +251,7 @@
       "category_id": "registry.reference_routing",
       "title": "Cloak UI/UX Reference Shelf",
       "path": "references/cloak_uiux_reference_routing.json",
-      "sha256": "ef44b55ed183690996010be8142d10a421abf501a8978e952d6ff092e2b9052c"
+      "sha256": "107772f0a96028bb36e6309bd8db7ba85e2733189d66f963c116853b98271802"
     },
     {
       "reference_id": "visuals.3d_modeling.asset_delivery_standards",

@@ -1,0 +1,32 @@
+{
+  "schema_version": "1.0",
+  "reference_id": "motion.logos.reveal",
+  "category_id": "motion.logos.reveal",
+  "title": "Logo reveals and expressive motion",
+  "source": {
+    "name": "Curated synthesis of linked documentation and examples",
+    "source_url": null
+  },
+  "purpose": "Guide contextual decisions for logo reveals and expressive motion.",
+  "reference_summary": {
+    "guidance": [
+      "brand introductions and short expressive sequences"
+    ]
+  },
+  "design_principles": [
+    "Purposeful motion",
+    "Accessible meaning",
+    "Consistent visual language"
+  ],
+  "adaptation_guidance": [
+    "Choose motion that preserves the mark's proportions and legibility. Provide a static approved mark for reduced motion, loading failures, and small sizes.",
+    "Use a reveal sparingly. Do not delay access to content for a decorative intro. Test playback and loading cost on target devices.",
+    "For a busy state, pair the brand treatment with meaningful status text or progress. Avoid relying on the logo animation alone."
+  ],
+  "online_source_ids": [
+    "motion.svg_logo_animation",
+    "motion.lottie_web",
+    "motion.rive_react",
+    "motion.liquid_logo"
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "schema_version": "1.0",
+  "reference_id": "motion.icons.interaction",
+  "category_id": "motion.icons.interaction",
+  "title": "Action and toggle icon motion",
+  "source": {
+    "name": "Curated synthesis of linked documentation and examples",
+    "source_url": null
+  },
+  "purpose": "Guide contextual decisions for action and toggle icon motion.",
+  "reference_summary": {
+    "guidance": [
+      "actions and reversible toggles"
+    ]
+  },
+  "design_principles": [
+    "Purposeful motion",
+    "Accessible meaning",
+    "Consistent visual language"
+  ],
+  "adaptation_guidance": [
+    "Use short, purposeful feedback after activation. Confirm the actual outcome before showing success, especially for asynchronous actions.",
+    "Support keyboard and touch as well as pointer input. Label icon-only controls, and hide redundant decorative icons from assistive technology.",
+    "Use a stable static state and respect reduced-motion preferences. Avoid continuous animation for ordinary actions."
+  ],
+  "online_source_ids": [
+    "motion.useanimations",
+    "motion.itshover",
+    "motion.sf_symbols",
+    "uiux.lucide"
+  ]
+}

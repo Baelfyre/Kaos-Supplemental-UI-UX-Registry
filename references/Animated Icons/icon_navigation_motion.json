@@ -1,0 +1,31 @@
+{
+  "schema_version": "1.0",
+  "reference_id": "motion.icons.navigation",
+  "category_id": "motion.icons.navigation",
+  "title": "Navigation and disclosure icons",
+  "source": {
+    "name": "Curated synthesis of linked documentation and examples",
+    "source_url": null
+  },
+  "purpose": "Guide contextual decisions for navigation and disclosure icons.",
+  "reference_summary": {
+    "guidance": [
+      "icons change orientation or shape when navigation state changes"
+    ]
+  },
+  "design_principles": [
+    "Purposeful motion",
+    "Accessible meaning",
+    "Consistent visual language"
+  ],
+  "adaptation_guidance": [
+    "Tie the visual state to actual expanded or selected state. Use a real control with an accessible name and expose its state where appropriate.",
+    "Keep the direction meaningful in right-to-left layouts and offer an immediate state change with reduced motion."
+  ],
+  "online_source_ids": [
+    "motion.useanimations",
+    "motion.itshover",
+    "motion.sf_symbols",
+    "uiux.lucide"
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "schema_version": "1.0",
+  "reference_id": "uiux.logos.brand_assets",
+  "category_id": "uiux.logos.brand_assets",
+  "title": "Brand mark selection and preparation",
+  "source": {
+    "name": "Curated synthesis of linked documentation and examples",
+    "source_url": null
+  },
+  "purpose": "Guide contextual decisions for brand mark selection and preparation.",
+  "reference_summary": {
+    "guidance": [
+      "selecting and preparing brand assets"
+    ]
+  },
+  "design_principles": [
+    "Purposeful motion",
+    "Accessible meaning",
+    "Consistent visual language"
+  ],
+  "adaptation_guidance": [
+    "Use an approved mark and its clear space, color variants, and minimum size. Verify the source and brand usage guidance for each mark.",
+    "A library's code or collection license does not necessarily grant rights to individual trademarks. Review per-icon information and the brand owner's guidance.",
+    "Keep original assets separate from animation. Provide an accessible name when a logo communicates identity or serves as a link."
+  ],
+  "online_source_ids": [
+    "uiux.simple_icons"
+  ]
+}
