@@ -189,11 +189,15 @@
         "color balance",
         "gradients",
         "OKLCH",
-        "color interpolation"
+        "color interpolation",
+        "neutral color scales",
+        "semantic neutral tokens",
+        "light and dark theme palettes"
       ],
       "references": [
         "oklch_gradient_interpolation.json",
-        "color_palette_balance_partial.json"
+        "color_palette_balance_partial.json",
+        "neutral_color_scale.json"
       ]
     },
     {
