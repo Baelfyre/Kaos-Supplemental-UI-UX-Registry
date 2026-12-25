@@ -1,0 +1,90 @@
+{
+  "schema_version": "1.0",
+  "reference_id": "uiux.color.neutral_scale",
+  "category_id": "uiux.color.gradients",
+  "title": "Neutral color scales and semantic roles",
+  "source": {
+    "name": "User-provided reference excerpt",
+    "excerpt_title": "Count the greys in your CSS",
+    "source_url": null,
+    "attribution_note": "No author, publisher, or original URL was supplied. The W3C sources below support technical clarification."
+  },
+  "purpose": "Reduce inconsistent neutral colors by using a deliberate lightness scale and mapping it to interface roles in each theme.",
+  "reference_summary": {
+    "suggested_scale": "The excerpt suggests 9 to 11 neutral steps, commonly labeled 50 through 900, with no one-off gray values.",
+    "suggested_spacing": "The excerpt suggests 6 to 10 lightness points between middle steps and merging a gray less than 3 points from an existing step.",
+    "suggested_tint": "The excerpt suggests a subtle brand tint described as 2 to 4 percent of the brand hue.",
+    "example_roles": [
+      {
+        "steps": [
+          "50",
+          "100"
+        ],
+        "role": "Surfaces"
+      },
+      {
+        "steps": [
+          "200",
+          "300"
+        ],
+        "role": "Borders"
+      },
+      {
+        "steps": [
+          "500"
+        ],
+        "role": "Secondary text, with 600 suggested if contrast is insufficient"
+      },
+      {
+        "steps": [
+          "800",
+          "900"
+        ],
+        "role": "Primary text"
+      }
+    ],
+    "dark_theme_example": "The excerpt uses 900 for the page, 800 for cards, and 100 for text.",
+    "overlay_borders": "The excerpt suggests translucent black or white borders over photos and colored banners."
+  },
+  "technical_clarifications": [
+    "The number of steps, role assignments, and spacing values are design heuristics. The excerpt does not define the distance metric for its 3-point merge threshold.",
+    "If the lightness suggestion is interpreted in OKLCH, express differences as percentage points of L. Hue is an angle and chroma is a separate component. The stated percentage of hue does not define a reproducible tint.",
+    "WCAG 2.2 SC 1.4.3 specifies at least 4.5:1 for normal text and 3:1 for large-scale text, with stated exceptions. Contrast depends on the actual foreground and background pair.",
+    "WCAG 2.2 SC 1.4.11 addresses 3:1 contrast for visual information needed to identify user interface components and states, and for relevant graphical objects, with stated exceptions."
+  ],
+  "design_principles": [
+    "Consistent neutral tokens",
+    "Perceptual lightness",
+    "Semantic color roles",
+    "Theme-specific contrast",
+    "Accessible boundaries"
+  ],
+  "adaptation_guidance": [
+    "Inventory existing neutrals and consolidate near-duplicates that serve the same role. Compare rendered colors and states before merging. Do not use a lightness difference alone as a universal perceptual distance.",
+    "Use OKLCH lightness as one tool for spacing a scale. Review the actual colors, endpoints, and target gamut. Treat the suggested mid-scale spacing as a starting point.",
+    "For a subtly tinted neutral, choose a low chroma and a hue near the brand hue, then inspect the result. Select and document the actual chroma in the target color space.",
+    "Map semantic tokens for surfaces, borders, primary text, and secondary text to the scale. Multiple roles may share a step. Keep the roles stable when their values change by theme.",
+    "Define light and dark theme mappings separately. Check contrast on every surface and relevant state where text appears, including overlays. The darkest surface is not always the lowest-contrast pairing.",
+    "Use translucent borders over imagery only when the composited boundary remains distinguishable where needed. Test representative backgrounds and add a solid backing or outline when necessary."
+  ],
+  "supporting_sources": [
+    {
+      "title": "CSS Color Module Level 4",
+      "publisher": "W3C CSS Working Group",
+      "url": "https://www.w3.org/TR/css-color-4/",
+      "scope": "OKLCH components and color-space behavior. The specification is a draft."
+    },
+    {
+      "title": "WCAG 2.2, Contrast (Minimum)",
+      "publisher": "W3C",
+      "url": "https://www.w3.org/TR/WCAG22/#contrast-minimum",
+      "scope": "Web text contrast success criterion."
+    },
+    {
+      "title": "WCAG 2.2, Non-text Contrast",
+      "publisher": "W3C",
+      "url": "https://www.w3.org/TR/WCAG22/#non-text-contrast",
+      "scope": "Web non-text contrast success criterion."
+    }
+  ]
+}

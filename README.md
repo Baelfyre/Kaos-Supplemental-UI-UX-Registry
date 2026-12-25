@@ -4,7 +4,7 @@ A small, versioned shelf of reusable UI, UX, motion, visual composition, accessi
 
 ## Status and authority
 
-The initial package was `0.1.0`. The current registry draft is `0.2.0` and remains `DRAFT`. All entries are `REFERENCE_ONLY`. They are prompts for contextual design review, not compliance requirements, mandatory styling, architecture decisions, or permission to add a library or dependency.
+The initial package was `0.1.0`. The current registry draft is `0.3.0` and remains `DRAFT`. All entries are `REFERENCE_ONLY`. They are prompts for contextual design review, not compliance requirements, mandatory styling, architecture decisions, or permission to add a library or dependency.
 
 Use the registry to inform a design already grounded in project requirements, established product identity, accessibility, device and user needs, and the team's technical constraints. Adapt relevant guidance to the project. Do not add another layer of design controls or apply rules mechanically.
 
@@ -12,7 +12,7 @@ Use the registry to inform a design already grounded in project requirements, es
 
 - `registry/manifest.json` indexes each reference and records a SHA-256 for the exact JSON file.
 - `schema/registry-manifest.schema.json` defines the manifest shape.
-- `references/` contains the 21 topic reference records, including 3D modeling and asset-delivery guidance and depth/elevation shadow guidance, plus the Cloak online-source catalog and routing map.
+- `references/` contains the 22 topic reference records, including 3D modeling and asset-delivery guidance and depth/elevation shadow guidance, plus the Cloak online-source catalog and routing map.
 
 The routing map is `references/cloak_uiux_reference_routing.json`. The online-source catalog is `references/cloak_uiux_online_sources.json`.
 
