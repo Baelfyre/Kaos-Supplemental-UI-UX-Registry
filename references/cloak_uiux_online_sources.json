@@ -885,6 +885,57 @@
         "last_pushed_utc": "2026-12-24T12:16:55Z",
         "license": "Custom Transitions.dev License; GitHub reports NOASSERTION"
       }
+    },
+    {
+      "id": "uiux.swiftui_app_templates.native_gallery",
+      "category_ids": [
+        "uiux.layout.foundations",
+        "uiux.visual.composition_hierarchy",
+        "uiux.typography.readability",
+        "uiux.color.gradients",
+        "motion.uiux_animation",
+        "uiux.feedback.notifications"
+      ],
+      "title": "SwiftUI App Templates",
+      "type": "Native SwiftUI application design gallery with GitHub source",
+      "urls": [
+        {
+          "label": "GitHub repository and project credits",
+          "url": "https://github.com/bryllim/swiftui-app-templates"
+        },
+        {
+          "label": "Bryl Lim",
+          "url": "https://bryllim.com"
+        },
+        {
+          "label": "Spacing metrics",
+          "url": "https://github.com/bryllim/swiftui-app-templates/blob/main/Lumen/Lumen/DesignSystem/Metrics.swift"
+        },
+        {
+          "label": "Motion tokens",
+          "url": "https://github.com/bryllim/swiftui-app-templates/blob/main/Lumen/Lumen/DesignSystem/Motion.swift"
+        },
+        {
+          "label": "Typography and Dynamic Type",
+          "url": "https://github.com/bryllim/swiftui-app-templates/blob/main/Pearl/Pearl/DesignSystem/Typography.swift"
+        },
+        {
+          "label": "Semantic palette",
+          "url": "https://github.com/bryllim/swiftui-app-templates/blob/main/Pearl/Pearl/DesignSystem/Palette.swift"
+        },
+        {
+          "label": "Accessibility test examples",
+          "url": "https://github.com/bryllim/swiftui-app-templates/blob/main/Facet/FacetTests/AccessibilityTests.swift"
+        }
+      ],
+      "use_for": "Coherent screen composition, spacing and semantic color tokens, scalable typography, motion, and loading, empty, error and undo states across complete native iPhone apps.",
+      "notes": "Original templates, artwork and screenshots by Bryl Lim. The source uses SwiftUI and targets iOS 17 and later. Transfer the design intent across stacks. Map spacing and composition to CSS Grid or Flexbox, Flutter or Android Compose layouts. Map semantic colors and type styles to the target theme and scalable text. Translate motion and state feedback into the target animation and state systems, respecting reduced-motion preferences. Adapt custom gestures, haptics and rendering to platform capabilities and provide accessible alternatives. Validate on the target platform. The author reports testing on an iOS 27.3 simulator and says iOS 17 and physical devices have not been tested. Code, artwork and screenshots are MIT licensed. Bundled fonts use SIL Open Font License 1.1.",
+      "repo_status_at_check": {
+        "public": true,
+        "archived": false,
+        "last_pushed_utc": "2026-12-25T02:06:36Z",
+        "license": "MIT for code, artwork and screenshots; bundled fonts use SIL Open Font License 1.1"
+      }
     }
   ]
 }
