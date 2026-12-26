@@ -1,0 +1,53 @@
+{
+  "schema_version": "1.0",
+  "reference_id": "audio.sound_effects.interface",
+  "category_id": "audio.sound_effects.interface",
+  "title": "Interface sound feedback",
+  "source": {
+    "name": "Curated synthesis of linked guidance",
+    "source_url": null
+  },
+  "purpose": "Interface sound feedback",
+  "reference_summary": {
+    "guidance": [
+      "Use brief, distinct cues for meaningful actions or outcomes, with a visual or textual equivalent."
+    ]
+  },
+  "design_principles": [
+    "Purposeful sound",
+    "Accessible alternatives",
+    "Rights and evidence awareness"
+  ],
+  "adaptation_guidance": [
+    "Avoid sound on every hover or repeated interaction. Offer user control and respect mute preferences. Avoid automatic playback where possible.",
+    "For web audio that plays automatically for more than three seconds, assess WCAG 1.4.2. Provide a way to pause or stop it, or control its volume independently of the system volume."
+  ],
+  "online_source_ids": [
+    "audio.fun_sfx.catalog",
+    "audio.w3c.audio_control",
+    "uiux.w3c.status_messages"
+  ],
+  "catalog_examples": [
+    {
+      "sound_id": "ding-sound-effect-free-download",
+      "source_category": "interface",
+      "audio_review_status": "not_reviewed",
+      "rights_status": "unverified",
+      "note": "Catalog example only. Confirm the audible content and permissions before use."
+    },
+    {
+      "sound_id": "camera-shutter-sound-effect",
+      "source_category": "interface",
+      "audio_review_status": "not_reviewed",
+      "rights_status": "unverified",
+      "note": "Catalog example only. Confirm the audible content and permissions before use."
+    },
+    {
+      "sound_id": "alarm-sound-effect",
+      "source_category": "interface",
+      "audio_review_status": "automated",
+      "rights_status": "unverified",
+      "note": "Catalog example only. Confirm the audible content and permissions before use."
+    }
+  ]
+}

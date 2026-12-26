@@ -12,7 +12,8 @@
     "Use online sources as research pointers; do not add their code or dependencies unless the task separately asks for implementation.",
     "For icon and logo tasks, select the purpose-specific category or categories. Match category_ids in the online source catalog as well as the local reference files. Prefer a static fallback and select resources for the target platform.",
     "Distinguish page navigation, slide selection, view switching, progress and linear steps by behavior. A visual style alone does not determine the appropriate interaction.",
-    "For human heads, busts and avatars, use the Human Modeling routes alongside the general 3D asset guidance. Select capture, appearance and facial animation guidance according to the deliverable."
+    "For human heads, busts and avatars, use the Human Modeling routes alongside the general 3D asset guidance. Select capture, appearance and facial animation guidance according to the deliverable.",
+    "For sound effects, route by the event and audience. Keep interface feedback separate from editorial, ambient and game cues, and check the recording's rights and review status before use."
   ],
   "categories": [
     {
@@ -461,6 +462,97 @@
       ],
       "references": [
         "facial_rig_and_animation.json"
+      ]
+    },
+    {
+      "id": "audio.sound_effects",
+      "folder": "Sound Effects",
+      "use_when": [
+        "sound design",
+        "audio cues for interfaces and motion",
+        "sound effects selection",
+        "SFX editing workflow"
+      ],
+      "references": [
+        "sound_effects_overview.json"
+      ]
+    },
+    {
+      "id": "audio.sound_effects.interface",
+      "folder": "Sound Effects",
+      "use_when": [
+        "UI confirmations and errors",
+        "notification sounds",
+        "button and camera cues",
+        "accessible audio feedback"
+      ],
+      "references": [
+        "interface_sound_feedback.json"
+      ]
+    },
+    {
+      "id": "audio.sound_effects.transitions",
+      "folder": "Sound Effects",
+      "use_when": [
+        "whooshes and sweeps",
+        "video transitions",
+        "animated reveals",
+        "motion accents"
+      ],
+      "references": [
+        "transition_sound_effects.json"
+      ]
+    },
+    {
+      "id": "audio.sound_effects.impacts",
+      "folder": "Sound Effects",
+      "use_when": [
+        "visual hit accents",
+        "landing sounds",
+        "emphasis and impact",
+        "cartoon motion"
+      ],
+      "references": [
+        "impact_sound_effects.json"
+      ]
+    },
+    {
+      "id": "audio.sound_effects.ambience",
+      "folder": "Sound Effects",
+      "use_when": [
+        "environment beds",
+        "room and outdoor ambience",
+        "scene atmosphere",
+        "background sound"
+      ],
+      "references": [
+        "ambient_sound_effects.json"
+      ]
+    },
+    {
+      "id": "audio.sound_effects.reactions",
+      "folder": "Sound Effects",
+      "use_when": [
+        "comic reactions",
+        "spoken reaction clips",
+        "editorial punctuation",
+        "short vocal effects"
+      ],
+      "references": [
+        "reaction_sound_effects.json"
+      ]
+    },
+    {
+      "id": "audio.sound_effects.game",
+      "folder": "Sound Effects",
+      "use_when": [
+        "game state feedback",
+        "rewards and pickups",
+        "game interaction cues",
+        "game audio events"
+      ],
+      "references": [
+        "game_event_sound_effects.json"
       ]
     }
   ]

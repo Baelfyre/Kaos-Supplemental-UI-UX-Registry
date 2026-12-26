@@ -1,0 +1,44 @@
+{
+  "schema_version": "1.0",
+  "reference_id": "audio.sound_effects.reactions",
+  "category_id": "audio.sound_effects.reactions",
+  "title": "Editorial reaction sounds",
+  "source": {
+    "name": "Curated synthesis of linked guidance",
+    "source_url": null
+  },
+  "purpose": "Editorial reaction sounds",
+  "reference_summary": {
+    "guidance": [
+      "Use reaction sounds selectively for editorial tone, comedy or a deliberate pause."
+    ]
+  },
+  "design_principles": [
+    "Purposeful sound",
+    "Accessible alternatives",
+    "Rights and evidence awareness"
+  ],
+  "adaptation_guidance": [
+    "Audition for speech, music, language, tone and volume before selecting. Confirm permission for the actual recording.",
+    "Avoid vocal reactions in serious or sensitive contexts when they could distract or mislead."
+  ],
+  "online_source_ids": [
+    "audio.fun_sfx.catalog"
+  ],
+  "catalog_examples": [
+    {
+      "sound_id": "original-yep-thats-me-youre-probably-wondering",
+      "source_category": "reaction",
+      "audio_review_status": "automated",
+      "rights_status": "unverified",
+      "note": "Catalog example only. Confirm the audible content and permissions before use."
+    },
+    {
+      "sound_id": "awkward-pause-anime-sounds-sound-effects-for-editing",
+      "source_category": "reaction",
+      "audio_review_status": "not_reviewed",
+      "rights_status": "unverified",
+      "note": "Catalog example only. Confirm the audible content and permissions before use."
+    }
+  ]
+}

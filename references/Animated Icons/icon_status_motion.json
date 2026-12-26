@@ -20,12 +20,14 @@
   ],
   "adaptation_guidance": [
     "Use an indeterminate indicator only when progress is unknown. Show real progress where available and keep a text status for important outcomes.",
-    "Avoid flashing and unnecessary loops. Provide a static or reduced-motion alternative and announce relevant status changes without repeated announcements."
+    "Avoid flashing and unnecessary loops. Provide a static or reduced-motion alternative and announce relevant status changes without repeated announcements.",
+    "AnimateIcons offers framework-specific hover and imperative examples. Keep the actual control state accessible and test non-hover input and reduced motion."
   ],
   "online_source_ids": [
     "motion.useanimations",
     "uiux.w3c.status_messages",
     "motion.wcag_reduced_motion",
-    "uiux.lucide"
+    "uiux.lucide",
+    "motion.animateicons"
   ]
 }

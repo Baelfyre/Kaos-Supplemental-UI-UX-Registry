@@ -1,0 +1,37 @@
+{
+  "schema_version": "1.0",
+  "reference_id": "audio.sound_effects.game",
+  "category_id": "audio.sound_effects.game",
+  "title": "Game event sound effects",
+  "source": {
+    "name": "Curated synthesis of linked guidance",
+    "source_url": null
+  },
+  "purpose": "Game event sound effects",
+  "reference_summary": {
+    "guidance": [
+      "Associate sounds with meaningful game events such as progress, rewards or a state change."
+    ]
+  },
+  "design_principles": [
+    "Purposeful sound",
+    "Accessible alternatives",
+    "Rights and evidence awareness"
+  ],
+  "adaptation_guidance": [
+    "Keep event cues distinguishable, control repetition and provide visual equivalents for essential information.",
+    "Check that a cue fits the game and the rights are verified before incorporating it."
+  ],
+  "online_source_ids": [
+    "audio.fun_sfx.catalog"
+  ],
+  "catalog_examples": [
+    {
+      "sound_id": "enemy-spotted-sound-effect",
+      "source_category": "game",
+      "audio_review_status": "not_reviewed",
+      "rights_status": "unverified",
+      "note": "Catalog example only. Confirm the audible content and permissions before use."
+    }
+  ]
+}

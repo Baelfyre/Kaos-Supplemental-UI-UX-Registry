@@ -1,0 +1,33 @@
+{
+  "schema_version": "1.0",
+  "reference_id": "audio.sound_effects",
+  "category_id": "audio.sound_effects",
+  "title": "Sound effects overview",
+  "source": {
+    "name": "FUN SFX by bryllim",
+    "source_url": "https://github.com/bryllim/fun-sfx/tree/108dc93aab8ccc12dc69660558aa48b35fc6714c"
+  },
+  "purpose": "Sound effects overview",
+  "reference_summary": {
+    "guidance": [
+      "Choose cues by event, audience and context. Keep essential interface information visible and accessible without sound.",
+      "Audition permitted recordings in context. Record the source, permission, attribution, excerpt, timeline position and gain when preparing a cue.",
+      "Keep source files intact. Trim and fade as needed, preserve dialogue intelligibility and check the final mix for clipping and abrupt loudness changes.",
+      "The linked catalog is an example of searchable use-case metadata. Its recordings have unverified rights and most entries lack audio review."
+    ],
+    "source_limits": "The source reports 71 recordings, seven automated reviews and 64 filename-based entries. Audio rights are unverified and excluded from the code and documentation MIT license."
+  },
+  "design_principles": [
+    "Purposeful sound",
+    "Accessible alternatives",
+    "Rights and evidence awareness"
+  ],
+  "adaptation_guidance": [
+    "Choose the relevant subcategory for the intended event. The source's labels are editorial suggestions and may differ from the actual audible content.",
+    "Do not treat a filename or license claim in a filename as proof of permission. Confirm rights and audition any chosen recording before production use.",
+    "The source also lists music. Keep music selection and its separate rights checks outside these sound-effect routes."
+  ],
+  "online_source_ids": [
+    "audio.fun_sfx.catalog"
+  ]
+}

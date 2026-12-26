@@ -1,0 +1,38 @@
+{
+  "schema_version": "1.0",
+  "reference_id": "audio.sound_effects.ambience",
+  "category_id": "audio.sound_effects.ambience",
+  "title": "Ambient sound effects",
+  "source": {
+    "name": "Curated synthesis of linked guidance",
+    "source_url": null
+  },
+  "purpose": "Ambient sound effects",
+  "reference_summary": {
+    "guidance": [
+      "Use ambience to establish a scene or sustain a sense of place."
+    ]
+  },
+  "design_principles": [
+    "Purposeful sound",
+    "Accessible alternatives",
+    "Rights and evidence awareness"
+  ],
+  "adaptation_guidance": [
+    "Check continuity, loop seams and dialogue masking. Fade scene changes when appropriate.",
+    "Use user-controlled playback for optional interface ambience and provide a silent experience."
+  ],
+  "online_source_ids": [
+    "audio.fun_sfx.catalog",
+    "audio.w3c.audio_control"
+  ],
+  "catalog_examples": [
+    {
+      "sound_id": "underwater-sound-effect-in-high-quality",
+      "source_category": "ambience",
+      "audio_review_status": "not_reviewed",
+      "rights_status": "unverified",
+      "note": "Catalog example only. Confirm the audible content and permissions before use."
+    }
+  ]
+}
