@@ -1624,6 +1624,44 @@
       "use_for": "Evaluate controls for automatically playing web audio.",
       "notes": "WCAG 1.4.2 applies when audio on a web page plays automatically for more than three seconds. Consult the criterion and its conditions for conformance.",
       "checked_on": "2026-12-27"
+    },
+    {
+      "id": "motion.animateicons",
+      "category_ids": [
+        "motion.icons.navigation",
+        "motion.icons.interaction",
+        "motion.icons.status",
+        "motion.uiux_animation"
+      ],
+      "title": "AnimateIcons by Avijit Dey",
+      "type": "Animated icon library and GitHub documentation",
+      "urls": [
+        {
+          "label": "Repository",
+          "url": "https://github.com/Avijit07x/animateicons"
+        },
+        {
+          "label": "Icon browser",
+          "url": "https://animateicons.in/icons/lucide"
+        },
+        {
+          "label": "Documentation",
+          "url": "https://animateicons.in/icons/docs"
+        },
+        {
+          "label": "Third-party notices",
+          "url": "https://github.com/Avijit07x/animateicons/blob/06faab6a218c9d730862528989834a9e2cb867b4/THIRD_PARTY_NOTICES.md"
+        }
+      ],
+      "use_for": "Animated navigation, action and status icon examples for React, Vue, Angular and plain JavaScript.",
+      "notes": "The pinned registry contains 1,500 items. The project is MIT licensed and includes Lucide ISC and free Hugeicons MIT notices. Check notices and target framework dependencies before reuse. Hover is the documented default, so provide keyboard, touch and reduced-motion behavior appropriate to the control.",
+      "checked_on": "2026-12-27",
+      "repo_status_at_check": {
+        "public": true,
+        "archived": false,
+        "last_pushed_utc": "2026-12-03T15:02:56Z",
+        "license": "MIT"
+      }
     }
   ]
 }

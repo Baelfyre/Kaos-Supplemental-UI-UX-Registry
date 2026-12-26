@@ -21,12 +21,14 @@
   "adaptation_guidance": [
     "Use short, purposeful feedback after activation. Confirm the actual outcome before showing success, especially for asynchronous actions.",
     "Support keyboard and touch as well as pointer input. Label icon-only controls, and hide redundant decorative icons from assistive technology.",
-    "Use a stable static state and respect reduced-motion preferences. Avoid continuous animation for ordinary actions."
+    "Use a stable static state and respect reduced-motion preferences. Avoid continuous animation for ordinary actions.",
+    "AnimateIcons offers framework-specific hover and imperative examples. Keep the actual control state accessible and test non-hover input and reduced motion."
   ],
   "online_source_ids": [
     "motion.useanimations",
     "motion.itshover",
     "motion.sf_symbols",
-    "uiux.lucide"
+    "uiux.lucide",
+    "motion.animateicons"
   ]
 }

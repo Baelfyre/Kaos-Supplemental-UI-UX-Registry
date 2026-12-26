@@ -20,12 +20,14 @@
   ],
   "adaptation_guidance": [
     "Tie the visual state to actual expanded or selected state. Use a real control with an accessible name and expose its state where appropriate.",
-    "Keep the direction meaningful in right-to-left layouts and offer an immediate state change with reduced motion."
+    "Keep the direction meaningful in right-to-left layouts and offer an immediate state change with reduced motion.",
+    "AnimateIcons offers framework-specific hover and imperative examples. Keep the actual control state accessible and test non-hover input and reduced motion."
   ],
   "online_source_ids": [
     "motion.useanimations",
     "motion.itshover",
     "motion.sf_symbols",
-    "uiux.lucide"
+    "uiux.lucide",
+    "motion.animateicons"
   ]
 }

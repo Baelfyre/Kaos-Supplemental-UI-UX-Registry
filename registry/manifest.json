@@ -187,7 +187,7 @@
       "category_id": "motion.icons.navigation",
       "title": "Navigation and disclosure icons",
       "path": "references/Animated Icons/icon_navigation_motion.json",
-      "sha256": "540c3e3dc63b2e0602e134a5e17d6c0d57fa32e0a6f8594c5dfa9e383179f147"
+      "sha256": "82653575bec931fcd89d94ac617bddb261ed756742f6b7219b1fb8956e91463d"
     },
     {
       "reference_id": "motion.icons.interaction",
@@ -195,7 +195,7 @@
       "category_id": "motion.icons.interaction",
       "title": "Action and toggle icon motion",
       "path": "references/Animated Icons/icon_interaction_motion.json",
-      "sha256": "edeba3a43305a5847aa36767c0a880697ff32e5b4f0f9fa08ac4e495dccdcfa4"
+      "sha256": "1c1ad32c84cc3c4ce5c9f978ed5ee07ef65bb2475d78c82b54b5c8613714f4f4"
     },
     {
       "reference_id": "motion.icons.status",
@@ -203,7 +203,7 @@
       "category_id": "motion.icons.status",
       "title": "Loading and status icon motion",
       "path": "references/Animated Icons/icon_status_motion.json",
-      "sha256": "13cb6930b9f72b2b08892b9ca34aafd53deaf2477e17bd15ffd0e176bbd0b924"
+      "sha256": "dae25aca2b14a085dae66961d208a36e4202ad6f616982a882c001b76510055e"
     },
     {
       "reference_id": "motion.logos.reveal",
@@ -371,7 +371,7 @@
       "category_id": "registry.online_sources",
       "title": "Cloak UI/UX Online Sources",
       "path": "references/cloak_uiux_online_sources.json",
-      "sha256": "96e48e1beaf6892b3283673fe51d79a87c9a9d46bf65e972a8ada7933b6d7da7"
+      "sha256": "2a14ea6a211d082ed6aed9b8c7e05c08fcc1cd429d4e79ca15f9e6163bbd5cf2"
     },
     {
       "reference_id": "cloak.uiux.reference_routing",
