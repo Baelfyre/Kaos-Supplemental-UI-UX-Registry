@@ -1,0 +1,30 @@
+{
+  "schema_version": "1.0",
+  "reference_id": "uiux.navigation.steps",
+  "category_id": "uiux.navigation.steps",
+  "title": "Step indicator applicability",
+  "source": {
+    "name": "Curated synthesis of linked guidance",
+    "source_url": null
+  },
+  "purpose": "Step indicator applicability",
+  "reference_summary": {
+    "guidance": [
+      "Use a step indicator for a meaningful linear process with distinct stages."
+    ]
+  },
+  "design_principles": [
+    "Clear interaction semantics",
+    "Accessible current state",
+    "Purposeful motion"
+  ],
+  "adaptation_guidance": [
+    "Label the current step and distinguish completed and upcoming stages.",
+    "Provide back and next actions separately. Reconsider the pattern for branching or very short flows.",
+    "Respect reduced motion and verify keyboard and assistive-technology behavior in the target implementation."
+  ],
+  "online_source_ids": [
+    "uiux.uswds.steps",
+    "uiux.w3c.aria_current"
+  ]
+}

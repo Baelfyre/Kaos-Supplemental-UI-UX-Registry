@@ -1,0 +1,29 @@
+{
+  "schema_version": "1.0",
+  "reference_id": "uiux.navigation.carousel",
+  "category_id": "uiux.navigation.carousel",
+  "title": "Carousel navigation and motion",
+  "source": {
+    "name": "Curated synthesis of linked guidance",
+    "source_url": null
+  },
+  "purpose": "Carousel navigation and motion",
+  "reference_summary": {
+    "guidance": [
+      "Use slide pickers for a small set of slides when direct selection helps."
+    ]
+  },
+  "design_principles": [
+    "Clear interaction semantics",
+    "Accessible current state",
+    "Purposeful motion"
+  ],
+  "adaptation_guidance": [
+    "Give each picker a meaningful accessible name and make the active slide clear.",
+    "If rotation is automatic, provide a stop control and follow the carousel pattern for focus and rotation.",
+    "Respect reduced motion and verify keyboard and assistive-technology behavior in the target implementation."
+  ],
+  "online_source_ids": [
+    "uiux.w3c.carousel"
+  ]
+}

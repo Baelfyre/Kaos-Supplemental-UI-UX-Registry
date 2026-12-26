@@ -1,0 +1,126 @@
+{
+  "schema_version": "1.0",
+  "reference_id": "uiux.navigation.pagination",
+  "category_id": "uiux.navigation.pagination",
+  "title": "Pagination styles and applicability",
+  "source": {
+    "name": "User-provided video",
+    "file_name": "1001021745.mp4",
+    "source_url": null,
+    "displayed_credit": "@davidm_ai",
+    "displayed_site": "builder.atheros.ai",
+    "attribution_note": "The credit and site appear on screen. The original post and authorship were not independently verified."
+  },
+  "purpose": "Pagination styles and applicability",
+  "reference_summary": {
+    "observed": "The clip presents eight styles labeled Classic, Pills, Dots, Bordered, Track, Segmented, Progress and Steps. The active indicator changes as the examples are demonstrated.",
+    "samples": [
+      {
+        "style": "Classic",
+        "applicability": "Numbered pages with previous and next controls for results or collections with a known page count.",
+        "avoid_when": "Avoid showing every number when the set is large.",
+        "route_id": "uiux.navigation.pagination",
+        "motion_guidance": "Highlight the current page and update after navigation.",
+        "online_source_ids": [
+          "uiux.uswds.pagination",
+          "uiux.govuk.pagination"
+        ]
+      },
+      {
+        "style": "Pills",
+        "applicability": "Compact numbered page links with a clear current page.",
+        "avoid_when": "Use an overflow strategy when the full set does not fit. Rounded styling has no special navigation semantics.",
+        "route_id": "uiux.navigation.pagination",
+        "motion_guidance": "Move or fade the highlight only when it clarifies the change.",
+        "online_source_ids": [
+          "uiux.uswds.pagination"
+        ]
+      },
+      {
+        "style": "Dots",
+        "applicability": "Selecting a slide in a small carousel of images or cards.",
+        "avoid_when": "Dots alone give little context for large result sets. Provide meaningful accessible names and usable targets.",
+        "route_id": "uiux.navigation.carousel",
+        "motion_guidance": "Update the selected marker with the slide. Control any automatic rotation.",
+        "online_source_ids": [
+          "uiux.w3c.carousel"
+        ]
+      },
+      {
+        "style": "Bordered",
+        "applicability": "Numbered page links in tables, archives or dense interfaces where visible boundaries help.",
+        "avoid_when": "Avoid cramped targets or boundaries with insufficient contrast.",
+        "route_id": "uiux.navigation.pagination",
+        "motion_guidance": "Keep the current page distinct in addition to any animated border.",
+        "online_source_ids": [
+          "uiux.uswds.pagination",
+          "uiux.w3c.aria_current"
+        ]
+      },
+      {
+        "style": "Track",
+        "applicability": "An underlined current page in a small page set. For content panels, consider the tabs pattern.",
+        "avoid_when": "Do not use tab semantics for links that navigate to separate pages.",
+        "route_id": "uiux.navigation.pagination",
+        "motion_guidance": "An underline can travel between items. Make the selected state clear without motion.",
+        "online_source_ids": [
+          "uiux.uswds.pagination",
+          "uiux.w3c.tabs"
+        ]
+      },
+      {
+        "style": "Segmented",
+        "applicability": "A compact group for a few related views or options. It can also style genuine page links.",
+        "avoid_when": "If switching views, choose semantics for that interaction. Avoid disguising unrelated actions as a group.",
+        "route_id": "uiux.controls.segmented",
+        "motion_guidance": "Move the active indicator with the actual selection and offer an immediate state change.",
+        "online_source_ids": [
+          "uiux.uswds.segmented",
+          "uiux.w3c.tabs"
+        ]
+      },
+      {
+        "style": "Progress",
+        "applicability": "A current-page count or bar for orientation in a known sequence. Use a progress indicator for actual task completion.",
+        "avoid_when": "A progress bar alone does not provide page navigation. Do not imply a known total when it is unknown.",
+        "route_id": "uiux.feedback.progress",
+        "motion_guidance": "Update the value from real state. Keep text available when motion is reduced.",
+        "online_source_ids": [
+          "uiux.html.progress"
+        ]
+      },
+      {
+        "style": "Steps",
+        "applicability": "A linear form or onboarding flow with meaningful named stages.",
+        "avoid_when": "Use page navigation for arbitrary result pages. Keep back and next actions separate from a noninteractive step indicator.",
+        "route_id": "uiux.navigation.steps",
+        "motion_guidance": "Distinguish completed, current and upcoming steps without relying on animation.",
+        "online_source_ids": [
+          "uiux.uswds.steps",
+          "uiux.w3c.aria_current"
+        ]
+      }
+    ]
+  },
+  "design_principles": [
+    "Clear interaction semantics",
+    "Accessible current state",
+    "Purposeful motion"
+  ],
+  "adaptation_guidance": [
+    "Choose the behavior first, then the visual treatment. Route to the corresponding category for slide selection, view switching, progress or linear steps.",
+    "For actual page navigation, use a labeled navigation region, meaningful links and a programmatically identified current page where appropriate. Make previous and next behavior clear at the boundaries.",
+    "Keep page position and available actions understandable without color or animation. Honor reduced-motion preferences and test keyboard and screen-reader use.",
+    "When totals are unknown, avoid inventing a last page. Preserve URL and browser history for navigable result pages when applicable."
+  ],
+  "online_source_ids": [
+    "uiux.uswds.pagination",
+    "uiux.govuk.pagination",
+    "uiux.w3c.aria_current",
+    "uiux.w3c.carousel",
+    "uiux.w3c.tabs",
+    "uiux.uswds.segmented",
+    "uiux.html.progress",
+    "uiux.uswds.steps"
+  ]
+}

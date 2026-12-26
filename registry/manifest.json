@@ -6,7 +6,7 @@
   "authority": "REFERENCE_ONLY",
   "created_on": "2026-12-20",
   "purpose": "Index and integrity inventory for reusable UI, UX, motion, visual composition, accessibility, and 3D modeling references used by Kaos specialists.",
-  "entry_count": 31,
+  "entry_count": 36,
   "entries": [
     {
       "reference_id": "uiux.components.borders_dividers",
@@ -238,12 +238,52 @@
       "sha256": "096c8ea27623a99b77f42e8c819030da0460510b5ad340ff2bbbcbff13339dc2"
     },
     {
+      "reference_id": "uiux.navigation.pagination",
+      "entry_type": "REFERENCE_GUIDANCE",
+      "category_id": "uiux.navigation.pagination",
+      "title": "Pagination styles and applicability",
+      "path": "references/Pagination/pagination_styles_and_applicability.json",
+      "sha256": "41445f97a82be75703b45831b10fef39ee698fbae31bab551d40fe02dc56e6d4"
+    },
+    {
+      "reference_id": "uiux.navigation.carousel",
+      "entry_type": "REFERENCE_GUIDANCE",
+      "category_id": "uiux.navigation.carousel",
+      "title": "Carousel navigation and motion",
+      "path": "references/Carousels/carousel_navigation_motion.json",
+      "sha256": "4bfea27a6bc842bb846a4468e92ae704f726d2ae2fef3f237ac5f10496d3ce1f"
+    },
+    {
+      "reference_id": "uiux.controls.segmented",
+      "entry_type": "REFERENCE_GUIDANCE",
+      "category_id": "uiux.controls.segmented",
+      "title": "Segmented control applicability",
+      "path": "references/Segmented Controls/segmented_controls_applicability.json",
+      "sha256": "c0d9f1883e7b2f71a7d9af037e89713060d11928f00bc7dbf8ad98fd41a8843c"
+    },
+    {
+      "reference_id": "uiux.feedback.progress",
+      "entry_type": "REFERENCE_GUIDANCE",
+      "category_id": "uiux.feedback.progress",
+      "title": "Progress display applicability",
+      "path": "references/Progress Indicators/progress_display_applicability.json",
+      "sha256": "4b077a4864be4e396a487ede781f8f3e4c719c8098fc9530add679cf38c5fc47"
+    },
+    {
+      "reference_id": "uiux.navigation.steps",
+      "entry_type": "REFERENCE_GUIDANCE",
+      "category_id": "uiux.navigation.steps",
+      "title": "Step indicator applicability",
+      "path": "references/Step Indicators/step_indicator_applicability.json",
+      "sha256": "f3c38676c91f0a0c885c94f89ca5c4e932f9b5bc8189f70f866a5e4e4c48a1d3"
+    },
+    {
       "reference_id": "cloak.uiux.online_sources",
       "entry_type": "ONLINE_SOURCE_CATALOG",
       "category_id": "registry.online_sources",
       "title": "Cloak UI/UX Online Sources",
       "path": "references/cloak_uiux_online_sources.json",
-      "sha256": "2e941accebddb5c9db890a862780c1ff19a95436a5a8ff57fdda29b8d2f98c86"
+      "sha256": "a2acc643dea6e85406a56e54df218f3bc43863caf559134561556591467da1ec"
     },
     {
       "reference_id": "cloak.uiux.reference_routing",
@@ -251,7 +291,7 @@
       "category_id": "registry.reference_routing",
       "title": "Cloak UI/UX Reference Shelf",
       "path": "references/cloak_uiux_reference_routing.json",
-      "sha256": "107772f0a96028bb36e6309bd8db7ba85e2733189d66f963c116853b98271802"
+      "sha256": "2cd5b1aad376fb7587f5b4bc7a9ad3b8ab4c9bddb8c5a860f622286914dc3e1d"
     },
     {
       "reference_id": "visuals.3d_modeling.asset_delivery_standards",

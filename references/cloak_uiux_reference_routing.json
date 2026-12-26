@@ -10,7 +10,8 @@
     "If a reference is marked partial or teaser-only, do not invent its missing details; retrieve its full source or skip those details.",
     "Preserve product requirements, accessibility, and existing design decisions when adapting a reference.",
     "Use online sources as research pointers; do not add their code or dependencies unless the task separately asks for implementation.",
-    "For icon and logo tasks, select the purpose-specific category or categories. Match category_ids in the online source catalog as well as the local reference files. Prefer a static fallback and select resources for the target platform."
+    "For icon and logo tasks, select the purpose-specific category or categories. Match category_ids in the online source catalog as well as the local reference files. Prefer a static fallback and select resources for the target platform.",
+    "Distinguish page navigation, slide selection, view switching, progress and linear steps by behavior. A visual style alone does not determine the appropriate interaction."
   ],
   "categories": [
     {
@@ -343,6 +344,70 @@
       ],
       "references": [
         "brand_logo_assets.json"
+      ]
+    },
+    {
+      "id": "uiux.navigation.pagination",
+      "folder": "Pagination",
+      "use_when": [
+        "page navigation",
+        "search result pages",
+        "paginated tables",
+        "numbered page controls"
+      ],
+      "references": [
+        "pagination_styles_and_applicability.json"
+      ]
+    },
+    {
+      "id": "uiux.navigation.carousel",
+      "folder": "Carousels",
+      "use_when": [
+        "slide picker dots",
+        "image carousel",
+        "slide navigation",
+        "automatic rotation"
+      ],
+      "references": [
+        "carousel_navigation_motion.json"
+      ]
+    },
+    {
+      "id": "uiux.controls.segmented",
+      "folder": "Segmented Controls",
+      "use_when": [
+        "segmented view switch",
+        "compact mutually exclusive options",
+        "segmented page controls"
+      ],
+      "references": [
+        "segmented_controls_applicability.json"
+      ]
+    },
+    {
+      "id": "uiux.feedback.progress",
+      "folder": "Progress Indicators",
+      "use_when": [
+        "determinate progress",
+        "indeterminate progress",
+        "page count indicator",
+        "completion bar"
+      ],
+      "references": [
+        "progress_display_applicability.json"
+      ]
+    },
+    {
+      "id": "uiux.navigation.steps",
+      "folder": "Step Indicators",
+      "use_when": [
+        "multi-step form",
+        "linear workflow",
+        "onboarding steps",
+        "step progress"
+      ],
+      "references": [
+        "step_indicator_applicability.json"
       ]
     }
   ]

@@ -1,0 +1,29 @@
+{
+  "schema_version": "1.0",
+  "reference_id": "uiux.feedback.progress",
+  "category_id": "uiux.feedback.progress",
+  "title": "Progress display applicability",
+  "source": {
+    "name": "Curated synthesis of linked guidance",
+    "source_url": null
+  },
+  "purpose": "Progress display applicability",
+  "reference_summary": {
+    "guidance": [
+      "Show task progress from a real value when the amount completed is known."
+    ]
+  },
+  "design_principles": [
+    "Clear interaction semantics",
+    "Accessible current state",
+    "Purposeful motion"
+  ],
+  "adaptation_guidance": [
+    "For indeterminate work, communicate that work is ongoing. Do not fabricate a percentage.",
+    "A page count can orient users without measuring completion. Provide navigation separately.",
+    "Respect reduced motion and verify keyboard and assistive-technology behavior in the target implementation."
+  ],
+  "online_source_ids": [
+    "uiux.html.progress"
+  ]
+}

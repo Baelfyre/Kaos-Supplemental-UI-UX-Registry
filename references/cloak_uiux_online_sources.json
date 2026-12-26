@@ -1268,6 +1268,163 @@
       "use_for": "Understand programmatically determinable status updates and assess moving or flashing effects.",
       "notes": "The Understanding documents explain the criteria. Evaluate the normative WCAG criteria against the product's conformance target.",
       "checked_on": "2026-12-26"
+    },
+    {
+      "id": "uiux.uswds.pagination",
+      "category_ids": [
+        "uiux.navigation.pagination"
+      ],
+      "title": "U.S. Web Design System Pagination",
+      "type": "Official design-system guidance and GitHub",
+      "urls": [
+        {
+          "label": "Pagination guidance",
+          "url": "https://designsystem.digital.gov/components/pagination/"
+        },
+        {
+          "label": "GitHub repository",
+          "url": "https://github.com/uswds/uswds"
+        }
+      ],
+      "use_for": "Bounded and unbounded result sets, page links and overflow.",
+      "repo_status_at_check": {
+        "public": true,
+        "archived": false,
+        "last_pushed_utc": "2026-12-23T17:30:41Z"
+      },
+      "checked_on": "2026-12-26"
+    },
+    {
+      "id": "uiux.govuk.pagination",
+      "category_ids": [
+        "uiux.navigation.pagination"
+      ],
+      "title": "GOV.UK Design System Pagination",
+      "type": "Official design-system guidance",
+      "urls": [
+        {
+          "label": "Pagination guidance",
+          "url": "https://design-system.service.gov.uk/components/pagination/"
+        }
+      ],
+      "use_for": "Previous and next links and deciding when content should be split into pages.",
+      "checked_on": "2026-12-26"
+    },
+    {
+      "id": "uiux.w3c.carousel",
+      "category_ids": [
+        "uiux.navigation.carousel"
+      ],
+      "title": "W3C WAI-ARIA Carousel Pattern",
+      "type": "Official accessibility guidance",
+      "urls": [
+        {
+          "label": "Carousel pattern",
+          "url": "https://www.w3.org/WAI/ARIA/apg/patterns/carousel/"
+        }
+      ],
+      "use_for": "Slide picker controls, keyboard behavior and rotation controls.",
+      "checked_on": "2026-12-26"
+    },
+    {
+      "id": "uiux.uswds.segmented",
+      "category_ids": [
+        "uiux.controls.segmented"
+      ],
+      "title": "U.S. Web Design System Segmented Button Group",
+      "type": "Official design-system guidance",
+      "urls": [
+        {
+          "label": "Segmented buttons",
+          "url": "https://designsystem.digital.gov/button-group/button-group--segmented/"
+        },
+        {
+          "label": "GitHub repository",
+          "url": "https://github.com/uswds/uswds"
+        }
+      ],
+      "use_for": "Related controls presented as a compact group, such as switching views.",
+      "repo_status_at_check": {
+        "public": true,
+        "archived": false,
+        "last_pushed_utc": "2026-12-23T17:30:41Z"
+      },
+      "checked_on": "2026-12-26"
+    },
+    {
+      "id": "uiux.w3c.tabs",
+      "category_ids": [
+        "uiux.controls.segmented",
+        "uiux.navigation.pagination"
+      ],
+      "title": "W3C WAI-ARIA Tabs Pattern",
+      "type": "Official accessibility guidance",
+      "urls": [
+        {
+          "label": "Tabs pattern",
+          "url": "https://www.w3.org/WAI/ARIA/apg/patterns/tabs/"
+        }
+      ],
+      "use_for": "Section or panel switching when a track or segmented visual represents tabs.",
+      "checked_on": "2026-12-26"
+    },
+    {
+      "id": "uiux.html.progress",
+      "category_ids": [
+        "uiux.feedback.progress"
+      ],
+      "title": "WHATWG HTML progress element",
+      "type": "Web platform standard",
+      "urls": [
+        {
+          "label": "Progress element specification",
+          "url": "https://html.spec.whatwg.org/multipage/form-elements.html#the-progress-element"
+        }
+      ],
+      "use_for": "Native determinate and indeterminate task progress.",
+      "checked_on": "2026-12-26"
+    },
+    {
+      "id": "uiux.uswds.steps",
+      "category_ids": [
+        "uiux.navigation.steps"
+      ],
+      "title": "U.S. Web Design System Step Indicator",
+      "type": "Official design-system guidance and GitHub",
+      "urls": [
+        {
+          "label": "Step indicator guidance",
+          "url": "https://designsystem.digital.gov/components/step-indicator/"
+        },
+        {
+          "label": "GitHub repository",
+          "url": "https://github.com/uswds/uswds"
+        }
+      ],
+      "use_for": "Linear multi-page processes with distinct steps and separate back and next navigation.",
+      "repo_status_at_check": {
+        "public": true,
+        "archived": false,
+        "last_pushed_utc": "2026-12-23T17:30:41Z"
+      },
+      "checked_on": "2026-12-26"
+    },
+    {
+      "id": "uiux.w3c.aria_current",
+      "category_ids": [
+        "uiux.navigation.pagination",
+        "uiux.navigation.steps"
+      ],
+      "title": "W3C ARIA26 current item technique",
+      "type": "Official accessibility guidance",
+      "urls": [
+        {
+          "label": "ARIA26",
+          "url": "https://www.w3.org/WAI/WCAG21/Techniques/aria/ARIA26"
+        }
+      ],
+      "use_for": "Expose the current item in a related set using aria-current where appropriate.",
+      "checked_on": "2026-12-26"
     }
   ]
 }
