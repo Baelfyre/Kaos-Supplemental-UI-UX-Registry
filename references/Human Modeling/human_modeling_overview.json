@@ -1,0 +1,44 @@
+{
+  "schema_version": "1.0",
+  "reference_id": "visuals.3d_modeling.human",
+  "category_id": "visuals.3d_modeling.human",
+  "title": "Human modeling overview",
+  "source": {
+    "name": "User-provided video",
+    "file_name": "1001022063.mp4",
+    "source_url": null,
+    "attribution_note": "The original creator and publication URL were not established from the inspected frames."
+  },
+  "purpose": "Route human head and bust work to capture, appearance and facial animation guidance according to the requested deliverable.",
+  "reference_summary": {
+    "observed": "The clip presents a face reconstruction example using tracked points, fitted geometry, skin, hair and facial controls.",
+    "illustrative_claims": [
+      "The screen labels 478 points tracked on one 6-second clip.",
+      "The screen says the shape was fitted to 22 pictures.",
+      "The hair stage displays 130,546 hairs and the expression stage displays 56 face controls."
+    ],
+    "limits": "These are on-screen claims about one example. The method, accuracy, software and counts were not independently established."
+  },
+  "design_principles": [
+    "Deliverable-based modeling",
+    "Evidence and uncertainty",
+    "Accessible editable assets",
+    "Consent for personal imagery"
+  ],
+  "adaptation_guidance": [
+    "Choose the target first: static bust, realistic render, interactive avatar or deforming character. Each has different requirements.",
+    "Route to face capture and geometry for likeness, skin and hair for appearance, and facial rigs for expressions. Apply the existing 3D asset delivery guidance as relevant.",
+    "Separate observed surface detail from inferred or artist-created regions. A convincing render does not establish dimensional accuracy.",
+    "Use consented reference images. Limit access and retention of face images and derived data according to the project’s needs."
+  ],
+  "online_source_ids": [
+    "visuals.mediapipe.face_landmarker",
+    "visuals.apple.arkit_face",
+    "visuals.meshroom.capture",
+    "visuals.blender.shape_keys",
+    "visuals.blender.hair_curves",
+    "visuals.blender.skin_material",
+    "visuals.khronos.gltf_spec",
+    "visuals.khronos.gltf_blender_io"
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "schema_version": "1.0",
+  "reference_id": "motion.visual_effects.interface_fx",
+  "category_id": "motion.visual_effects",
+  "title": "Interface visual effects",
+  "source": {
+    "name": "Curated synthesis of linked documentation and examples",
+    "source_url": null
+  },
+  "purpose": "Interface visual effects",
+  "reference_summary": {
+    "guidance": [
+      "Separate functional feedback from decoration. A success effect should support a visible outcome and never hide a state or control."
+    ]
+  },
+  "design_principles": [
+    "Purposeful feedback",
+    "Accessibility",
+    "Performance-aware motion"
+  ],
+  "adaptation_guidance": [
+    "Use lightweight CSS or SVG for simple effects where appropriate. Consider a canvas or WebGL pipeline only when the visual goal warrants it and measure performance on target devices.",
+    "Keep decorative layers out of hit testing and the accessibility tree. Stop or simplify offscreen and reduced-motion effects.",
+    "Avoid rapid flashes. Check contrast on animated backgrounds and provide a static fallback when a renderer or asset is unavailable."
+  ],
+  "online_source_ids": [
+    "motion.pmndrs.postprocessing",
+    "motion.threejs.postprocessing_docs",
+    "motion.liquid_logo",
+    "motion.wcag_reduced_motion"
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "schema_version": "1.0",
+  "reference_id": "uiux.controls.segmented",
+  "category_id": "uiux.controls.segmented",
+  "title": "Segmented control applicability",
+  "source": {
+    "name": "Curated synthesis of linked guidance",
+    "source_url": null
+  },
+  "purpose": "Segmented control applicability",
+  "reference_summary": {
+    "guidance": [
+      "Group a small set of related choices or views."
+    ]
+  },
+  "design_principles": [
+    "Clear interaction semantics",
+    "Accessible current state",
+    "Purposeful motion"
+  ],
+  "adaptation_guidance": [
+    "Use the semantics that match the control, such as buttons, radio options or tabs for associated panels.",
+    "Keep labels readable and make selection clear without relying on motion.",
+    "Respect reduced motion and verify keyboard and assistive-technology behavior in the target implementation."
+  ],
+  "online_source_ids": [
+    "uiux.uswds.segmented",
+    "uiux.w3c.tabs"
+  ]
+}

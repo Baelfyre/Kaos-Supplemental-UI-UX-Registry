@@ -6,7 +6,8 @@
   "use_policy": [
     "Use standards and official documentation for behavior, accessibility, and workflow guidance.",
     "Use component galleries and repositories as examples to study or adapt only when they fit the product and technology stack.",
-    "These are reference links, not a request to install libraries or change Kaos."
+    "These are reference links, not a request to install libraries or change Kaos.",
+    "New entries marked checked_on were checked on that date. The catalog verified_on date applies to the earlier catalog review."
   ],
   "sources": [
     {
@@ -936,6 +937,631 @@
         "last_pushed_utc": "2026-12-25T02:06:36Z",
         "license": "MIT for code, artwork and screenshots; bundled fonts use SIL Open Font License 1.1"
       }
+    },
+    {
+      "id": "motion.useanimations",
+      "category_ids": [
+        "motion.icons.navigation",
+        "motion.icons.interaction",
+        "motion.icons.status",
+        "motion.uiux_animation"
+      ],
+      "title": "useAnimations",
+      "type": "Official documentation or project example and GitHub repository",
+      "urls": [
+        {
+          "label": "Documentation or project demo",
+          "url": "https://useanimations.com/documentation"
+        },
+        {
+          "label": "GitHub repository",
+          "url": "https://github.com/useAnimations/react-useanimations"
+        }
+      ],
+      "use_for": "Animated React icons for hover, toggle, replay and loading examples.",
+      "notes": "React-specific. Check the component version and accessibility behavior in the target app.",
+      "checked_on": "2026-12-26",
+      "repo_status_at_check": {
+        "public": true,
+        "archived": false,
+        "last_pushed_utc": "2026-12-16T10:23:22Z",
+        "license": "MIT"
+      }
+    },
+    {
+      "id": "motion.itshover",
+      "category_ids": [
+        "motion.icons.navigation",
+        "motion.icons.interaction",
+        "motion.uiux_animation"
+      ],
+      "title": "ItsHover",
+      "type": "Official documentation or project example and GitHub repository",
+      "urls": [
+        {
+          "label": "Documentation or project demo",
+          "url": "https://itshover.com/"
+        },
+        {
+          "label": "GitHub repository",
+          "url": "https://github.com/itshover/itshover"
+        }
+      ],
+      "use_for": "React and Motion icon examples for interaction feedback.",
+      "notes": "The repository LICENSE is Apache-2.0, while the README and package metadata say MIT. Resolve the discrepancy before copying or distributing code.",
+      "checked_on": "2026-12-26",
+      "repo_status_at_check": {
+        "public": true,
+        "archived": false,
+        "last_pushed_utc": "2026-12-20T15:47:56Z",
+        "license": "Apache-2.0 (repository LICENSE)"
+      }
+    },
+    {
+      "id": "uiux.lucide",
+      "category_ids": [
+        "motion.icons.navigation",
+        "motion.icons.interaction",
+        "motion.icons.status"
+      ],
+      "title": "Lucide",
+      "type": "Official documentation or project example and GitHub repository",
+      "urls": [
+        {
+          "label": "Documentation or project demo",
+          "url": "https://lucide.dev/guide/"
+        },
+        {
+          "label": "GitHub repository",
+          "url": "https://github.com/lucide-icons/lucide"
+        }
+      ],
+      "use_for": "Static interface symbols for navigation, actions and status that can be animated independently.",
+      "notes": "Lucide is an interface icon set, not a source of brand logos. Its LICENSE is ISC and lists notices for derived icons.",
+      "checked_on": "2026-12-26",
+      "repo_status_at_check": {
+        "public": true,
+        "archived": false,
+        "last_pushed_utc": "2026-12-24T23:30:53Z",
+        "license": "ISC (repository LICENSE)"
+      }
+    },
+    {
+      "id": "uiux.simple_icons",
+      "category_ids": [
+        "uiux.logos.brand_assets"
+      ],
+      "title": "Simple Icons",
+      "type": "Official documentation or project example and GitHub repository",
+      "urls": [
+        {
+          "label": "Documentation or project demo",
+          "url": "https://simpleicons.org/"
+        },
+        {
+          "label": "GitHub repository",
+          "url": "https://github.com/simple-icons/simple-icons"
+        }
+      ],
+      "use_for": "Static SVG brand marks for identity and partner lists.",
+      "notes": "The collection is CC0, but individual marks may have separate terms and trademark restrictions. Consult the per-icon data and brand owner guidance.",
+      "checked_on": "2026-12-26",
+      "repo_status_at_check": {
+        "public": true,
+        "archived": false,
+        "last_pushed_utc": "2026-12-25T19:15:39Z",
+        "license": "CC0-1.0"
+      }
+    },
+    {
+      "id": "motion.svg_logo_animation",
+      "category_ids": [
+        "motion.logos.reveal"
+      ],
+      "title": "SVG logo animation by vydimitrov",
+      "type": "Official documentation or project example and GitHub repository",
+      "urls": [
+        {
+          "label": "Documentation or project demo",
+          "url": "https://vydimitrov.github.io/svg-css-logo-animation/"
+        },
+        {
+          "label": "GitHub repository",
+          "url": "https://github.com/vydimitrov/svg-css-logo-animation"
+        }
+      ],
+      "use_for": "A small SVG and CSS logo reveal example.",
+      "notes": "An example of a single mark, not a general logo library. Replace the example mark with an approved asset. The repository reports its last push in 2021.",
+      "checked_on": "2026-12-26",
+      "repo_status_at_check": {
+        "public": true,
+        "archived": false,
+        "last_pushed_utc": "2021-02-02T12:32:33Z",
+        "license": "MIT"
+      }
+    },
+    {
+      "id": "motion.liquid_logo",
+      "category_ids": [
+        "motion.logos.reveal",
+        "motion.visual_effects"
+      ],
+      "title": "Liquid Logo by collidingScopes",
+      "type": "Official documentation or project example and GitHub repository",
+      "urls": [
+        {
+          "label": "Documentation or project demo",
+          "url": "https://collidingscopes.github.io/liquid-logo/"
+        },
+        {
+          "label": "GitHub repository",
+          "url": "https://github.com/collidingScopes/liquid-logo"
+        }
+      ],
+      "use_for": "WebGL liquid-metal logo treatments and shader-based visual exploration.",
+      "notes": "An expressive effect for optional brand experiments. Check GPU cost, contrast and static fallbacks before production use.",
+      "checked_on": "2026-12-26",
+      "repo_status_at_check": {
+        "public": true,
+        "archived": false,
+        "last_pushed_utc": "2025-03-06T19:06:24Z",
+        "license": "MIT"
+      }
+    },
+    {
+      "id": "motion.lottie_web",
+      "category_ids": [
+        "motion.logos.reveal",
+        "motion.uiux_animation",
+        "motion.icons.status"
+      ],
+      "title": "Lottie Web by Airbnb",
+      "type": "Official documentation or project example and GitHub repository",
+      "urls": [
+        {
+          "label": "Documentation or project demo",
+          "url": "https://airbnb.io/lottie/"
+        },
+        {
+          "label": "GitHub repository",
+          "url": "https://github.com/airbnb/lottie-web"
+        }
+      ],
+      "use_for": "Playback of exported vector animations for logo reveals and designed status illustrations.",
+      "notes": "The runtime license does not grant rights to animation assets. Check renderer feature support and test the exported file.",
+      "checked_on": "2026-12-26",
+      "repo_status_at_check": {
+        "public": true,
+        "archived": false,
+        "last_pushed_utc": "2025-09-01T09:01:31Z",
+        "license": "MIT"
+      }
+    },
+    {
+      "id": "motion.rive_react",
+      "category_ids": [
+        "motion.logos.reveal",
+        "motion.icons.interaction",
+        "motion.uiux_animation"
+      ],
+      "title": "Rive React",
+      "type": "Official documentation or project example and GitHub repository",
+      "urls": [
+        {
+          "label": "Documentation or project demo",
+          "url": "https://rive.app/docs/editor/state-machine/state-machine"
+        },
+        {
+          "label": "GitHub repository",
+          "url": "https://github.com/rive-app/rive-react"
+        }
+      ],
+      "use_for": "Interactive graphics driven by state machines, with a React runtime example.",
+      "notes": "Rive also documents other runtimes. Editor terms and individual art assets are separate from the runtime license.",
+      "checked_on": "2026-12-26",
+      "repo_status_at_check": {
+        "public": true,
+        "archived": false,
+        "last_pushed_utc": "2026-12-21T21:17:57Z",
+        "license": "MIT"
+      }
+    },
+    {
+      "id": "uiux.sonner",
+      "category_ids": [
+        "uiux.feedback.notifications"
+      ],
+      "title": "Sonner by Emil Kowalski",
+      "type": "Official documentation or project example and GitHub repository",
+      "urls": [
+        {
+          "label": "Documentation or project demo",
+          "url": "https://sonner.emilkowal.ski/"
+        },
+        {
+          "label": "GitHub repository",
+          "url": "https://github.com/emilkowalski/sonner"
+        }
+      ],
+      "use_for": "React toast patterns for transient success, errors, actions and async feedback.",
+      "notes": "An implementation example. Verify keyboard access, announcements, timing and recovery in the actual product.",
+      "checked_on": "2026-12-26",
+      "repo_status_at_check": {
+        "public": true,
+        "archived": false,
+        "last_pushed_utc": "2026-12-21T14:51:35Z",
+        "license": "MIT"
+      }
+    },
+    {
+      "id": "uiux.radix.toast",
+      "category_ids": [
+        "uiux.feedback.notifications"
+      ],
+      "title": "Radix Toast",
+      "type": "Official documentation or project example and GitHub repository",
+      "urls": [
+        {
+          "label": "Documentation or project demo",
+          "url": "https://www.radix-ui.com/primitives/docs/components/toast"
+        },
+        {
+          "label": "GitHub repository",
+          "url": "https://github.com/radix-ui/primitives"
+        }
+      ],
+      "use_for": "Toast primitives with focus, swipe, action and accessibility behavior documented.",
+      "notes": "React-oriented. The documentation says actions should be safe to ignore and provides an alternative for required responses.",
+      "checked_on": "2026-12-26",
+      "repo_status_at_check": {
+        "public": true,
+        "archived": false,
+        "last_pushed_utc": "2026-12-25T18:09:40Z",
+        "license": "MIT"
+      }
+    },
+    {
+      "id": "motion.sf_symbols",
+      "category_ids": [
+        "motion.icons.navigation",
+        "motion.icons.interaction",
+        "motion.icons.status"
+      ],
+      "title": "SF Symbols by Apple",
+      "type": "Official platform design guidance",
+      "urls": [
+        {
+          "label": "Apple design guidance",
+          "url": "https://developer.apple.com/design/human-interface-guidelines/sf-symbols/"
+        },
+        {
+          "label": "SF Symbols",
+          "url": "https://developer.apple.com/sf-symbols/"
+        }
+      ],
+      "use_for": "Native symbol variants, motion presets and variable rendering for Apple platforms.",
+      "notes": "Apple restricts using SF Symbols or confusingly similar images as app icons, logos or other trademarks. Do not treat the symbols as a general brand-mark source.",
+      "checked_on": "2026-12-26"
+    },
+    {
+      "id": "uiux.w3c.status_messages",
+      "category_ids": [
+        "uiux.feedback.notifications",
+        "motion.icons.status"
+      ],
+      "title": "W3C status messages accessibility guidance",
+      "type": "Official accessibility guidance",
+      "urls": [
+        {
+          "label": "WCAG 2.2 understanding 4.1.3",
+          "url": "https://www.w3.org/WAI/WCAG22/Understanding/status-messages.html"
+        },
+        {
+          "label": "Pause, Stop, Hide",
+          "url": "https://www.w3.org/WAI/WCAG22/Understanding/pause-stop-hide.html"
+        },
+        {
+          "label": "Three Flashes or Below Threshold",
+          "url": "https://www.w3.org/WAI/WCAG22/Understanding/three-flashes-or-below-threshold.html"
+        }
+      ],
+      "use_for": "Understand programmatically determinable status updates and assess moving or flashing effects.",
+      "notes": "The Understanding documents explain the criteria. Evaluate the normative WCAG criteria against the product's conformance target.",
+      "checked_on": "2026-12-26"
+    },
+    {
+      "id": "uiux.uswds.pagination",
+      "category_ids": [
+        "uiux.navigation.pagination"
+      ],
+      "title": "U.S. Web Design System Pagination",
+      "type": "Official design-system guidance and GitHub",
+      "urls": [
+        {
+          "label": "Pagination guidance",
+          "url": "https://designsystem.digital.gov/components/pagination/"
+        },
+        {
+          "label": "GitHub repository",
+          "url": "https://github.com/uswds/uswds"
+        }
+      ],
+      "use_for": "Bounded and unbounded result sets, page links and overflow.",
+      "repo_status_at_check": {
+        "public": true,
+        "archived": false,
+        "last_pushed_utc": "2026-12-23T17:30:41Z"
+      },
+      "checked_on": "2026-12-26"
+    },
+    {
+      "id": "uiux.govuk.pagination",
+      "category_ids": [
+        "uiux.navigation.pagination"
+      ],
+      "title": "GOV.UK Design System Pagination",
+      "type": "Official design-system guidance",
+      "urls": [
+        {
+          "label": "Pagination guidance",
+          "url": "https://design-system.service.gov.uk/components/pagination/"
+        }
+      ],
+      "use_for": "Previous and next links and deciding when content should be split into pages.",
+      "checked_on": "2026-12-26"
+    },
+    {
+      "id": "uiux.w3c.carousel",
+      "category_ids": [
+        "uiux.navigation.carousel"
+      ],
+      "title": "W3C WAI-ARIA Carousel Pattern",
+      "type": "Official accessibility guidance",
+      "urls": [
+        {
+          "label": "Carousel pattern",
+          "url": "https://www.w3.org/WAI/ARIA/apg/patterns/carousel/"
+        }
+      ],
+      "use_for": "Slide picker controls, keyboard behavior and rotation controls.",
+      "checked_on": "2026-12-26"
+    },
+    {
+      "id": "uiux.uswds.segmented",
+      "category_ids": [
+        "uiux.controls.segmented"
+      ],
+      "title": "U.S. Web Design System Segmented Button Group",
+      "type": "Official design-system guidance",
+      "urls": [
+        {
+          "label": "Segmented buttons",
+          "url": "https://designsystem.digital.gov/button-group/button-group--segmented/"
+        },
+        {
+          "label": "GitHub repository",
+          "url": "https://github.com/uswds/uswds"
+        }
+      ],
+      "use_for": "Related controls presented as a compact group, such as switching views.",
+      "repo_status_at_check": {
+        "public": true,
+        "archived": false,
+        "last_pushed_utc": "2026-12-23T17:30:41Z"
+      },
+      "checked_on": "2026-12-26"
+    },
+    {
+      "id": "uiux.w3c.tabs",
+      "category_ids": [
+        "uiux.controls.segmented",
+        "uiux.navigation.pagination"
+      ],
+      "title": "W3C WAI-ARIA Tabs Pattern",
+      "type": "Official accessibility guidance",
+      "urls": [
+        {
+          "label": "Tabs pattern",
+          "url": "https://www.w3.org/WAI/ARIA/apg/patterns/tabs/"
+        }
+      ],
+      "use_for": "Section or panel switching when a track or segmented visual represents tabs.",
+      "checked_on": "2026-12-26"
+    },
+    {
+      "id": "uiux.html.progress",
+      "category_ids": [
+        "uiux.feedback.progress"
+      ],
+      "title": "WHATWG HTML progress element",
+      "type": "Web platform standard",
+      "urls": [
+        {
+          "label": "Progress element specification",
+          "url": "https://html.spec.whatwg.org/multipage/form-elements.html#the-progress-element"
+        }
+      ],
+      "use_for": "Native determinate and indeterminate task progress.",
+      "checked_on": "2026-12-26"
+    },
+    {
+      "id": "uiux.uswds.steps",
+      "category_ids": [
+        "uiux.navigation.steps"
+      ],
+      "title": "U.S. Web Design System Step Indicator",
+      "type": "Official design-system guidance and GitHub",
+      "urls": [
+        {
+          "label": "Step indicator guidance",
+          "url": "https://designsystem.digital.gov/components/step-indicator/"
+        },
+        {
+          "label": "GitHub repository",
+          "url": "https://github.com/uswds/uswds"
+        }
+      ],
+      "use_for": "Linear multi-page processes with distinct steps and separate back and next navigation.",
+      "repo_status_at_check": {
+        "public": true,
+        "archived": false,
+        "last_pushed_utc": "2026-12-23T17:30:41Z"
+      },
+      "checked_on": "2026-12-26"
+    },
+    {
+      "id": "uiux.w3c.aria_current",
+      "category_ids": [
+        "uiux.navigation.pagination",
+        "uiux.navigation.steps"
+      ],
+      "title": "W3C ARIA26 current item technique",
+      "type": "Official accessibility guidance",
+      "urls": [
+        {
+          "label": "ARIA26",
+          "url": "https://www.w3.org/WAI/WCAG21/Techniques/aria/ARIA26"
+        }
+      ],
+      "use_for": "Expose the current item in a related set using aria-current where appropriate.",
+      "checked_on": "2026-12-26"
+    },
+    {
+      "id": "visuals.mediapipe.face_landmarker",
+      "category_ids": [
+        "visuals.3d_modeling.human.capture_geometry",
+        "visuals.3d_modeling.human.facial_animation"
+      ],
+      "title": "Google MediaPipe Face Landmarker",
+      "type": "Official tool documentation and GitHub",
+      "urls": [
+        {
+          "label": "Face Landmarker documentation",
+          "url": "https://developers.google.com/edge/mediapipe/solutions/vision/face_landmarker"
+        },
+        {
+          "label": "GitHub repository",
+          "url": "https://github.com/google-ai-edge/mediapipe"
+        }
+      ],
+      "use_for": "Estimated face landmarks, blendshape scores and face transformation matrices for tracking and effects.",
+      "notes": "The documented model outputs 478 landmarks and 52 blendshape scores. These do not establish physical measurement accuracy or a complete head mesh.",
+      "repo_status_at_check": {
+        "public": true,
+        "archived": false,
+        "last_pushed_utc": "2026-12-25T06:15:18Z",
+        "license": "Apache-2.0"
+      },
+      "checked_on": "2026-12-26"
+    },
+    {
+      "id": "visuals.apple.arkit_face",
+      "category_ids": [
+        "visuals.3d_modeling.human.facial_animation",
+        "visuals.3d_modeling.human.capture_geometry"
+      ],
+      "title": "Apple ARKit face tracking",
+      "type": "Official platform documentation",
+      "urls": [
+        {
+          "label": "ARFaceAnchor",
+          "url": "https://developer.apple.com/documentation/arkit/arfaceanchor"
+        },
+        {
+          "label": "Blend shape locations",
+          "url": "https://developer.apple.com/documentation/arkit/arfaceanchor/blendshapelocation"
+        },
+        {
+          "label": "Face tracking privacy",
+          "url": "https://developer.apple.com/documentation/arkit/arfacetrackingconfiguration/"
+        }
+      ],
+      "use_for": "Apple face geometry and named expression coefficients for supported tracking workflows.",
+      "notes": "Check platform and device support. Coefficients require mapping to the target rig and do not provide a full head scan.",
+      "checked_on": "2026-12-26"
+    },
+    {
+      "id": "visuals.meshroom.capture",
+      "category_ids": [
+        "visuals.3d_modeling.human.capture_geometry"
+      ],
+      "title": "AliceVision Meshroom capture guidance",
+      "type": "Project documentation and GitHub",
+      "urls": [
+        {
+          "label": "Capture guidance",
+          "url": "https://meshroom-manual.readthedocs.io/en/latest/capturing/capturing.html"
+        },
+        {
+          "label": "GitHub repository",
+          "url": "https://github.com/alicevision/Meshroom"
+        }
+      ],
+      "use_for": "Planning photogrammetry images, lighting and camera calibration.",
+      "notes": "A moving subject, hair and reflective surfaces can complicate reconstruction. Validate scale and unseen areas separately.",
+      "repo_status_at_check": {
+        "public": true,
+        "archived": false,
+        "last_pushed_utc": "2026-12-25T01:06:07Z"
+      },
+      "checked_on": "2026-12-26"
+    },
+    {
+      "id": "visuals.blender.shape_keys",
+      "category_ids": [
+        "visuals.3d_modeling.human.facial_animation"
+      ],
+      "title": "Blender Shape Keys",
+      "type": "Official tool documentation",
+      "urls": [
+        {
+          "label": "Shape Keys manual",
+          "url": "https://docs.blender.org/manual/en/latest/animation/shape_keys/introduction.html"
+        }
+      ],
+      "use_for": "Editable mesh deformations for expressions and facial controls.",
+      "checked_on": "2026-12-26"
+    },
+    {
+      "id": "visuals.blender.hair_curves",
+      "category_ids": [
+        "visuals.3d_modeling.human.appearance"
+      ],
+      "title": "Blender Curves Sculpt and Hair",
+      "type": "Official tool documentation",
+      "urls": [
+        {
+          "label": "Curves sculpting",
+          "url": "https://docs.blender.org/manual/en/latest/sculpt_paint/curves_sculpting/introduction.html"
+        },
+        {
+          "label": "Interpolate Hair Curves",
+          "url": "https://docs.blender.org/manual/en/latest/modeling/geometry_nodes/hair/generation/interpolate_hair_curves.html"
+        }
+      ],
+      "use_for": "Grooming guide curves and generating denser hair from guides.",
+      "notes": "Choose hair representation and export strategy for the target renderer. Strand counts are not a universal quality target.",
+      "checked_on": "2026-12-26"
+    },
+    {
+      "id": "visuals.blender.skin_material",
+      "category_ids": [
+        "visuals.3d_modeling.human.appearance"
+      ],
+      "title": "Blender skin shading and texture painting",
+      "type": "Official tool documentation",
+      "urls": [
+        {
+          "label": "Principled BSDF",
+          "url": "https://docs.blender.org/manual/en/latest/render/shader_nodes/shader/principled.html"
+        },
+        {
+          "label": "Texture Paint",
+          "url": "https://docs.blender.org/manual/en/latest/sculpt_paint/texture_paint/introduction.html"
+        }
+      ],
+      "use_for": "Painting UV textures and evaluating surface shading, including subsurface scattering for skin.",
+      "checked_on": "2026-12-26"
     }
   ]
 }

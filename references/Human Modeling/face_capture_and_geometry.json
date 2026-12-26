@@ -1,0 +1,35 @@
+{
+  "schema_version": "1.0",
+  "reference_id": "visuals.3d_modeling.human.capture_geometry",
+  "category_id": "visuals.3d_modeling.human.capture_geometry",
+  "title": "Face capture and geometry",
+  "source": {
+    "name": "Curated synthesis of linked official documentation",
+    "source_url": null
+  },
+  "purpose": "Build and evaluate a head or bust mesh from available capture evidence.",
+  "reference_summary": {
+    "guidance": [
+      "Capture clear views with consistent lighting, focus and expression. Include side and rear coverage when those surfaces matter.",
+      "For a single photo, record depth, ears, scalp and hidden regions as estimates. Request additional views when likeness or measurement matters.",
+      "Use landmarks as fitting constraints, then inspect the resulting mesh in solid shading from multiple angles. Check silhouette, feature placement, normals and intersections.",
+      "For physical dimensions, use calibrated capture with a known scale reference and verify against independent measurements and a project-defined tolerance. Landmarks alone do not establish scale.",
+      "Retain capture settings and uncertainty. Compare against held-out views and inspect unseen areas before claiming accuracy."
+    ]
+  },
+  "design_principles": [
+    "Scale verification",
+    "Multi-view consistency",
+    "Explicit uncertainty"
+  ],
+  "adaptation_guidance": [
+    "MediaPipe documents 478 estimated 3D landmarks and 52 expression scores. The matching landmark count in the clip does not establish that it used MediaPipe.",
+    "Photogrammetry requires consistent image correspondence. Subject movement, hair and reflective areas can reduce reconstruction reliability.",
+    "Use deliberate retopology when deformation is required. Choose geometry density for the target and test facial features in motion."
+  ],
+  "online_source_ids": [
+    "visuals.mediapipe.face_landmarker",
+    "visuals.meshroom.capture",
+    "visuals.blender.manual"
+  ]
+}

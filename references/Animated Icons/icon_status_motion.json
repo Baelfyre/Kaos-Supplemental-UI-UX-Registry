@@ -1,0 +1,31 @@
+{
+  "schema_version": "1.0",
+  "reference_id": "motion.icons.status",
+  "category_id": "motion.icons.status",
+  "title": "Loading and status icon motion",
+  "source": {
+    "name": "Curated synthesis of linked documentation and examples",
+    "source_url": null
+  },
+  "purpose": "Guide contextual decisions for loading and status icon motion.",
+  "reference_summary": {
+    "guidance": [
+      "waiting, progress, and outcome states"
+    ]
+  },
+  "design_principles": [
+    "Purposeful motion",
+    "Accessible meaning",
+    "Consistent visual language"
+  ],
+  "adaptation_guidance": [
+    "Use an indeterminate indicator only when progress is unknown. Show real progress where available and keep a text status for important outcomes.",
+    "Avoid flashing and unnecessary loops. Provide a static or reduced-motion alternative and announce relevant status changes without repeated announcements."
+  ],
+  "online_source_ids": [
+    "motion.useanimations",
+    "uiux.w3c.status_messages",
+    "motion.wcag_reduced_motion",
+    "uiux.lucide"
+  ]
+}

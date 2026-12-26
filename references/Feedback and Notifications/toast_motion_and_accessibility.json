@@ -1,0 +1,33 @@
+{
+  "schema_version": "1.0",
+  "reference_id": "uiux.feedback.toast_motion",
+  "category_id": "uiux.feedback.notifications",
+  "title": "Toast motion and accessible feedback",
+  "source": {
+    "name": "Curated synthesis of linked documentation and examples",
+    "source_url": null
+  },
+  "purpose": "Toast motion and accessible feedback",
+  "reference_summary": {
+    "guidance": [
+      "Use a toast for nonblocking feedback. Put critical information or required decisions in a persistent, appropriate surface."
+    ]
+  },
+  "design_principles": [
+    "Purposeful feedback",
+    "Accessibility",
+    "Performance-aware motion"
+  ],
+  "adaptation_guidance": [
+    "Choose a polite status announcement for routine updates and reserve urgent announcements for genuinely urgent changes. Avoid duplicate announcements or moving focus for routine toasts.",
+    "Make actions reachable by keyboard and available long enough to use. Provide a durable alternative for important actions such as undo.",
+    "Pause dismissal while users interact where supported. Test focus, screen readers, stacking, hidden tabs, and reduced motion in the target implementation.",
+    "Choose timeouts and stacking limits from content and user needs. Avoid treating any example duration as a universal requirement."
+  ],
+  "online_source_ids": [
+    "uiux.sonner",
+    "uiux.radix.toast",
+    "uiux.w3c.status_messages",
+    "motion.wcag_reduced_motion"
+  ]
+}
