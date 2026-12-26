@@ -12,9 +12,11 @@ Use the registry to inform a design already grounded in project requirements, es
 
 - `registry/manifest.json` indexes each reference and records a SHA-256 for the exact JSON file.
 - `schema/registry-manifest.schema.json` defines the manifest shape.
-- `references/` contains the 34 topic reference records, including 3D asset delivery, depth and elevation, and purpose-based icon, logo, effect, and toast guidance, plus the Cloak online-source catalog and routing map.
+- `references/` contains the 38 topic reference records, including 3D asset delivery, depth and elevation, and purpose-based icon, logo, effect, and toast guidance, plus the Cloak online-source catalog and routing map.
 
 Animated icon routes distinguish navigation, interaction, and status. Logo routes distinguish brand assets from reveals. Use the effects and notification routes for visual effects and toast behavior. The pagination guide maps eight visual styles to page navigation, carousels, segmented controls, progress and linear steps. Select sources by purpose and target platform.
+
+Human Modeling adds routes for head and bust capture, skin and hair appearance, and facial animation. Use these alongside the general 3D asset guidance. Clip-specific counts are examples and do not establish measurement accuracy.
 
 The routing map is `references/cloak_uiux_reference_routing.json`. The online-source catalog is `references/cloak_uiux_online_sources.json`.
 

@@ -6,7 +6,7 @@
   "authority": "REFERENCE_ONLY",
   "created_on": "2026-12-20",
   "purpose": "Index and integrity inventory for reusable UI, UX, motion, visual composition, accessibility, and 3D modeling references used by Kaos specialists.",
-  "entry_count": 36,
+  "entry_count": 40,
   "entries": [
     {
       "reference_id": "uiux.components.borders_dividers",
@@ -278,12 +278,44 @@
       "sha256": "f3c38676c91f0a0c885c94f89ca5c4e932f9b5bc8189f70f866a5e4e4c48a1d3"
     },
     {
+      "reference_id": "visuals.3d_modeling.human",
+      "entry_type": "REFERENCE_GUIDANCE",
+      "category_id": "visuals.3d_modeling.human",
+      "title": "Human modeling overview",
+      "path": "references/Human Modeling/human_modeling_overview.json",
+      "sha256": "91700e627a061ebc6bc81989b5940c809748ae092eb984f6683d4b442f1bd5d3"
+    },
+    {
+      "reference_id": "visuals.3d_modeling.human.capture_geometry",
+      "entry_type": "REFERENCE_GUIDANCE",
+      "category_id": "visuals.3d_modeling.human.capture_geometry",
+      "title": "Face capture and geometry",
+      "path": "references/Human Modeling/face_capture_and_geometry.json",
+      "sha256": "2783ff9206bd59966e9d2c79c869aaa25d6e7a8765adaf910f2e74e7f52ea82d"
+    },
+    {
+      "reference_id": "visuals.3d_modeling.human.appearance",
+      "entry_type": "REFERENCE_GUIDANCE",
+      "category_id": "visuals.3d_modeling.human.appearance",
+      "title": "Skin, hair and appearance",
+      "path": "references/Human Modeling/skin_hair_and_appearance.json",
+      "sha256": "f12e1ff305b0eac8d29fe3b6dc4ac007d52e295ed4a82131435044ab11149a1e"
+    },
+    {
+      "reference_id": "visuals.3d_modeling.human.facial_animation",
+      "entry_type": "REFERENCE_GUIDANCE",
+      "category_id": "visuals.3d_modeling.human.facial_animation",
+      "title": "Facial rigs and animation",
+      "path": "references/Human Modeling/facial_rig_and_animation.json",
+      "sha256": "d56281b7ba44243a73cecb7d24da9bcbddf092933ad4ed183e204685d5d32a85"
+    },
+    {
       "reference_id": "cloak.uiux.online_sources",
       "entry_type": "ONLINE_SOURCE_CATALOG",
       "category_id": "registry.online_sources",
       "title": "Cloak UI/UX Online Sources",
       "path": "references/cloak_uiux_online_sources.json",
-      "sha256": "a2acc643dea6e85406a56e54df218f3bc43863caf559134561556591467da1ec"
+      "sha256": "a5f3fc0b3976e02685bc3a19ffbd5a746dc8e6a1deeaf89a7a53a825117c5888"
     },
     {
       "reference_id": "cloak.uiux.reference_routing",
@@ -291,7 +323,7 @@
       "category_id": "registry.reference_routing",
       "title": "Cloak UI/UX Reference Shelf",
       "path": "references/cloak_uiux_reference_routing.json",
-      "sha256": "2cd5b1aad376fb7587f5b4bc7a9ad3b8ab4c9bddb8c5a860f622286914dc3e1d"
+      "sha256": "c8c0291fbeae372083d7e78a57a2adaadd28c7cb86b2d5b1f2691323adb766ff"
     },
     {
       "reference_id": "visuals.3d_modeling.asset_delivery_standards",

@@ -11,7 +11,8 @@
     "Preserve product requirements, accessibility, and existing design decisions when adapting a reference.",
     "Use online sources as research pointers; do not add their code or dependencies unless the task separately asks for implementation.",
     "For icon and logo tasks, select the purpose-specific category or categories. Match category_ids in the online source catalog as well as the local reference files. Prefer a static fallback and select resources for the target platform.",
-    "Distinguish page navigation, slide selection, view switching, progress and linear steps by behavior. A visual style alone does not determine the appropriate interaction."
+    "Distinguish page navigation, slide selection, view switching, progress and linear steps by behavior. A visual style alone does not determine the appropriate interaction.",
+    "For human heads, busts and avatars, use the Human Modeling routes alongside the general 3D asset guidance. Select capture, appearance and facial animation guidance according to the deliverable."
   ],
   "categories": [
     {
@@ -408,6 +409,58 @@
       ],
       "references": [
         "step_indicator_applicability.json"
+      ]
+    },
+    {
+      "id": "visuals.3d_modeling.human",
+      "folder": "Human Modeling",
+      "use_when": [
+        "human heads and busts",
+        "digital human design",
+        "human avatar modeling",
+        "portrait reconstruction workflow"
+      ],
+      "references": [
+        "human_modeling_overview.json"
+      ]
+    },
+    {
+      "id": "visuals.3d_modeling.human.capture_geometry",
+      "folder": "Human Modeling",
+      "use_when": [
+        "facial landmarks",
+        "multi-view face capture",
+        "head and bust geometry",
+        "photogrammetry and scale"
+      ],
+      "references": [
+        "face_capture_and_geometry.json"
+      ]
+    },
+    {
+      "id": "visuals.3d_modeling.human.appearance",
+      "folder": "Human Modeling",
+      "use_when": [
+        "human skin textures",
+        "hair grooming",
+        "eyes and facial materials",
+        "portrait look development"
+      ],
+      "references": [
+        "skin_hair_and_appearance.json"
+      ]
+    },
+    {
+      "id": "visuals.3d_modeling.human.facial_animation",
+      "folder": "Human Modeling",
+      "use_when": [
+        "facial blendshapes",
+        "expression controls",
+        "shape keys",
+        "avatar facial animation"
+      ],
+      "references": [
+        "facial_rig_and_animation.json"
       ]
     }
   ]

@@ -1425,6 +1425,143 @@
       ],
       "use_for": "Expose the current item in a related set using aria-current where appropriate.",
       "checked_on": "2026-12-26"
+    },
+    {
+      "id": "visuals.mediapipe.face_landmarker",
+      "category_ids": [
+        "visuals.3d_modeling.human.capture_geometry",
+        "visuals.3d_modeling.human.facial_animation"
+      ],
+      "title": "Google MediaPipe Face Landmarker",
+      "type": "Official tool documentation and GitHub",
+      "urls": [
+        {
+          "label": "Face Landmarker documentation",
+          "url": "https://developers.google.com/edge/mediapipe/solutions/vision/face_landmarker"
+        },
+        {
+          "label": "GitHub repository",
+          "url": "https://github.com/google-ai-edge/mediapipe"
+        }
+      ],
+      "use_for": "Estimated face landmarks, blendshape scores and face transformation matrices for tracking and effects.",
+      "notes": "The documented model outputs 478 landmarks and 52 blendshape scores. These do not establish physical measurement accuracy or a complete head mesh.",
+      "repo_status_at_check": {
+        "public": true,
+        "archived": false,
+        "last_pushed_utc": "2026-12-25T06:15:18Z",
+        "license": "Apache-2.0"
+      },
+      "checked_on": "2026-12-26"
+    },
+    {
+      "id": "visuals.apple.arkit_face",
+      "category_ids": [
+        "visuals.3d_modeling.human.facial_animation",
+        "visuals.3d_modeling.human.capture_geometry"
+      ],
+      "title": "Apple ARKit face tracking",
+      "type": "Official platform documentation",
+      "urls": [
+        {
+          "label": "ARFaceAnchor",
+          "url": "https://developer.apple.com/documentation/arkit/arfaceanchor"
+        },
+        {
+          "label": "Blend shape locations",
+          "url": "https://developer.apple.com/documentation/arkit/arfaceanchor/blendshapelocation"
+        },
+        {
+          "label": "Face tracking privacy",
+          "url": "https://developer.apple.com/documentation/arkit/arfacetrackingconfiguration/"
+        }
+      ],
+      "use_for": "Apple face geometry and named expression coefficients for supported tracking workflows.",
+      "notes": "Check platform and device support. Coefficients require mapping to the target rig and do not provide a full head scan.",
+      "checked_on": "2026-12-26"
+    },
+    {
+      "id": "visuals.meshroom.capture",
+      "category_ids": [
+        "visuals.3d_modeling.human.capture_geometry"
+      ],
+      "title": "AliceVision Meshroom capture guidance",
+      "type": "Project documentation and GitHub",
+      "urls": [
+        {
+          "label": "Capture guidance",
+          "url": "https://meshroom-manual.readthedocs.io/en/latest/capturing/capturing.html"
+        },
+        {
+          "label": "GitHub repository",
+          "url": "https://github.com/alicevision/Meshroom"
+        }
+      ],
+      "use_for": "Planning photogrammetry images, lighting and camera calibration.",
+      "notes": "A moving subject, hair and reflective surfaces can complicate reconstruction. Validate scale and unseen areas separately.",
+      "repo_status_at_check": {
+        "public": true,
+        "archived": false,
+        "last_pushed_utc": "2026-12-25T01:06:07Z"
+      },
+      "checked_on": "2026-12-26"
+    },
+    {
+      "id": "visuals.blender.shape_keys",
+      "category_ids": [
+        "visuals.3d_modeling.human.facial_animation"
+      ],
+      "title": "Blender Shape Keys",
+      "type": "Official tool documentation",
+      "urls": [
+        {
+          "label": "Shape Keys manual",
+          "url": "https://docs.blender.org/manual/en/latest/animation/shape_keys/introduction.html"
+        }
+      ],
+      "use_for": "Editable mesh deformations for expressions and facial controls.",
+      "checked_on": "2026-12-26"
+    },
+    {
+      "id": "visuals.blender.hair_curves",
+      "category_ids": [
+        "visuals.3d_modeling.human.appearance"
+      ],
+      "title": "Blender Curves Sculpt and Hair",
+      "type": "Official tool documentation",
+      "urls": [
+        {
+          "label": "Curves sculpting",
+          "url": "https://docs.blender.org/manual/en/latest/sculpt_paint/curves_sculpting/introduction.html"
+        },
+        {
+          "label": "Interpolate Hair Curves",
+          "url": "https://docs.blender.org/manual/en/latest/modeling/geometry_nodes/hair/generation/interpolate_hair_curves.html"
+        }
+      ],
+      "use_for": "Grooming guide curves and generating denser hair from guides.",
+      "notes": "Choose hair representation and export strategy for the target renderer. Strand counts are not a universal quality target.",
+      "checked_on": "2026-12-26"
+    },
+    {
+      "id": "visuals.blender.skin_material",
+      "category_ids": [
+        "visuals.3d_modeling.human.appearance"
+      ],
+      "title": "Blender skin shading and texture painting",
+      "type": "Official tool documentation",
+      "urls": [
+        {
+          "label": "Principled BSDF",
+          "url": "https://docs.blender.org/manual/en/latest/render/shader_nodes/shader/principled.html"
+        },
+        {
+          "label": "Texture Paint",
+          "url": "https://docs.blender.org/manual/en/latest/sculpt_paint/texture_paint/introduction.html"
+        }
+      ],
+      "use_for": "Painting UV textures and evaluating surface shading, including subsurface scattering for skin.",
+      "checked_on": "2026-12-26"
     }
   ]
 }

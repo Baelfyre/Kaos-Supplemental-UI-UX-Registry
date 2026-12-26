@@ -1,0 +1,35 @@
+{
+  "schema_version": "1.0",
+  "reference_id": "visuals.3d_modeling.human.facial_animation",
+  "category_id": "visuals.3d_modeling.human.facial_animation",
+  "title": "Facial rigs and animation",
+  "source": {
+    "name": "Curated synthesis of linked official documentation",
+    "source_url": null
+  },
+  "purpose": "Prepare facial controls for expressions and validate deformation in the target application.",
+  "reference_summary": {
+    "guidance": [
+      "Define the required expressions and controls for the intended experience. Start with a neutral mesh and consistent topology for shape keys or morph targets.",
+      "Map tracking coefficients to the actual rig by name and direction. Check subject-relative left and right, neutral values and ranges.",
+      "Test blink, jaw opening, smiles and combined expressions. Inspect eyelids, lips, teeth and intersections from several angles.",
+      "Add corrective shapes or simplify controls when combinations distort the mesh. Document the mapping and any unsupported expressions."
+    ]
+  },
+  "design_principles": [
+    "Predictable deformation",
+    "Explicit control mapping",
+    "Target validation"
+  ],
+  "adaptation_guidance": [
+    "The clip labels 56 face controls. MediaPipe documents 52 scores, so do not assume the clip’s controls match a standard set or map one-to-one.",
+    "Export and test the supported morph targets and animation in the receiving application. For web delivery, verify the GLB or glTF in the target viewer."
+  ],
+  "online_source_ids": [
+    "visuals.mediapipe.face_landmarker",
+    "visuals.apple.arkit_face",
+    "visuals.blender.shape_keys",
+    "visuals.khronos.gltf_spec",
+    "visuals.khronos.gltf_blender_io"
+  ]
+}
