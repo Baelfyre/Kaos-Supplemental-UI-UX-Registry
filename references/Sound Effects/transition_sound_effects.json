@@ -1,0 +1,44 @@
+{
+  "schema_version": "1.0",
+  "reference_id": "audio.sound_effects.transitions",
+  "category_id": "audio.sound_effects.transitions",
+  "title": "Transition sound effects",
+  "source": {
+    "name": "Curated synthesis of linked guidance",
+    "source_url": null
+  },
+  "purpose": "Transition sound effects",
+  "reference_summary": {
+    "guidance": [
+      "Use a sweep or whoosh to reinforce visible movement, a cut or a reveal."
+    ]
+  },
+  "design_principles": [
+    "Purposeful sound",
+    "Accessible alternatives",
+    "Rights and evidence awareness"
+  ],
+  "adaptation_guidance": [
+    "Align the cue's emphasis with the motion or cut. Audition a short excerpt and avoid masking dialogue.",
+    "Skip repeated sweeps where the visual transition is already clear."
+  ],
+  "online_source_ids": [
+    "audio.fun_sfx.catalog"
+  ],
+  "catalog_examples": [
+    {
+      "sound_id": "8-cinematic-whoosh-sound-effect",
+      "source_category": "transition",
+      "audio_review_status": "automated",
+      "rights_status": "unverified",
+      "note": "Catalog example only. Confirm the audible content and permissions before use."
+    },
+    {
+      "sound_id": "tape-rewind-sound-effect",
+      "source_category": "transition",
+      "audio_review_status": "not_reviewed",
+      "rights_status": "unverified",
+      "note": "Catalog example only. Confirm the audible content and permissions before use."
+    }
+  ]
+}

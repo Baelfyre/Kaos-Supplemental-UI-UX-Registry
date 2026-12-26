@@ -1562,6 +1562,68 @@
       ],
       "use_for": "Painting UV textures and evaluating surface shading, including subsurface scattering for skin.",
       "checked_on": "2026-12-26"
+    },
+    {
+      "id": "audio.fun_sfx.catalog",
+      "category_ids": [
+        "audio.sound_effects",
+        "audio.sound_effects.interface",
+        "audio.sound_effects.transitions",
+        "audio.sound_effects.impacts",
+        "audio.sound_effects.ambience",
+        "audio.sound_effects.reactions",
+        "audio.sound_effects.game"
+      ],
+      "title": "FUN SFX by bryllim",
+      "type": "GitHub catalog and editing workflow",
+      "urls": [
+        {
+          "label": "Repository",
+          "url": "https://github.com/bryllim/fun-sfx"
+        },
+        {
+          "label": "Pinned catalog",
+          "url": "https://github.com/bryllim/fun-sfx/blob/108dc93aab8ccc12dc69660558aa48b35fc6714c/catalog.json"
+        },
+        {
+          "label": "Use-case guides",
+          "url": "https://github.com/bryllim/fun-sfx/blob/108dc93aab8ccc12dc69660558aa48b35fc6714c/references/USE_CASES.md"
+        },
+        {
+          "label": "Editing guidance",
+          "url": "https://github.com/bryllim/fun-sfx/blob/108dc93aab8ccc12dc69660558aa48b35fc6714c/references/editing.md"
+        },
+        {
+          "label": "Recording rights",
+          "url": "https://github.com/bryllim/fun-sfx/blob/108dc93aab8ccc12dc69660558aa48b35fc6714c/ASSET_LICENSE.md"
+        }
+      ],
+      "use_for": "Study sound selection, searchable metadata, cue timing and editing workflows.",
+      "notes": "The project licenses code and documentation under MIT. Bundled recordings have unverified rights. The catalog reports seven automated reviews and 64 entries based on filenames. No recording was auditioned for this registry.",
+      "checked_on": "2026-12-27",
+      "repo_status_at_check": {
+        "public": true,
+        "archived": false,
+        "last_pushed_utc": "2026-11-02T11:50:26Z"
+      }
+    },
+    {
+      "id": "audio.w3c.audio_control",
+      "category_ids": [
+        "audio.sound_effects.interface",
+        "audio.sound_effects.ambience"
+      ],
+      "title": "W3C Audio Control guidance",
+      "type": "Official accessibility guidance",
+      "urls": [
+        {
+          "label": "WCAG 1.4.2 Understanding",
+          "url": "https://www.w3.org/WAI/WCAG21/Understanding/audio-control.html"
+        }
+      ],
+      "use_for": "Evaluate controls for automatically playing web audio.",
+      "notes": "WCAG 1.4.2 applies when audio on a web page plays automatically for more than three seconds. Consult the criterion and its conditions for conformance.",
+      "checked_on": "2026-12-27"
     }
   ]
 }

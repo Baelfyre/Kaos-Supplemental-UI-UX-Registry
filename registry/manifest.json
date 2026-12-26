@@ -1,12 +1,12 @@
 {
   "schema_version": "kaos.supplemental-uiux-registry.manifest.v1",
   "registry_id": "kaos.supplemental-uiux-reference-registry",
-  "registry_version": "0.4.0",
+  "registry_version": "0.5.0",
   "status": "DRAFT",
   "authority": "REFERENCE_ONLY",
   "created_on": "2026-12-20",
   "purpose": "Index and integrity inventory for reusable UI, UX, motion, visual composition, accessibility, and 3D modeling references used by Kaos specialists.",
-  "entry_count": 40,
+  "entry_count": 47,
   "entries": [
     {
       "reference_id": "uiux.components.borders_dividers",
@@ -310,12 +310,68 @@
       "sha256": "d56281b7ba44243a73cecb7d24da9bcbddf092933ad4ed183e204685d5d32a85"
     },
     {
+      "reference_id": "audio.sound_effects",
+      "entry_type": "REFERENCE_GUIDANCE",
+      "category_id": "audio.sound_effects",
+      "title": "Sound effects overview",
+      "path": "references/Sound Effects/sound_effects_overview.json",
+      "sha256": "2e8552748d986c69504f2ee5fd2596972fb61fb0c3fb5feae758555c087601ae"
+    },
+    {
+      "reference_id": "audio.sound_effects.interface",
+      "entry_type": "REFERENCE_GUIDANCE",
+      "category_id": "audio.sound_effects.interface",
+      "title": "Interface sound feedback",
+      "path": "references/Sound Effects/interface_sound_feedback.json",
+      "sha256": "a31437339ef9a434ed03bb698c4788db953c014870d0ad17728fac10654c05d3"
+    },
+    {
+      "reference_id": "audio.sound_effects.transitions",
+      "entry_type": "REFERENCE_GUIDANCE",
+      "category_id": "audio.sound_effects.transitions",
+      "title": "Transition sound effects",
+      "path": "references/Sound Effects/transition_sound_effects.json",
+      "sha256": "ed47400a07f898abb17b2a131115b288d6a43aa85d7b80fd9cc60596dfb06bf0"
+    },
+    {
+      "reference_id": "audio.sound_effects.impacts",
+      "entry_type": "REFERENCE_GUIDANCE",
+      "category_id": "audio.sound_effects.impacts",
+      "title": "Impact sound effects",
+      "path": "references/Sound Effects/impact_sound_effects.json",
+      "sha256": "bb738d05e891c82cf2c325add5155a738b7674b2d9bec8742b84970cedbfc6cb"
+    },
+    {
+      "reference_id": "audio.sound_effects.ambience",
+      "entry_type": "REFERENCE_GUIDANCE",
+      "category_id": "audio.sound_effects.ambience",
+      "title": "Ambient sound effects",
+      "path": "references/Sound Effects/ambient_sound_effects.json",
+      "sha256": "e27feb0d3116f3b0504d4b921d481e37e836c3972dd4390b79ccd93e134179ae"
+    },
+    {
+      "reference_id": "audio.sound_effects.reactions",
+      "entry_type": "REFERENCE_GUIDANCE",
+      "category_id": "audio.sound_effects.reactions",
+      "title": "Editorial reaction sounds",
+      "path": "references/Sound Effects/reaction_sound_effects.json",
+      "sha256": "ac96df55ae9a3547a574c33343182c3a19d4b137be4e9bd6fe3f0e0a9ebaa659"
+    },
+    {
+      "reference_id": "audio.sound_effects.game",
+      "entry_type": "REFERENCE_GUIDANCE",
+      "category_id": "audio.sound_effects.game",
+      "title": "Game event sound effects",
+      "path": "references/Sound Effects/game_event_sound_effects.json",
+      "sha256": "3d4a205f50019111c4ee4fbdc29caca908309af7959075d4fcb9edf54c61cc98"
+    },
+    {
       "reference_id": "cloak.uiux.online_sources",
       "entry_type": "ONLINE_SOURCE_CATALOG",
       "category_id": "registry.online_sources",
       "title": "Cloak UI/UX Online Sources",
       "path": "references/cloak_uiux_online_sources.json",
-      "sha256": "a5f3fc0b3976e02685bc3a19ffbd5a746dc8e6a1deeaf89a7a53a825117c5888"
+      "sha256": "96e48e1beaf6892b3283673fe51d79a87c9a9d46bf65e972a8ada7933b6d7da7"
     },
     {
       "reference_id": "cloak.uiux.reference_routing",
@@ -323,7 +379,7 @@
       "category_id": "registry.reference_routing",
       "title": "Cloak UI/UX Reference Shelf",
       "path": "references/cloak_uiux_reference_routing.json",
-      "sha256": "c8c0291fbeae372083d7e78a57a2adaadd28c7cb86b2d5b1f2691323adb766ff"
+      "sha256": "616a48ff15ab6fd11983143209141eedfcffd4b4f6c804aeca3362b8323ecd36"
     },
     {
       "reference_id": "visuals.3d_modeling.asset_delivery_standards",
